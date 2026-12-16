@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css">
+<title>Test checkout · Biorama</title>
+</head>
+<body class="factory">
+<main>
+<div class="pghead"><h1 class="blk"><span class="nw">Test</span> <span class="grad nw">checkout</span></h1>
+<p class="dim">Pretend payment for trying the claim flow<br>No card, nothing is charged, no domain is bought</p></div>
+<section class="card" id="box">
+ <h2 style="margin-top:.2em" id="item">Your bowl</h2>
+ <div class="bio-deal" style="margin:14px 0"><div class="price">$99 <small>one-time fee, test mode</small></div>
+ <p>Includes your .space domain for the first year and setup<br>Renewal is about $22 a year after the first year</p></div>
+ <p><button class="btn" id="pay">Pay $99 in test mode</button> <a class="btn ghost" id="cancel" href="claim?step=3">Cancel</a></p>
+ <p class="dim" id="msg"></p>
+</section>
+</main>
+<script src="nav.js?v=20261018a"></script><script src="fx.js"></script>
+<script>
+(function(){
+ var q=new URLSearchParams(location.search),bowl=(q.get('bowl')||'').toLowerCase().replace(/[^a-z0-9-]/g,'');
+ var id=(location.hash.match(/claim=([a-f0-9]+)/)||[])[1];
+ if(!id){try{var s=JSON.parse(localStorage.getItem('biorama-claim-test')||'null');if(s&&s.name===bowl)id=s.id}catch(e){}}
+ var msg=document.getElementById('msg'),pay=document.getElementById('pay');
+ document.getElementById('item').textContent='Biorama bowl: '+(bowl||'yourname')+'.space';
+ document.getElementById('cancel').href='claim?step=3&bowl='+encodeURIComponent(bowl)+'&cancelled=1';
+ if(!bowl||!id){pay.disabled=true;msg.textContent='This checkout link is missing its claim. Start again from the claim page';return}
+ pay.onclick=function(){pay.disabled=true;msg.textContent='Paying in test mode';
+  fetch('/api/claim?action=fakepay',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name:bowl,id:id})})
+  .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+  .then(function(x){if(!x.ok)throw new Error(x.j.error||'That did not work');location.href=x.j.next})
+  .catch(function(e){pay.disabled=false;msg.textContent=e.message})};
+})();
+</script>
+</body></html>

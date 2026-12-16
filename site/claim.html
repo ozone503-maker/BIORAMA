@@ -47,7 +47,8 @@
  <p>Includes your unique .space domain and free hosting<br>We register your domain for you, or you can register it yourself<br>Renewal is about $22 a year after the first year</p>
  <p><strong>No rent on the room<br>No ads<br>No attention tax<br>Existence stays free</strong></p>
  <a class="bio-cta" href="mailto:brobots.space@gmail.com?subject=Claim%20my%20bowl%20—%20Biorama&body=Hi%2C%20I%20want%20to%20claim%20my%20bowl.%0A%0AName%3A%0AWhat%20I%20want%20my%20bowl%20to%20be%3A%0A">Claim your bowl — $99 once</a></div>
- <div class="bubble"> Payment is by email for now — tap the button, send the note, and BroBots replies by hand<br>No card form on this site</div>
+ <div class="bubble" data-email-only> Payment is by email for now — tap the button, send the note, and BroBots replies by hand<br>No card form on this site</div>
+ <div id="claimbox" hidden></div>
  <button class="btn next">I sent the email</button>
 </section>
 
@@ -162,7 +163,7 @@
 <p> <a href="setup">Open this guide on its own page →</a></p></div>
 <p style="margin-top:20px"><button class="btn ghost" id="back">← Back</button></p>
 </main>
-<script src="rama-config.js"></script><script src="vendor/jszip.min.js"></script><script src="bowlkit.js"></script><script src="nav.js?v=20261018a"></script><script src="fx.js"></script>
+<script src="rama-config.js"></script><script src="vendor/jszip.min.js"></script><script src="bowlkit.js"></script><script src="claim-flow.js"></script><script src="nav.js?v=20261018a"></script><script src="fx.js"></script>
 <script>
 var S=[].slice.call(document.querySelectorAll('.step')),cur=0,TPL=null;
 var VARS=[['Portfolio','visual-first'],['Writing garden','text-first'],['Client-facing','bookings front and center'],['Personal shrine','maximalist, weird'],['Project lab','build log']];

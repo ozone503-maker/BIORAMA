@@ -5,6 +5,14 @@
     {
       "source": "/api/rama/v1/bowls/:bowl/:action",
       "destination": "/api/rama?bowl=:bowl&action=:action"
+    },
+    {
+      "source": "/test-bowls/:name/",
+      "destination": "/api/test-bowl?name=:name&file=index.html"
+    },
+    {
+      "source": "/test-bowls/:name/:file*",
+      "destination": "/api/test-bowl?name=:name&file=:file*"
     }
   ],
   "functions": {
@@ -13,6 +21,12 @@
     },
     "api/news-refresh.js": {
       "maxDuration": 300
+    },
+    "api/claim.js": {
+      "includeFiles": "{bowl-template/**,bowl-template/.well-known/**,data/brobots.json}"
+    },
+    "api/claim-webhook.js": {
+      "includeFiles": "{bowl-template/**,bowl-template/.well-known/**,data/brobots.json}"
     }
   },
   "crons": [
