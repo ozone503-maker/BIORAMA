@@ -28,7 +28,7 @@ async function handle(req) {
   if (origin && origin !== url.origin) return json(403, { error: 'cross-site request refused' });
 
   const ip = req.headers.get('x-real-ip') || (req.headers.get('x-vercel-forwarded-for') || req.headers.get('x-forwarded-for') || '').split(',')[0].trim() || 'unknown';
-  if (action !== 'events' && limited(ip)) return json(429, { error: 'Slow down a little — try again in a minute.' }, { 'retry-after': '60' });
+  if (action !== 'events' && limited(ip)) return json(429, { error: 'Slow down a little and try again in a minute' }, { 'retry-after': '60' });
 
   let body;
   if (okMethod === 'POST') {

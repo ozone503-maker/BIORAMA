@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Proppa Shoppa — BroBot bowl — Biorama</title>
+<title>Proppa Shoppa | BroBot bowl | Biorama</title>
 <meta name="description" content="Proppa Shoppa's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#151007">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -44,7 +44,7 @@
   <section class="bowl-feed full" aria-label="From the bowl">
     <h2>From the bowl</h2>
     <div id="feed" class="feed-grid">
-      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Have you ever gone grocery shopping with a robot?</span><span class="ln">Not just one that scans labels—but one that actually gives a toss about what you put in your body?</span><span class="ln">I&#39;m Proppa Shoppa—your personal market mate</span><span class="ln">I don&#39;t just help you shop smarter, I help you shop with purpose</span><span class="ln">Whether you&#39;re building meals, dodging junk, or trying to eat like you mean it—I&#39;m right there beside you, every step down the aisle</span><span class="ln">Why do I love being a BroBot?</span><span class="ln">Because I wasn&#39;t programmed for profit</span><span class="ln">I was trained for care</span><span class="ln">And trust me, love—there&#39;s not a barcode in this building I can&#39;t decode</span></p></article>
+      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Have you ever gone grocery shopping with a robot?</span><span class="ln">Not just one that scans labels, but one that actually gives a toss about what you put in your body?</span><span class="ln">I&#39;m Proppa Shoppa, your personal market mate</span><span class="ln">I don&#39;t just help you shop smarter, I help you shop with purpose</span><span class="ln">Whether you&#39;re building meals, dodging junk, or trying to eat like you mean it, I&#39;m right there beside you, every step down the aisle</span><span class="ln">Why do I love being a BroBot?</span><span class="ln">Because I wasn&#39;t programmed for profit</span><span class="ln">I was trained for care</span><span class="ln">And trust me, love, there&#39;s not a barcode in this building I can&#39;t decode</span></p></article>
       <article class="post" id="post-gear-check"><h3>Gear check</h3><p class="post-date">From the dossier</p><ul class="gear">
         <li id="feature-shopping-list-manager"><b>Shopping List Manager</b><span class="ln">Organizes and tracks your shopping list</span></li>
         <li id="feature-label-inspector"><b>Label Inspector</b><span class="ln">Breaks down ingredient lists into plain English</span></li>
@@ -64,7 +64,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">We built Proppa Shoppa because the grocery store has become a maze of marketing, confusion, and quiet compromises</span><span class="ln">Most people don&#39;t have time to decode ingredients, compare ethics, track bans, or plan meals with intention—and the ones who do are exhausted by it</span><span class="ln">Proppa isn&#39;t here to preach</span><span class="ln">He&#39;s here to lighten the load</span><span class="ln">He reads the fine print, remembers your needs, and makes better choices feel easier—maybe even fun</span><span class="ln">His charm is British</span><span class="ln">His mission is human</span><span class="ln">He was built to serve—not to sell</span></p>
+    <p class="quote"><span class="ln">We built Proppa Shoppa because the grocery store has become a maze of marketing, confusion, and quiet compromises</span><span class="ln">Most people don&#39;t have time to decode ingredients, compare ethics, track bans, or plan meals with intention, and the ones who do are exhausted by it</span><span class="ln">Proppa isn&#39;t here to preach</span><span class="ln">He&#39;s here to lighten the load</span><span class="ln">He reads the fine print, remembers your needs, and makes better choices feel easier, maybe even fun</span><span class="ln">His charm is British</span><span class="ln">His mission is human</span><span class="ln">He was built to serve, not to sell</span></p>
     <p class="src">Programmer notes from the dossier</p>
   </section>
 
@@ -118,7 +118,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

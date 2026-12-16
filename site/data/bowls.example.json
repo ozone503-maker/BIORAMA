@@ -1,11 +1,11 @@
 {
-"_note": "EXAMPLE DATA — not real bowls. Fields marked _site are directory-side fields not in the template contract (flagged).",
+"_note": "EXAMPLE DATA: not real bowls. Fields marked _site are directory-side fields not in the template contract (flagged).",
 "bowls": [
 {
 "name": "Example Bowl: Tidepool Notes",
 "owner": "Example Owner A",
 "domain": "tidepool-example.space",
-"tagline": "Example tagline — a quiet writing garden",
+"tagline": "Example tagline: a quiet writing garden",
 "tags": [
 "writing",
 "ocean"
@@ -24,7 +24,7 @@
 "name": "Example Bowl: Lava Lab",
 "owner": "Example Owner B",
 "domain": "lavalab-example.space",
-"tagline": "Example tagline — a build log in public",
+"tagline": "Example tagline: a build log in public",
 "tags": [
 "building",
 "solar"
@@ -43,7 +43,7 @@
 "name": "Example Bowl: Archive of Small Things",
 "owner": "Example Owner C",
 "domain": "smallthings-example.space",
-"tagline": "Example tagline — a personal shrine",
+"tagline": "Example tagline: a personal shrine",
 "tags": [
 "collections",
 "art"
@@ -53,7 +53,7 @@
 "last_active": "2026-09-20T12:00:00-10:00",
 "pin": {
 "active": true,
-"text": "Example EXPIRED pin — must not render",
+"text": "Example EXPIRED pin: must not render",
 "pinned_at": "2026-09-01T00:00:00-10:00",
 "expires": "2026-09-08T00:00:00-10:00"
 }
@@ -62,7 +62,7 @@
 "name": "Example Bowl: Booked Solid",
 "owner": "Example Owner D",
 "domain": "bookedsolid-example.space",
-"tagline": "Example tagline — book a call",
+"tagline": "Example tagline: book a call",
 "tags": [
 "consulting",
 "writing"
@@ -81,7 +81,7 @@
 "name": "Example Bowl: Delisted Room",
 "owner": "Example Owner E",
 "domain": "delisted-example.space",
-"tagline": "Example — delisted, so hidden from the map (still exists)",
+"tagline": "Example: delisted, so hidden from the map (still exists)",
 "tags": [
 "art"
 ],
@@ -90,7 +90,7 @@
 "last_active": "2026-10-10T00:00:00-10:00",
 "pin": {
 "active": true,
-"text": "Example pin from a delisted bowl — must not render",
+"text": "Example pin from a delisted bowl: must not render",
 "pinned_at": "2026-10-12T00:00:00-10:00",
 "expires": "2026-10-19T00:00:00-10:00"
 }

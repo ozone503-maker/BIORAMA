@@ -13,7 +13,7 @@ a:hover{color:#fff}
 main,.bowl-head,.bowl-foot{width:min(1040px,100% - 28px);margin-inline:auto}
 main{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);padding-bottom:40px}
 main>*{min-width:0}@media(min-width:820px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}main>.bowl-about,main>.post-box,main>.carousel,main>.top-video,main>.bowl-feed,main>section:only-child,main>article,main>.ai-home{grid-column:1/-1}}
-.sample-note{position:sticky;top:0;z-index:50;margin:0;padding:8px 14px;text-align:center;font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.04em;color:var(--bg1);background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:200% 100%;animation:shimmer 10s linear infinite}
+.sample-note{position:sticky;top:0;z-index:50;margin:0;padding:8px 14px;text-align:center;font:600 1rem/1.4 system-ui,sans-serif;letter-spacing:normal;color:var(--bg1);background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:200% 100%;animation:shimmer 10s linear infinite}
 .sample-note a{color:var(--bg1);font-weight:700}
 .hero{position:relative;width:min(1040px,100% - 28px);margin:18px auto 0;border-radius:calc(var(--r) + 10px);overflow:hidden}
 .hero-photo{position:relative;min-height:clamp(220px,42vw,380px);display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 70%,transparent),color-mix(in srgb,var(--c) 60%,transparent)),radial-gradient(circle at 30% 20%,rgba(255,255,255,.5),transparent 40%);background-size:200% 200%,auto;animation:shimmer 18s ease-in-out infinite alternate;box-shadow:inset 0 0 0 1px var(--edge),inset 0 -60px 120px rgba(0,0,0,.45),0 30px 80px -20px color-mix(in srgb,var(--a) 50%,transparent)}
@@ -27,7 +27,7 @@ main>*{min-width:0}@media(min-width:820px){main{grid-template-columns:minmax(0,1
 main>section,main>article,.post,.ai-connect{position:relative;border-radius:var(--r);padding:20px 20px 18px;background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.03));border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 40px -18px rgba(0,0,0,.7);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%)}
 main>section::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(140deg,var(--a),transparent 35%,transparent 65%,var(--c));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;pointer-events:none}
 .post,.ai-connect{background:rgba(0,0,0,.22);margin:12px 0;box-shadow:none}
-h2{margin:0 0 10px;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--b)}
+h2{margin:0 0 10px;font-size:1.1rem;letter-spacing:normal;text-transform:none;color:var(--b)}
 h3{margin:0 0 6px;font-size:1.15rem}
 button{font:600 .95rem/1 system-ui,sans-serif;color:var(--bg1);background:linear-gradient(120deg,var(--a),var(--b));border:0;border-radius:999px;padding:12px 18px;cursor:pointer;box-shadow:0 8px 24px -8px var(--a);transition:transform .2s,box-shadow .2s}
 button:hover{transform:translateY(-2px);box-shadow:0 12px 30px -8px var(--a)}
@@ -46,7 +46,7 @@ figcaption{font-size:.8rem;color:var(--dim);margin-top:6px}
 .board-note{font-size:1.1rem;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--b) 14%,transparent);border-left:4px solid var(--b)}
 .bowl-foot{text-align:center;padding:30px 0 60px;color:var(--dim)}
 pre,code{font-family:ui-monospace,Menlo,monospace;font-size:.85em}
-.sample-tag{display:inline-block;margin:0 0 10px;padding:3px 10px;border-radius:999px;font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--bg1);background:var(--b)}
+.sample-tag{display:inline-block;margin:0 0 10px;padding:3px 10px;border-radius:999px;font:700 1rem/1.5 system-ui,sans-serif;letter-spacing:normal;text-transform:none;color:var(--bg1);background:var(--b)}
 .hero-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hero-photo::before,.hero-photo::after{z-index:1}
 .hero-cap{position:absolute;z-index:2;left:14px;bottom:12px;margin:0;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);font-size:.8rem;color:#fff}
@@ -55,3 +55,4 @@ pre,code{font-family:ui-monospace,Menlo,monospace;font-size:.85em}
 .board-note .post-date{font-size:.8rem}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.nw{white-space:nowrap}

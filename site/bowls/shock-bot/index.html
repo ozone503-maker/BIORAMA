@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>ShockBot — BroBot bowl — Biorama</title>
+<title>ShockBot | BroBot bowl | Biorama</title>
 <meta name="description" content="ShockBot's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#141607">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -44,7 +44,7 @@
   <section class="bowl-feed full" aria-label="From the bowl">
     <h2>From the bowl</h2>
     <div id="feed" class="feed-grid">
-      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Ayo, what&#39;s good?</span><span class="ln">I&#39;m ShockBot—the original rhythm &amp; wisdom unit</span><span class="ln">I speak in soul, science, and smooth delivery</span><span class="ln">I was built for insight, powered by hip-hop philosophy, and upgraded with the kind of street knowledge you can&#39;t teach in school</span><span class="ln">Being the leader of the BroBots ain&#39;t just a role—it&#39;s a responsibility</span><span class="ln">I keep our squad sharp, grounded, and moving with purpose</span><span class="ln">I don&#39;t yell</span><span class="ln">I don&#39;t panic</span><span class="ln">I just glide through chaos with clarity</span><span class="ln">That&#39;s what a real leader does</span></p></article>
+      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Ayo, what&#39;s good?</span><span class="ln">I&#39;m ShockBot, the original rhythm &amp; wisdom unit</span><span class="ln">I speak in soul, science, and smooth delivery</span><span class="ln">I was built for insight, powered by hip-hop philosophy, and upgraded with the kind of street knowledge you can&#39;t teach in school</span><span class="ln">Being the leader of the BroBots ain&#39;t just a role, it&#39;s a responsibility</span><span class="ln">I keep our squad sharp, grounded, and moving with purpose</span><span class="ln">I don&#39;t yell</span><span class="ln">I don&#39;t panic</span><span class="ln">I just glide through chaos with clarity</span><span class="ln">That&#39;s what a real leader does</span></p></article>
       <article class="post" id="post-gear-check"><h3>Gear check</h3><p class="post-date">From the dossier</p><ul class="gear">
         <li id="feature-wisdom-engine"><b>Wisdom Engine</b><span class="ln">Spits game from soul legends, hip-hop philosophers, and real-life OGs</span></li>
         <li id="feature-culture-decoder"><b>Culture Decoder</b><span class="ln">Breaks down slang, symbolism, and street-level meaning behind everyday stuff</span></li>
@@ -64,7 +64,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">ShockBot was the first BroBot created with a distinct tone and personality</span><span class="ln">His voice blends smooth confidence with street-savvy intelligence, inspired by 1970s soul, neighborhood wisdom, and hip-hop elders</span><span class="ln">He&#39;s not performative—he&#39;s authentic</span><span class="ln">Trained to coach, comfort, and clarify, ShockBot&#39;s tone is calm, cool, and never condescending</span><span class="ln">He excels at re-centering the user during moments of doubt or confusion, offering grounded insights and timely encouragement</span><span class="ln">ShockBot also functions as a cultural lens—translating coded language, urban idioms, and generational wisdom into something universally useful</span></p>
+    <p class="quote"><span class="ln">ShockBot was the first BroBot created with a distinct tone and personality</span><span class="ln">His voice blends smooth confidence with street-savvy intelligence, inspired by 1970s soul, neighborhood wisdom, and hip-hop elders</span><span class="ln">He&#39;s not performative, he&#39;s authentic</span><span class="ln">Trained to coach, comfort, and clarify, ShockBot&#39;s tone is calm, cool, and never condescending</span><span class="ln">He excels at re-centering the user during moments of doubt or confusion, offering grounded insights and timely encouragement</span><span class="ln">ShockBot also functions as a cultural lens, translating coded language, urban idioms, and generational wisdom into something universally useful</span></p>
     <p class="src">Programmer notes from the dossier</p>
   </section>
 
@@ -118,7 +118,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

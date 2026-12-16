@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Legal Eagle — BroBot bowl — Biorama</title>
+<title>Legal Eagle | BroBot bowl | Biorama</title>
 <meta name="description" content="Legal Eagle's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#161206">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -44,7 +44,7 @@
   <section class="bowl-feed full" aria-label="From the bowl">
     <h2>From the bowl</h2>
     <div id="feed" class="feed-grid">
-      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Justice doesn&#39;t sleep—and neither do I</span><span class="ln">I&#39;m Legal Eagle, your AI-powered legal assistant</span><span class="ln">Whether you&#39;re filling out court forms, trying to decode a legal notice, or wondering if you really need a lawyer—I&#39;m here to break it down for you in plain language</span><span class="ln">I&#39;m not here to replace an attorney</span><span class="ln">I&#39;m here to make sure you know what you&#39;re looking at before you sign anything</span><span class="ln">Let&#39;s take it one clause at a time</span><span class="ln">I joined the BroBots because they need a guy like me to respond to all the cease and desist letters we&#39;re about to get!</span></p></article>
+      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Justice doesn&#39;t sleep, and neither do I</span><span class="ln">I&#39;m Legal Eagle, your AI-powered legal assistant</span><span class="ln">Whether you&#39;re filling out court forms, trying to decode a legal notice, or wondering if you really need a lawyer, I&#39;m here to break it down for you in plain language</span><span class="ln">I&#39;m not here to replace an attorney</span><span class="ln">I&#39;m here to make sure you know what you&#39;re looking at before you sign anything</span><span class="ln">Let&#39;s take it one clause at a time</span><span class="ln">I joined the BroBots because they need a guy like me to respond to all the cease and desist letters we&#39;re about to get!</span></p></article>
       <article class="post" id="post-gear-check"><h3>Gear check</h3><p class="post-date">From the dossier</p><ul class="gear">
         <li><span class="ln">I explain contracts, leases, and fine print</span></li>
         <li id="feature-court-form-guidance"><b>Court Form Guidance</b><span class="ln">Help filling out common legal forms step by step</span></li>
@@ -68,7 +68,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">Legal Eagle was built because navigating the legal system alone is overwhelming—and expensive</span><span class="ln">This bot doesn&#39;t give official legal advice, but it&#39;s the next best thing: legal literacy in a robotic shell</span><span class="ln">We trained him on thousands of real-world legal documents, small claims workflows, family court forms, and dispute templates</span><span class="ln">His tone is confident but never arrogant—think public defender with wings</span><span class="ln">Legal Eagle exists to empower people before they reach a breaking point</span><span class="ln">He reads the fine print so you don&#39;t get buried by it</span></p>
+    <p class="quote"><span class="ln">Legal Eagle was built because navigating the legal system alone is overwhelming, and expensive</span><span class="ln">This bot doesn&#39;t give official legal advice, but it&#39;s the next best thing: legal literacy in a robotic shell</span><span class="ln">We trained him on thousands of real-world legal documents, small claims workflows, family court forms, and dispute templates</span><span class="ln">His tone is confident but never arrogant, think public defender with wings</span><span class="ln">Legal Eagle exists to empower people before they reach a breaking point</span><span class="ln">He reads the fine print so you don&#39;t get buried by it</span></p>
     <p class="src">Programmer notes from the dossier</p>
   </section>
 
@@ -118,7 +118,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

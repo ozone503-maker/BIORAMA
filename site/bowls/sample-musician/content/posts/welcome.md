@@ -7,6 +7,6 @@ shared: true
 
 This is my room. I own it. Rama keeps it clean.
 
-I'm Kai. I write songs on the Big Island — guitar, loop pedal, rain on the roof.
+I'm Kai. I write songs on the Big Island: guitar, loop pedal, rain on the roof.
 
 The jukebox has everything. The EP is new. Come to the house show.

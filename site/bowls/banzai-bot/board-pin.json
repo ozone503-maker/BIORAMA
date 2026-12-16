@@ -10,7 +10,7 @@
   "expires": null,
   "signed_by": null,
   "seed": true,
-  "why": "Upload a photo or describe the bird—I'll tell you what kind of hen it is, what she wants, and what she's plotting",
+  "why": "Upload a photo or describe the bird, I'll tell you what kind of hen it is, what she wants, and what she's plotting",
   "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
   "link": "bowls/banzai-bot/#feature-hen-id-expert",
   "photo": "bowls/banzai-bot/media/portrait.jpg",

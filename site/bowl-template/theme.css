@@ -27,7 +27,7 @@ a { color: var(--amber); }
   border-bottom: 2px solid var(--amber);
 }
 .bowl-mark { font-size: 4rem; }
-.bowl-head h1 { margin: 0.2em 0 0.1em; font-size: clamp(2rem, 7vw, 3.4rem); }
+.bowl-head h1 { margin: 0.2em 0 0.1em; font-size: clamp(2rem, 7vw, 3.4rem); overflow-wrap: anywhere; }
 .bowl-tag { font-size: 1.15rem; color: var(--dim); margin: 0; }
 .bowl-deed { font-size: 0.85rem; color: var(--dim); }
 
@@ -61,3 +61,4 @@ h2 { font-size: 1.4rem; border-left: 4px solid var(--teal); padding-left: 12px; 
   font-size: 0.9rem;
   color: var(--dim);
 }
+.nw{white-space:nowrap}

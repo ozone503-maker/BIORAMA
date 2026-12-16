@@ -96,7 +96,7 @@ function page(b, i, n, p) {
   const t = tagline(b), N = esc(b.name), num = `Dossier ${pad(i + 1)} / ${n}`;
   const feats = (b.features_cartridge || b.features || []).map(feat);
   const gearSrc = b.features_cartridge ? 'From the published cartridge' : 'From the dossier';
-  const gearPost = feats.map(f => (f.title ? f.title + ' — ' : '') + sentences(f.description).join('\n')).join('\n\n');
+  const gearPost = feats.map(f => (f.title ? f.title + ': ' : '') + sentences(f.description).join('\n')).join('\n\n');
   const svc = b.bio ? { title: 'Service record', text: b.bio } : null;
   const gearLis = feats.map(f => `<li${f.title ? ` id="${NOTES.featureAnchor(f.title)}"` : ''}>${f.title ? `<b>${esc(f.title)}</b>` : ''}${lines(f.description)}</li>`).join('\n        ');
   const fallbackPosts = [svc ? `<article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote">${lines(svc.text)}</p></article>` : '',
@@ -107,7 +107,7 @@ function page(b, i, n, p) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>${N} — BroBot bowl — Biorama</title>
+<title>${N} | BroBot bowl | Biorama</title>
 <meta name="description" content="${N}'s bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="${p.bg1}">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -199,7 +199,7 @@ function page(b, i, n, p) {
       String(i.content_text || '').split(/\\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) \u2014 ([\\s\\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' \u2014 ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: \u2014 |: )([\\s\\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);
@@ -233,7 +233,7 @@ function guestbook(b) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Guestbook — ${N} — Biorama</title>
+<title>Guestbook | ${N} | Biorama</title>
 <link rel="icon" href="https://brobots.space/favicon.ico">
 <link rel="stylesheet" href="theme.css">
 </head>

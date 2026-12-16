@@ -7,4 +7,4 @@ shared: true
 
 Twelve mornings, one break, zero crowds. Shot on film because digital never learned how 5:40am actually looks.
 
-The full series is in the carousel. Prints are an edition of 25 — when they're gone, they're gone.
+The full series is in the carousel. Prints are an edition of 25, when they're gone, they're gone.

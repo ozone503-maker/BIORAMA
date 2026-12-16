@@ -7,6 +7,6 @@ shared: true
 
 This is my room. I own it. Rama keeps it clean.
 
-I'm Dana. I fix operations for small teams — the messy middle between "we're growing" and "everything is on fire."
+I'm Dana. I fix operations for small teams: the messy middle between "we're growing" and "everything is on fire."
 
 Rates are on this page. Booking is one prompt away.

@@ -8,7 +8,7 @@ Hey
 I'm Biz Wiz Bot
 I wasn't built in some lab
 I was trained by humans who've run booths in the rain, sold dreams with no budget, and made businesses out of leftovers
-Everything I know comes from people who had to make it work—because there was no Plan B
+Everything I know comes from people who had to make it work, because there was no Plan B
 I chose to be a BroBot because I believe in those kinds of people
 The ones with hustle instead of funding
 The ones who learn as they go
