@@ -1,0 +1,208 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css"><link rel="stylesheet" href="rama/shell.css">
+<title>Claim your bowl — Biorama (preview)</title>
+<style>
+.step{display:none}.step.on{display:block;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.bubble{background:rgba(0,128,128,.16);border:1px solid rgba(0,160,170,.45);border-radius:16px 16px 16px 4px;padding:12px 14px;margin:10px 0;max-width:92%}
+.bubble.me{background:rgba(252,174,76,.12);border-color:rgba(252,174,76,.5);border-radius:16px 16px 4px 16px;margin-left:auto}
+.prog{display:flex;gap:4px;margin:10px 0 4px}.prog i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.14)}.prog i.on{background:#fcae4c}
+.slot{border:2px dashed rgba(255,255,255,.25);border-radius:12px;padding:14px;text-align:center;color:#a8a29a;font-size:.88rem;margin:12px 0}
+.tut video{width:100%;border-radius:12px;display:block;box-shadow:0 0 0 1px rgba(0,128,128,.5),0 20px 50px rgba(0,0,0,.6)}
+.vars label{display:block;border:2px solid rgba(255,255,255,.16);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+.vars input{width:auto;margin-right:8px}
+</style></head>
+<body class="factory">
+<main>
+<div class="pghead"><span class="stamp">The claim flow · 10 steps</span><h1 class="blk"><span class="nw">Claim your</span><br> <span class="grad nw">bowl</span></h1>
+<p class="dim">Preview of the guided journey<br>Step titles are from the packet</p></div>
+<p class="sample-strip" style="text-align:center;margin:14px 0;font-size:.95rem;opacity:.85">Curious what a bowl can look like? <a href="directory.html#samples">See sample bowls</a></p>
+<section class="card" id="walk" style="margin-top:6px"><h2 style="margin-top:.2em"><span class="nw">Watch Rama</span><br class="bm"> <span class="nw">walk you through it</span></h2>
+ <div class="tut"><video id="rv" controls playsinline preload="metadata" poster="media/rama-10-steps-poster.jpg"><source src="media/rama-10-steps.mp4" type="video/mp4">Your browser can't play this video</video></div>
+ <p class="dim" id="rvn">All 10 steps · 2:03 · tap to play (with sound)</p></section>
+<div class="prog" id="prog"></div><p class="dim" id="stepno"></p>
+
+<section class="step" data-t="Land">
+ <h2>1. Land</h2><p class="dim">Promo page, watch Rama's video</p>
+ <div class="bio-video tut"><video controls playsinline preload="metadata" poster="https://brobots.space/media/biorama/bowl-of-apps.jpg"><source src="https://brobots.space/media/biorama/biorama-explainer.mp4" type="video/mp4"></video></div>
+ <div class="vslot" data-video-slot="claim-step-1"><div>Video slot · Claim step 1<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="1">▶ Watch this step</button>
+ <div class="bubble">Two minutes<br>One idea <span class="dim">(from the live page)</span></div>
+ <button class="btn next">I've watched it</button> <a class="btn ghost" href="index.html">Read the whole page</a>
+</section>
+
+<section class="step" data-t="Claim">
+ <h2>2. Claim</h2><p class="dim">Hit "Claim your bowl"</p>
+ <div class="vslot" data-video-slot="claim-step-2"><div>Video slot · Claim step 2<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="2">▶ Watch this step</button>
+ <div class="bubble"> Ready to move in? This is where a stranger becomes a homesteader</div>
+ <button class="btn next">Claim your bowl</button>
+</section>
+
+<section class="step" data-t="Pay">
+ <h2>3. Pay</h2><p class="dim">$99 once</p>
+ <div class="vslot" data-video-slot="claim-step-3"><div>Video slot · Claim step 3<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="3">▶ Watch this step</button>
+ <div class="bio-deal" style="margin:14px 0"><div class="price">$99 <small>one-time fee</small></div>
+ <p>Includes your unique .space domain and free hosting<br>We register your domain for you, or you can register it yourself<br>Renewal is about $22 a year after the first year</p>
+ <p><strong>No rent on the room<br>No ads<br>No attention tax<br>Existence stays free</strong></p>
+ <a class="bio-cta" href="mailto:brobots.space@gmail.com?subject=Claim%20my%20bowl%20—%20Biorama&body=Hi%2C%20I%20want%20to%20claim%20my%20bowl.%0A%0AName%3A%0AWhat%20I%20want%20my%20bowl%20to%20be%3A%0A">Claim your bowl — $99 once</a></div>
+ <div class="bubble"> Payment is by email for now — tap the button, send the note, and BroBots replies by hand<br>No card form on this site</div>
+ <button class="btn next">I sent the email</button>
+</section>
+
+<section class="step" data-t="Name it">
+ <h2>4. Name it</h2><p class="dim">Pick your bowl's name (your .space domain)</p>
+ <div class="vslot" data-video-slot="claim-step-4"><div>Video slot · Claim step 4<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="4">▶ Watch this step</button>
+ <div class="bubble"> What do you want your address to be?</div>
+ <input id="dom" placeholder="yourname" autocomplete="off" inputmode="url"> <p>Your bowl: <strong id="domout">yourname.space</strong></p>
+ <div class="note" id="deed-setup"> <strong>Your accounts, your deed</strong><br>Three quick steps, all free, all in your name:
+ <ol style="margin:10px 0 6px;padding-left:1.3em">
+ <li style="margin:6px 0"><strong>Create a free GitHub account</strong><br>Your bowl's code lives in your own GitHub repo</li>
+ <li style="margin:6px 0"><strong>Create a free Vercel account</strong><br>Your own hosting, in your name</li>
+ </ol>
+ <p style="margin:10px 0 4px"><strong>Your domain<br>Pick the path that suits you</strong></p>
+ <ol style="margin:6px 0 6px;padding-left:1.3em">
+ <li style="margin:6px 0"><strong>We set it up for you<br>This is the default, and what we recommend</strong><br>BroBots registers <strong id="domout2">yourname.space</strong>, with the first year included in the $99, and moves it straight into your own Vercel account, so it's in your name from minute one<br>We connect it and build your bowl<br>Renewal is about $22 a year after the first year</li>
+ <li style="margin:6px 0"><strong>Do it yourself</strong><br>Register your .space domain in your own name<br>We'll give you the step by step guide and connect it for you</li>
+ </ol>
+ Then your GitHub deploys to your Vercel<br>Your repo, your domain, your hosting</div>
+ <button class="btn next" id="domnext">My accounts are ready</button>
+</section>
+
+<section class="step" data-t="Meet Rama">
+ <h2>5. Meet Rama</h2><p class="dim">He introduces himself as your caretaker</p>
+ <div class="vslot" data-video-slot="claim-step-5"><div>Video slot · Claim step 5<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="5">▶ Watch this step</button>
+ <div class="bubble"> What should Rama call you?</div>
+ <input id="nm" placeholder="your name" autocomplete="given-name">
+ <div class="bubble"> What do you want this room to be for? Pick a starting point</div>
+ <div class="vars" id="vars"></div>
+ <button class="btn" id="meet">Say hi to Rama</button>
+ <details class="card" id="hod"><summary>Handoff sent to Rama (chat-protocol.md §2)</summary><pre id="hop" style="white-space:pre-wrap;font-size:.78rem;margin:8px 0 0"></pre></details>
+ <div class="rama-slot" data-rama></div>
+ <button class="btn next">Continue the preview</button>
+</section>
+
+<section class="step" data-t="Tell him what you want">
+ <h2>6. Tell him what you want</h2><p class="dim">"Set up my bowl, my name is ___, I want it to feel like ___"</p>
+ <div class="vslot" data-video-slot="claim-step-6"><div>Video slot · Claim step 6<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="6">▶ Watch this step</button>
+ <div class="bubble">"Set up my bowl<br>My name is <strong id="nmout">___</strong>, and I want it to feel like <input id="feel" placeholder="___" style="display:inline;width:auto">"</div>
+ <div class="bubble"> A one-line tagline, and a few words about you:</div>
+ <input id="tag" placeholder="tagline"><textarea id="bio" rows="3" placeholder="about you"></textarea>
+ <p class="dim">Live preview — morphs as you type:</p><iframe class="bowl" id="live" sandbox="allow-scripts" title="Live bowl preview" style="height:460px"></iframe>
+ <button class="btn next" id="build">Build it</button> <span class="dim">Sends your sentence to Rama as your first message</span>
+ <div class="rama-slot" data-rama></div>
+</section>
+
+<section class="step" data-t="He builds it">
+ <h2>7. He builds it</h2><p class="dim">Repo, domain, hosting, all wired, deed in your name</p>
+ <div class="vslot" data-video-slot="claim-step-7"><div>Video slot · Claim step 7<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="7">▶ Watch this step</button>
+ <div class="note">Preview only: the six placeholders were substituted into the shared template in your browser<br>Nothing was created, registered, or sent<br><span class="dim">Public key below is a preview stand-in — key generation is not defined in the contracts yet</span></div>
+ <pre class="card" id="vals" style="white-space:pre-wrap;font-size:.8rem"></pre>
+ <div class="rama-slot" data-rama></div>
+ <p class="dim">Template preview (the shared 12-file template with your six placeholders):</p>
+ <iframe class="bowl" id="pv" sandbox="allow-scripts" title="Bowl preview"></iframe>
+ <button class="btn" id="zip">Download this bowl (.zip)</button> <button class="btn next">Next</button>
+</section>
+
+<section class="step" data-t="Decorate">
+ <h2>8. Decorate</h2><p class="dim">Tell him what to change until it feels like yours<br>Undo anything</p>
+ <div class="vslot" data-video-slot="claim-step-8"><div>Video slot · Claim step 8<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="8">▶ Watch this step</button>
+ <p>From the live page: "Make the background darker" works<br>So does "this feels off, make it weirder"<br>If you don't like a change, say "undo that" — every edit is saved in your repo history</p>
+ <div class="rama-slot" data-rama></div>
+ <button class="btn next">Next</button>
+</section>
+
+<section class="step" data-t="First post">
+ <h2>9. First post</h2><p class="dim">Write something in your own room</p>
+ <div class="vslot" data-video-slot="claim-step-9"><div>Video slot · Claim step 9<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="9">▶ Watch this step</button>
+ <p class="dim">Posts are written through Rama (or directly in <code>content/posts/</code>)<br>Try: "Write a post called Hello that says: ___"</p>
+ <div class="rama-slot" data-rama></div>
+ <button class="btn next">Next</button>
+</section>
+
+<section class="step" data-t="Say hi to the street">
+ <h2>10. Say hi to the street</h2><p class="dim">Pin a note on the board, or push your post out to your socials</p>
+ <div class="vslot" data-video-slot="claim-step-10"><div>Video slot · Claim step 10<br><span style="font-weight:400">Rama tutorial</span></div></div>
+ <button class="btn ghost wstep" data-step="10">▶ Watch this step</button>
+ <div class="bio-prompt">"Pin a note on the communal board: 'come by'"</div>
+ <div class="bio-prompt">"Share my latest post to my socials"</div>
+ <a class="btn" href="board.html">See the board</a> <a class="btn ghost" href="directory.html">See the directory</a>
+ <p class="closer" style="font-weight:800;text-align:center;font-size:1.3rem;margin-top:24px">The goldfish finally gets to own the bowl</p>
+</section>
+<div id="rama-wrap" hidden><div id="rama"></div>
+ <details class="card" id="rbd"><summary>Rama's bowl right now (demo, updates after each change)</summary><iframe class="bowl" id="rbowl" sandbox="allow-scripts" title="Rama's demo bowl" style="height:520px"></iframe></details></div>
+<div id="diy-wrap" style="margin-top:28px"><section class="card" id="diy"><h2 style="margin-top:.2em"> Set it up yourself</h2>
+ <p> Rather do it on your own? You can<br>It takes about 30 minutes<br>No coding needed<br>Three steps, in this order</p>
+ <h3> 1. Download the starter pack</h3>
+ <ol><li>Tap the button below<br>A file called <strong>biorama-starter-pack.zip</strong> downloads</li>
+ <li>Open it (double-click on a computer)<br>You'll see a folder of files<br>That's your bowl</li>
+ <li>Leave the words in double curly brackets, like <code>{{OWNER_NAME}}</code>, as they are for now<br>They're blanks to fill in later</li></ol>
+ <p><a class="btn" href="media/biorama-starter-pack.zip" download>Download the starter pack (.zip)</a></p>
+ <h3> <span class="nw">2. Make a free GitHub account</span><br class="bm"> <span class="nw">and upload the pack</span></h3>
+ <ol><li>Go to <a href="https://github.com/signup" rel="noopener">github.com/signup</a><br>Sign up for free</li>
+ <li>Tap the <strong>+</strong> at the top, then <strong>New repository</strong></li>
+ <li>Give it a name, like <em>my-bowl</em><br>Choose <strong>Public</strong><br>Tap <strong>Create repository</strong></li>
+ <li>Tap <strong>uploading an existing file</strong></li>
+ <li>Drag in everything from <em>inside</em> the starter pack folder<br>Tap <strong>Commit changes</strong></li></ol>
+ <h3> <span class="nw">3. Make a free Vercel account,</span><br class="bm"> <span class="nw">import your repo,</span><br class="bm"> <span class="nw">connect your domain</span></h3>
+ <ol><li>Go to <a href="https://vercel.com/signup" rel="noopener">vercel.com/signup</a><br>Pick the free plan<br>Sign up with your GitHub account</li>
+ <li>Tap <strong>Add New…</strong>, then <strong>Project</strong></li>
+ <li>Find your <em>my-bowl</em> repo<br>Tap <strong>Import</strong>, then <strong>Deploy</strong><br>Your bowl is live</li>
+ <li>Open the project<br>Go to <strong>Settings</strong>, then <strong>Domains</strong></li>
+ <li>Type your <strong>.space</strong> domain<br>Tap <strong>Add</strong><br>Follow the on-screen steps</li></ol>
+ <p class="dim"> That's it<br>Your repo, your domain, your hosting — all in your name<br>Stuck? Email <a href="mailto:brobots.space@gmail.com?subject=Set%20it%20up%20yourself%20—%20help">brobots.space@gmail.com</a></p>
+</section>
+<p> <a href="setup.html">Open this guide on its own page →</a></p></div>
+<p style="margin-top:20px"><button class="btn ghost" id="back">← Back</button></p>
+</main>
+<script src="rama-config.js"></script><script src="vendor/jszip.min.js"></script><script src="bowlkit.js"></script><script src="nav.js?v=20261017c"></script><script src="fx.js"></script>
+<script>
+var S=[].slice.call(document.querySelectorAll('.step')),cur=0,TPL=null;
+var VARS=[['Portfolio','visual-first'],['Writing garden','text-first'],['Client-facing','bookings front and center'],['Personal shrine','maximalist, weird'],['Project lab','build log']];
+document.getElementById('vars').innerHTML=VARS.map(function(v,i){return '<label><input type="radio" name="v" value="'+v[0]+'"'+(i==1?' checked':'')+'><strong>'+v[0]+'</strong> — '+v[1]+'</label>'}).join('')+'<p class="dim">Variant bowls aren\'t built yet (Bowls team); every choice previews the base template</p>';
+document.getElementById('prog').innerHTML=S.map(function(){return '<i></i>'}).join('');
+function go(n){cur=Math.max(0,Math.min(S.length-1,n));S.forEach(function(s,i){s.classList.toggle('on',i==cur)});[].forEach.call(document.querySelectorAll('#prog i'),function(e,i){e.classList.toggle('on',i<=cur)});document.getElementById('stepno').textContent='Step '+(cur+1)+' of 10 — '+S[cur].dataset.t;document.querySelectorAll('video').forEach(function(v){v.pause()});segEnd=null;scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.next').forEach(function(b){b.addEventListener('click',function(){if(b.id==='build')build();go(cur+1)})});
+document.getElementById('back').onclick=function(){go(cur-1)};
+function stem(){return (document.getElementById('dom').value||'yourname').toLowerCase().replace(/\.space$/,'').replace(/[^a-z0-9-]/g,'')||'yourname'}
+document.getElementById('dom').oninput=function(){document.getElementById('domout').textContent=stem()+'.space';document.getElementById('domout2').textContent=stem()+'.space'};
+var built=null;
+function build(){var v=document.querySelector('input[name=v]:checked');var vals={OWNER_NAME:document.getElementById('nm').value||'Your Name',OWNER_TAGLINE:document.getElementById('tag').value||'Your tagline',OWNER_BIO:document.getElementById('bio').value||('I want it to feel like '+(document.getElementById('feel').value||'___')+'.'),BOWL_DOMAIN:stem()+'.space',BOWL_PUBLIC_KEY:'PREVIEW-KEY-NOT-REAL',CREATED_DATE:new Date().toISOString().slice(0,10)};
+document.getElementById('vals').textContent='Handoff data (shape pending chat-protocol.md):\nvariant: '+(v?v.value:'')+'\n'+Object.keys(vals).map(function(k){return '{{'+k+'}} = '+vals[k]}).join('\n');
+(TPL?Promise.resolve(TPL):loadBowl('bowl-template/')).then(function(t){TPL=t;built=substitute(t,vals);mountBowl(document.getElementById('pv'),built)})}
+document.getElementById('zip').onclick=function(){if(built)zipBowl(built,stem()+'-space-bowl')};
+function vals(){return {OWNER_NAME:document.getElementById('nm').value||'Your Name',OWNER_TAGLINE:document.getElementById('tag').value||'Your tagline',OWNER_BIO:document.getElementById('bio').value||('I want it to feel like '+(document.getElementById('feel').value||'___')+'.'),BOWL_DOMAIN:stem()+'.space',BOWL_PUBLIC_KEY:'PREVIEW-KEY-NOT-REAL',CREATED_DATE:new Date().toISOString().slice(0,10)}}
+var lt=null;function morph(){clearTimeout(lt);lt=setTimeout(function(){(TPL?Promise.resolve(TPL):loadBowl('bowl-template/')).then(function(t){TPL=t;var fr=document.getElementById('live');fr.style.transition='opacity .25s';fr.style.opacity=.4;fr.srcdoc=bowlDoc(substitute(t,vals()),'index.html');fr.onload=function(){fr.style.opacity=1}})},220)}
+['nm','feel','tag','bio','dom'].forEach(function(i){document.getElementById(i).addEventListener('input',morph)});morph();
+var SEG=[19.5, 29, 36, 41.5, 51.5, 61, 70, 79.5, 88.5, 97.5],segEnd=null,rv=document.getElementById('rv');
+document.querySelectorAll('.wstep').forEach(function(b){b.addEventListener('click',function(){var i=+b.dataset.step-1;var s=Math.max(0,SEG[i]-1),e=i<9?SEG[i+1]-1:null;segEnd=e;var go2=function(){rv.currentTime=s;rv.play()};if(rv.readyState<1){rv.load();rv.addEventListener('loadedmetadata',go2,{once:true})}else go2();document.getElementById('rvn').textContent='Playing step '+(i+1)+' of 10';document.getElementById('walk').scrollIntoView({behavior:'smooth'})})});
+rv.addEventListener('timeupdate',function(){if(segEnd&&rv.currentTime>=segEnd){rv.pause();segEnd=null}});
+var q=parseInt(new URLSearchParams(location.search).get('step')||'1',10);if(q>=7)build();go(q-1);
+</script>
+<script type="module">
+import { RamaShell } from './rama/shell.js';
+const wrap=document.getElementById('rama-wrap');
+const shell=new RamaShell(document.getElementById('rama'),{onFiles:(f)=>{const fr=document.getElementById('rbowl');fr.srcdoc=bowlDoc(f,'index.html');}});
+let started=false;
+function place(){const s=document.querySelector('section.step.on [data-rama]');if(s){s.appendChild(wrap);wrap.hidden=false}else wrap.hidden=true}
+new MutationObserver(place).observe(document.querySelector('main'),{subtree:true,attributes:true,attributeFilter:['class']});place();
+function nameV(){return document.getElementById('nm').value.trim()||'Friend'}
+document.getElementById('nm').addEventListener('input',()=>{document.getElementById('nmout').textContent=document.getElementById('nm').value||'___'});
+document.getElementById('meet').onclick=async()=>{const v=document.querySelector('input[name=v]:checked');
+ const payload={owner_name:nameV(),bowl_domain:stem()+'.space',variant:v?v.value:'',first_prompt:undefined};
+ const shown={...payload};delete shown.first_prompt;document.getElementById('hop').textContent=JSON.stringify(shown,null,2)+'\n\nNot sent yet (no GitHub App install in the demo): owner_github, repo, installation_id';
+ started=true;document.getElementById('meet').textContent='Start over with Rama';
+ await shell.handoff({...payload,_placeholders:{OWNER_TAGLINE:document.getElementById('tag').value,OWNER_BIO:document.getElementById('bio').value,CREATED_DATE:new Date().toISOString().slice(0,10)}});};
+document.getElementById('build').addEventListener('click',async()=>{if(!started){document.getElementById('meet').click();await new Promise(r=>setTimeout(r,50));}
+ const text='Set up my bowl. My name is '+nameV()+', and I want it to feel like '+(document.getElementById('feel').value.trim()||'___')+'.';
+ await shell.queue;shell.send({type:'say',text},text);});
+window.__ramaShell=shell;
+if(shell.t.mode==='service'){const d=document.getElementById('rbd');d.querySelector('iframe').remove();d.querySelector('summary').textContent='Bowl preview';const n=document.createElement('p');n.className='dim';n.innerHTML='The live demo bowl is stored by the Rama service; a file view for the site is not in the protocol yet (flagged)<br>Use the "Details" fold-out on each change';d.appendChild(n)}
+</script></body></html>

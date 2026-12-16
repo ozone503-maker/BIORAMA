@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "rosemary-tarot@2026-10-16T08:11:00-10:00",
+  "text": "Come by my bowl: Single Card Pulls & Spreads",
+  "topic": "Single Card Pulls & Spreads",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:11:00-10:00",
+  "pinned_at": "2026-10-16T08:11:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Whether it's one card or a full random layout, I'll guide you through with steady insight",
+  "why_source": "dossier · Outstanding Features #1 description (light trim: third person to first person) · roster.json",
+  "link": "bowls/rosemary-tarot/#feature-single-card-pulls-spreads",
+  "photo": "bowls/rosemary-tarot/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/rosemary-tarot.png)"
+}

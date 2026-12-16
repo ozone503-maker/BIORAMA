@@ -1,0 +1,30 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "The Glass Bees Archive's Bowl",
+  "home_page_url": "https://glass-bees.biorama.space/",
+  "feed_url": "https://glass-bees.biorama.space/feed.json",
+  "description": "The Glass Bees Archive's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is our room. We own it. Rama keeps it clean.\n\nThe Glass Bees: 200 shows, 4 EPs, 1 legendary breakup, 0 regrets. This bowl is the archive \u2014 setlists, flyers, bootlegs, lore.\n\nMaintained by the fans, for the fans.",
+      "date_published": "2026-10-16",
+      "shared": true
+    },
+    {
+      "id": "setlist-project",
+      "title": "The setlist project",
+      "content_text": "We're reconstructing every setlist from every show. 143 down, 57 to go.\n\nWere you there? Check the archives for your show and tell Rama what you remember. Every memory counts.",
+      "date_published": "2026-10-16",
+      "shared": true
+    },
+    {
+      "id": "best-show",
+      "title": "Best show: vote",
+      "content_text": "The eternal argument, now with a poll. Was it the warehouse in '17, the festival meltdown in '18, or the last show?\n\nVote in the guestbook. Choose wisely \u2014 friendships have ended over less.",
+      "date_published": "2026-10-16",
+      "shared": true
+    }
+  ]
+}

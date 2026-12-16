@@ -1,0 +1,33 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Ellis Ward's Bowl",
+  "home_page_url": "https://biorama.space/bowls/sample-writing-garden/",
+  "feed_url": "https://biorama.space/bowls/sample-writing-garden/feed.json",
+  "description": "Ellis Ward's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is my room. I own it. Rama keeps it clean.\n\nI'm Ellis. I write about attention — where it goes, who takes it, how to keep some for yourself. One essay a week, no paywall, no popups.\n\nWander the garden.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-writing-garden/"
+    },
+    {
+      "id": "infinite-scroll",
+      "title": "Against the infinite scroll",
+      "content_text": "The feed is not a window. It's a treadmill with scenery painted on.\n\nThis week's essay is about the three feeds I quit, what I replaced them with (this bowl, for one), and why my screen time dropped 40% without me trying.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-writing-garden/"
+    },
+    {
+      "id": "keeping-a-garden",
+      "title": "Notes on keeping a garden",
+      "content_text": "A garden beats a feed because a garden has seasons. Things grow, things get archived, nothing screams for your attention.\n\nOld essays live in the archives. Nothing is deleted — even the embarrassing early ones.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-writing-garden/"
+    }
+  ]
+}

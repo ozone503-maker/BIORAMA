@@ -1,0 +1,30 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Maya Chen's Bowl",
+  "home_page_url": "https://maya-chen.biorama.space/",
+  "feed_url": "https://maya-chen.biorama.space/feed.json",
+  "description": "Maya Chen's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is my room. I own it. Rama keeps it clean.\n\nI'm Maya \u2014 I shoot surfers at dawn. The portfolio lives here, the prints ship from here, and nothing here answers to an algorithm.\n\nSay hi in the guestbook.",
+      "date_published": "2026-10-16",
+      "shared": true
+    },
+    {
+      "id": "dawn-patrol",
+      "title": "New series: Dawn Patrol",
+      "content_text": "Twelve mornings, one break, zero crowds. Shot on film because digital never learned how 5:40am actually looks.\n\nThe full series is in the carousel. Prints are an edition of 25 \u2014 when they're gone, they're gone.",
+      "date_published": "2026-10-16",
+      "shared": true
+    },
+    {
+      "id": "commissions",
+      "title": "Commissions open for winter",
+      "content_text": "Booking two commission slots for the winter season. You, your board, your favorite break at first light.\n\nTell Rama: \"Book a commission with Maya\" and he'll sort the details.",
+      "date_published": "2026-10-16",
+      "shared": true
+    }
+  ]
+}

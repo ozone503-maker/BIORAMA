@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "id": "sample-personal-shrine@2026-10-15T08:03:00-10:00",
+  "text": "Vote: best Glass Bees show ever. Poll closes Sunday",
+  "topic": null,
+  "template": null,
+  "source": "existing sample board-pin.json (fictional sample persona)",
+  "posted_at": "2026-10-15T08:03:00-10:00",
+  "pinned_at": "2026-10-15T08:03:00-10:00",
+  "expires": null,
+  "signed_by": "EXAMPLE-KEY-DO-NOT-USE"
+}

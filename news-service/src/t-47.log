@@ -1,0 +1,78 @@
+{
+ "key": "hawaii",
+ "ok": true,
+ "items": [
+  {
+   "headline": "HMSA dropping 16,000 seniors from Medicare Advantage plan",
+   "summary": "Hawaii News Now reports thousands of kupuna are seeking new coverage after HMSA began removing 16,000 Akamai Advantage Complete Plus members, citing restricted federal funding and rising medical costs",
+   "handle": "HawaiiNewsNow",
+   "urls": [
+    "https://x.com/HawaiiNewsNow/status/2111327402840240410"
+   ]
+  },
+  {
+   "headline": "Man critically injured in Young Street stabbing",
+   "summary": "Honolulu EMS said a man in his 40s suffered life-threatening stab wounds Friday night on the 1100 block of Young Street and was taken to the emergency room in critical condition",
+   "handle": "HawaiiNewsNow",
+   "urls": [
+    "https://x.com/HawaiiNewsNow/status/2111373978430247406"
+   ]
+  },
+  {
+   "headline": "New playgrounds planned in Waiʻanae and ʻĀina Haina",
+   "summary": "KHON2 reports the Waiʻanae Valley Homestead project, shaped with community input, will include slides, climbing structures, swings, educational panels and shaded play areas",
+   "handle": "KHONnews",
+   "urls": [
+    "https://x.com/KHONnews/status/2111381720159129683"
+   ]
+  },
+  {
+   "headline": "Star-Advertiser runs wetlands column in ʻŌlelo Hawaiʻi",
+   "summary": "The column says each island has wetlands, but some areas have been developed for human occupation, development that profits some while putting others at risk",
+   "handle": "StarAdvertiser",
+   "urls": [
+    "https://x.com/StarAdvertiser/status/2111411920678928648"
+   ]
+  },
+  {
+   "headline": "Strong trade winds and windward showers in weekend forecast",
+   "summary": "KHON2 forecasts sunshine with passing windward showers and strong trade winds this weekend, while also tracking a potential super typhoon headed toward Guam and the Marianas",
+   "handle": "KHONnews",
+   "urls": [
+    "https://x.com/KHONnews/status/2110979049933934613"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "cited": 26,
+ "secs": 44,
+ "usage": {
+  "input_tokens": 22258,
+  "input_tokens_details": {
+   "cached_tokens": 11776
+  },
+  "output_tokens": 4000,
+  "output_tokens_details": {
+   "reasoning_tokens": 3135
+  },
+  "total_tokens": 26258,
+  "num_sources_used": 0,
+  "num_server_side_tools_used": 6,
+  "cost_in_usd_ticks": 1908520000,
+  "server_side_tool_usage_details": {
+   "web_search_calls": 0,
+   "x_search_calls": 6,
+   "x_posts_fetched": 28,
+   "x_users_fetched": 0,
+   "code_interpreter_calls": 0,
+   "file_search_calls": 0,
+   "mcp_calls": 0,
+   "document_search_calls": 0,
+   "image_generation_calls": 0
+  },
+  "context_details": {
+   "input_tokens": 11482,
+   "output_tokens": 3139
+  }
+ }
+}

@@ -1,0 +1,93 @@
+# Rama guard: a tripwire that lives in YOUR repo, where Rama can't write.
+#
+# Rama's engine already refuses to commit outside its allow-list. This is the
+# second lock, for the day something goes wrong on Rama's side. On every push to
+# main it looks at commits made by the Rama app. If one touched a file outside
+# the allow-list, or put an unshared item or HTML into feed.json, this workflow
+# reverts that commit and opens an issue so you know.
+#
+# Rama's GitHub App has no "workflows" permission, so GitHub itself stops Rama
+# from editing or deleting this file.
+
+name: rama-guard
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    env:
+      RAMA_BOT: ${{ vars.RAMA_BOT_NAME || 'biorama-rama[bot]' }}
+      BEFORE: ${{ github.event.before }}
+      AFTER: ${{ github.event.after }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check Rama's commits
+        id: check
+        run: |
+          node - <<'EOF'
+          const { execFileSync } = require('node:child_process');
+          const fs = require('node:fs');
+          const git = (...a) => execFileSync('git', a, { encoding: 'utf8' }).trim();
+          const zero = /^0+$/.test(process.env.BEFORE || '');
+          const range = zero ? process.env.AFTER : `${process.env.BEFORE}..${process.env.AFTER}`;
+          const lines = git('log', '--format=%H%x09%an', range).split('\n').filter(Boolean);
+          const allowed = [
+            (p) => p === 'feed.json',
+            (p) => p === 'board-pin.json',
+            (p) => p === 'theme.css' || /^css\/[a-z0-9._/-]+\.css$/.test(p),
+            (p) => p === 'agent/taste.md' || p === 'agent/boundaries.md',
+            (p) => /^content\/[a-z0-9._/-]+\.(md|txt|json)$/.test(p),
+            (p) => /^(content|assets|images)\/[a-z0-9._/-]+\.(png|jpe?g|gif|webp|avif)$/.test(p)
+          ];
+          const bad = [];
+          for (const line of lines) {
+            const [sha, author] = line.split('\t');
+            if (author !== process.env.RAMA_BOT) continue;
+            const paths = git('diff-tree', '--no-commit-id', '--name-only', '-r', '--root', sha).split('\n').filter(Boolean);
+            const reasons = [];
+            for (const p of paths) {
+              if (p.split('/').some((s) => s === '..' || s.startsWith('.git')) || !allowed.some((t) => t(p))) reasons.push(`touched ${p}, which is outside Rama's allow-list`);
+            }
+            if (paths.includes('feed.json')) {
+              try {
+                const feed = JSON.parse(git('show', `${sha}:feed.json`));
+                for (const item of feed.items || []) {
+                  if (!item || item.shared !== true) reasons.push('put an unshared item into feed.json');
+                  if (item && 'content_html' in item) reasons.push('put HTML into feed.json');
+                }
+              } catch (e) { reasons.push('left feed.json unreadable'); }
+            }
+            if (reasons.length) bad.push({ sha, reasons: [...new Set(reasons)] });
+          }
+          fs.writeFileSync('rama-guard-report.json', JSON.stringify(bad));
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, `bad=${bad.length}\n`);
+          console.log(bad.length ? JSON.stringify(bad, null, 2) : 'All Rama commits are inside the lines.');
+          EOF
+
+      - name: Revert and tell the owner
+        if: steps.check.outputs.bad != '0'
+        run: |
+          git config user.name "rama-guard"
+          git config user.email "rama-guard@users.noreply.github.com"
+          for sha in $(node -e "for (const b of require('./rama-guard-report.json')) console.log(b.sha)"); do
+            git revert --no-edit "$sha"
+          done
+          git push origin HEAD:main
+          body=$(node -e "
+            const r = require('./rama-guard-report.json');
+            console.log('The guard in your repo stopped some of Rama\'s commits and reverted them. Your bowl is back to how it was.\n');
+            for (const b of r) console.log('- ' + b.sha.slice(0, 7) + ': ' + b.reasons.join('; '));
+            console.log('\nNothing for you to fix. If this keeps happening, revoke Rama from your GitHub settings and tell BroBots.');
+          ")
+          gh issue create --title "Rama guard reverted a change" --body "$body"

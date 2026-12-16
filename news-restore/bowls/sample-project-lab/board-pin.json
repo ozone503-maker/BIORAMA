@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "id": "sample-project-lab@2026-10-15T08:04:00-10:00",
+  "text": "Failure #12 posted. The fan melted. Again",
+  "topic": null,
+  "template": null,
+  "source": "existing sample board-pin.json (fictional sample persona)",
+  "posted_at": "2026-10-15T08:04:00-10:00",
+  "pinned_at": "2026-10-15T08:04:00-10:00",
+  "expires": null,
+  "signed_by": "EXAMPLE-KEY-DO-NOT-USE"
+}

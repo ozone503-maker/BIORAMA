@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Courier+Prime:wght@700&display=swap">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css">
+<title>The Apartment — Biorama (preview)</title>
+<meta name="description" content="The Apartment: the building where every Biorama bowl lives. The board holds one invitation per resident, newest first">
+<style>
+/* The Apartment. One note per resident, newest first. No counts, no likes, no ranking */
+html{font-size:clamp(16px,.45vw + 10px,34px);-webkit-text-size-adjust:100%}
+body.apt{--ink:#f5efe4;--dim2:rgba(245,239,228,.7);--teal:#4FE3AE;--sky:#3CA9E5;--amber:#fcae4c;--edge:rgba(255,255,255,.14);overflow-x:hidden}
+body.apt main.apt-main{max-width:none;width:min(100% - 2rem,124rem);margin:0 auto;padding:clamp(1rem,2.4vw,3rem) 0 4rem}
+.nw{white-space:nowrap}
+.apt-head{text-align:left;padding:clamp(.5rem,2vw,2.5rem) 0 clamp(1rem,2vw,2rem)}
+.apt-head .stamp{margin:0 0 .5rem;font:700 .78rem/1.4 'Courier Prime',ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)!important}
+.apt-h1{margin:0;font-family:'Archivo Black',Impact,'Arial Black',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;font-size:clamp(2rem,min(8.6vw,5.4rem),5.4rem);background:linear-gradient(95deg,#fff 0%,var(--teal) 45%,var(--sky) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.apt-lede{margin:.9rem 0 0;font-size:clamp(1.05rem,.9rem + .6vw,1.5rem);line-height:1.45;color:var(--ink)}
+.apt-lede .dim2{color:var(--dim2)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem;margin:0 0 .8rem}
+.sec-head h2{margin:0;font:700 .85rem/1.3 'Courier Prime',ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.sec-head a{display:inline-flex;align-items:center;min-height:48px;color:var(--sky);font-weight:700;text-underline-offset:.2em}
+/* Wide screens: board on the left (the heart), residents panel on the right, X-style */
+.apt-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"res" "board";gap:0 clamp(1.5rem,2.5vw,4rem)}
+.apt-grid>.residents{grid-area:res}.apt-grid>.board{grid-area:board;min-width:0}
+@media(min-width:1200px){.apt-grid{grid-template-columns:minmax(0,1fr) clamp(17rem,21vw,30rem);grid-template-areas:"board res"}.apt-grid>.residents{margin:0}}
+/* Residents: compact strip on phones (scrolls sideways inside itself), wrapping grid on wide screens */
+.residents{margin:0 0 clamp(1.5rem,2.5vw,3rem)}
+.res-strip{list-style:none;margin:0;padding:0 0 .5rem;display:grid;grid-auto-flow:column;grid-auto-columns:4.9rem;gap:.5rem;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.res-strip li{scroll-snap-align:start;min-width:0}
+.res-strip a{display:flex;flex-direction:column;align-items:center;gap:.35rem;min-height:48px;padding:.5rem .25rem;border-radius:14px;color:var(--ink);text-decoration:none;text-align:center;font-size:.78rem;line-height:1.2;font-weight:600}
+.res-strip a:hover,.res-strip a:focus-visible{background:rgba(79,227,174,.12)}
+.res-strip img{width:3.4rem;height:3.4rem;border-radius:50%;object-fit:cover;background:#111;box-shadow:0 0 0 2px rgba(79,227,174,.55)}
+.res-strip span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;width:100%;overflow:hidden;overflow-wrap:break-word}
+@media(min-width:1200px){.res-strip{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(auto-fill,minmax(6.2rem,1fr));overflow:visible;padding:0;gap:.25rem}.res-strip img{width:3rem;height:3rem}}
+/* The board: X-like stream of notes, newest first; more columns as the screen grows */
+.feed{list-style:none;margin:0;padding:0;display:grid;gap:clamp(.8rem,1.1vw,1.6rem);grid-template-columns:repeat(auto-fill,minmax(min(100%,23rem),1fr))}
+.apt-note{min-width:0}
+.apt-note article{height:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.9rem;padding:clamp(1rem,1.2vw,1.6rem) clamp(1rem,1.2vw,1.6rem) clamp(1rem,1.2vw,1.6rem) clamp(1.2rem,1.4vw,1.9rem);border-radius:clamp(16px,1.1vw,30px);background:linear-gradient(165deg,#1a2422,#0f1413);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 1rem 2.2rem -1.2rem rgba(0,0,0,.8);position:relative;overflow:hidden}
+.apt-note article::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--teal),var(--sky))}
+.apt-note .av{width:3.4rem;height:3.4rem;border-radius:50%;object-fit:cover;background:#111;box-shadow:0 0 0 2px rgba(255,255,255,.18)}
+.apt-note .nb{min-width:0;display:flex;flex-direction:column;gap:.45rem}
+.apt-note .who{margin:0;font-weight:700;font-size:1rem;line-height:1.25;color:var(--ink)}
+.apt-note .txt{margin:0;flex:1;overflow-wrap:anywhere}
+.apt-note .kick{display:block;font:700 .74rem/1.35 'Courier Prime',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.apt-note .topic{display:block;margin-top:.2rem;font-family:'Archivo Black',Impact,sans-serif;font-weight:400;font-size:clamp(1.25rem,1.05rem + .45vw,1.7rem);line-height:1.15;color:#fff}
+.apt-note .plain{display:block;font-size:1.1rem;line-height:1.4;color:#fff}
+.apt-note .visit{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:8.5rem;margin-top:.3rem;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;color:#06231c;text-decoration:none;background:linear-gradient(120deg,var(--teal),var(--sky));box-shadow:0 .5rem 1.4rem -.6rem var(--teal)}
+.apt-note .visit:hover,.apt-note .visit:focus-visible{filter:brightness(1.1);color:#06231c}
+.foot{margin:clamp(1.5rem,2vw,2.5rem) 0 0;line-height:1.6;font-size:.9rem}
+.foot a{color:var(--sky)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media(min-width:2400px){body.apt .apt-head{padding-top:2.5rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head>
+<body class="factory apt"><main class="apt-main">
+<header class="apt-head">
+  <p class="stamp">Biorama · <span class="nw">Where every bowl lives</span></p>
+  <h1 class="apt-h1"><span class="nw">The Apartment</span></h1>
+  <p class="apt-lede"><span class="nw">Every note is an invitation</span><br><span class="dim2"><span class="nw">One note per resident</span> · <span class="nw">Newest first</span></span></p>
+</header>
+<div class="apt-grid">
+<section class="residents" aria-labelledby="res-h">
+  <div class="sec-head"><h2 id="res-h">Residents</h2><a href="directory.html">Full directory</a></div>
+  <ul class="res-strip" id="residents"></ul>
+</section>
+<section class="board" aria-labelledby="board-h">
+  <div class="sec-head"><h2 id="board-h">The board</h2></div>
+  <ol class="feed" id="feed"><li class="dim">Loading the board</li></ol>
+  <p class="dim foot">A new note replaces the old one, which moves to Old notes in that bowl<br>BroBot notes quote each bot's dossier · Sample bowls are made-up personas<br><a href="data/board.json">board.json</a> · <a href="claim.html">Claim your own bowl · $99 one-time</a></p>
+</section>
+</div>
+</main>
+<script src="nav.js?v=20261017c"></script><script src="fx.js"></script>
+<script>
+// Everything from board.json goes on the page with textContent. Nothing in a note can run code here
+(function(){
+  function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=String(x);return n}
+  function nodot(s){return String(s||'').trim().replace(/\.$/,'')}
+  function safeUrl(u){u=String(u||'');return /^(bowls|media)\/[a-z0-9\-\/]+(\.jpg)?\/?$/i.test(u)?u:''}
+  fetch('data/board.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('board');return r.json()}).then(function(d){
+    var pre=String(d.template||'').split('{topic}')[0];
+    var res=document.getElementById('residents');res.textContent='';
+    (d.residents||[]).forEach(function(r){var href=safeUrl(r.url);if(!href)return;var li=el('li'),a=el('a');a.href=href;
+      var im=el('img');im.src=safeUrl(r.avatar);im.alt='';im.loading='lazy';im.width=120;im.height=120;a.appendChild(im);a.appendChild(el('span',null,r.name));a.title=r.name;li.appendChild(a);res.appendChild(li)});
+    var feed=document.getElementById('feed');feed.textContent='';
+    var seen={};
+    (d.notes||[]).slice().sort(function(a,b){return Date.parse(b.posted_at)-Date.parse(a.posted_at)}).forEach(function(n){
+      if(seen[n.slug])return;seen[n.slug]=1; /* one note per owner, always */
+      var href=safeUrl(n.url);if(!href||!n.text)return;
+      var li=el('li','apt-note'),art=el('article');
+      var im=el('img','av');im.src=safeUrl(n.avatar);im.alt='';im.loading='lazy';im.width=120;im.height=120;art.appendChild(im);
+      var nb=el('div','nb');nb.appendChild(el('p','who',n.name));
+      var t=nodot(n.text),p=el('p','txt');
+      if(pre&&t.indexOf(pre)===0){p.appendChild(el('span','kick',pre.replace(/:\s*$/,'')));p.appendChild(el('span','topic',t.slice(pre.length)))}else p.appendChild(el('span','plain',t));
+      nb.appendChild(p);
+      var a=el('a','visit','Visit bowl');a.href=href;a.setAttribute('aria-label','Visit '+n.name+"'s bowl");nb.appendChild(a);
+      art.appendChild(nb);li.appendChild(art);feed.appendChild(li)});
+    if(!feed.children.length)feed.appendChild(el('li','dim','The board is quiet right now'));
+  }).catch(function(){var f=document.getElementById('feed');f.textContent='';f.appendChild(el('li','dim','The board is unavailable right now'))});
+})();
+</script></body></html>

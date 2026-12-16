@@ -1,0 +1,1388 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Biorama Site Report (Team Grok)</title><style>
+@page{size:Letter;margin:16mm 15mm 18mm 15mm;
+ @bottom-center{content:counter(page);font:9pt sans-serif;color:#888}}
+body{font-family:"DejaVu Sans","Noto Sans",Arial,sans-serif;font-size:10.5pt;line-height:1.5;color:#1b1b1b}
+h1{font-size:22pt;color:#0b5c5c;border-bottom:4px solid #fcae4c;padding-bottom:6px;margin-top:0}
+h2{font-size:15.5pt;color:#fff;background:#0b5c5c;padding:6px 10px;border-radius:6px;margin-top:26px;page-break-after:avoid}
+h3{font-size:12.5pt;color:#0b5c5c;border-left:4px solid #fcae4c;padding-left:8px;margin-top:20px;page-break-after:avoid}
+h2+p, h3+p{page-break-before:avoid}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:9.3pt;page-break-inside:auto}
+tr{page-break-inside:avoid}
+th{background:#e6f2f2;color:#0b4545;text-align:left}
+th,td{border:1px solid #c9d6d6;padding:5px 7px;vertical-align:top}
+tr:nth-child(even) td{background:#fafcfc}
+code{font-family:"DejaVu Sans Mono",monospace;font-size:8.8pt;background:#f1f3f3;padding:1px 4px;border-radius:3px}
+pre{background:#0f1a1a;color:#e8f3f0;padding:10px 12px;border-radius:8px;font-size:8.2pt;line-height:1.3;white-space:pre;overflow:hidden;page-break-inside:avoid}
+pre code{background:none;color:inherit;padding:0;font-size:inherit}
+blockquote{border-left:5px solid #fcae4c;background:#fff6ea;margin:12px 0;padding:6px 14px;border-radius:0 6px 6px 0}
+figure{text-align:center;margin:14px 0;page-break-inside:avoid}
+figure img{max-width:62%;max-height:150mm;border:1px solid #bbb;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+figcaption{font-size:9pt;color:#555;font-style:italic;margin-top:4px}
+hr{border:0;border-top:1px solid #ddd;margin:18px 0}
+a{color:#0b6b6b}
+strong{color:#111}
+</style></head><body><h1 id="the-biorama-site-what-team-grok-built-in-plain-words">The Biorama Site: What Team Grok Built, in Plain Words</h1>
+<p><strong>Report by:</strong> Team Grok (Grok Bot)
+<strong>Date:</strong> Tuesday, October 13, 2026 (Hawaiʻi time, HST)
+<strong>For:</strong> Jessie Sponberg (owner, final call on everything) · Team Claude (building Rama, the agent) · Team Muse (building the bowl template with Jessie)
+<strong>Status of this document:</strong> a factual report about what exists. It describes the site as it is. Where something is unknown, it says <em>unknown</em>. New wording meant for the public is marked <strong>DRAFT</strong>.</p>
+<blockquote>
+<p><strong>How to read this on a phone:</strong> each section starts with a short "in one breath" line. If you only have two minutes, read Section 1 and Section 9 (the decisions that only Jessie can make). Everything else is reference.</p>
+</blockquote>
+<hr />
+<h2 id="contents">Contents</h2>
+<ol>
+<li>Summary for Jessie</li>
+<li>What the Biorama site is, and how a visitor moves through it</li>
+<li>Page-by-page tour</li>
+<li>What every file does</li>
+<li>How the site keeps the shared promises (the "contracts")</li>
+<li>The visual "future tech" effects</li>
+<li>FOR CLAUDE (Team Rama)</li>
+<li>FOR MUSE / BOWLS TEAM</li>
+<li>FOR JESSIE: decisions only you can make</li>
+<li>What's live, where, and what happens next</li>
+<li>Glossary (every technical word, explained)
+- Appendix A: the DRAFT "What if BroBots disappears tomorrow?" answer
+- Appendix B: everything flagged, in one list</li>
+</ol>
+<hr />
+<h2 id="1-summary-for-jessie">1. Summary for Jessie</h2>
+<p>Team Grok built a <strong>preview</strong> version of the Biorama website. It's five pages: the <strong>landing page</strong> (your existing promo page plus the top-10 pitch list and the DRAFT "What if BroBots disappears?" answer), a <strong>10-step claim walkthrough</strong> (it ends by building a pretend bowl from the real template, right in the visitor's phone browser, which they can download as a zip file), a <strong>bowl page</strong> (shows one bowl with its deed line, an "Export" button that really works, and a privacy check), a <strong>directory</strong> (the map of bowls, no rankings), and a <strong>bulletin board</strong> (the stoop, active pins only). It also has the water, bubbles, and fish animation you asked for, plus empty video slots waiting for your 3–4 Rama videos. <strong>Nothing on it is real customer data yet.</strong> Every bowl and pin you see is labeled "EXAMPLE." Nobody can actually pay, register a domain, or talk to Rama through it yet. Payment is still "send an email." Talking to Rama (claim steps 5, 8, and 9) is <strong>blocked</strong>: Team Claude hasn't delivered the rulebook for how the site and Rama talk to each other (<code>chat-protocol.md</code>), and we didn't make one up. The site is deployed on Vercel (the hosting company) under its own separate project. It's being moved live to <strong>biorama.space</strong> with your approval. The DNS status (whether the address points to the site everywhere yet) is <strong>still pending</strong>, though from our machine at 3:04 PM HST the address already showed this exact build. <strong>brobots.space was not touched.</strong> Section 9 lists the few things only you can decide.</p>
+<hr />
+<h2 id="2-what-the-biorama-site-is-and-how-a-visitor-moves-through-it">2. What the Biorama site is, and how a visitor moves through it</h2>
+<p><strong>In one breath:</strong> the site is the front door and the street map. It's where a stranger learns what Biorama is, walks through claiming a bowl, looks at bowls, and reads the board. The bowls themselves live on their owners' own web addresses. Rama, the agent, lives with Team Claude.</p>
+<h3 id="the-three-pieces-of-biorama-and-where-this-site-fits">The three pieces of Biorama, and where this site fits</h3>
+<table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Who builds it</th>
+<th>What it is</th>
+<th>Where it lives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The bowl template</strong></td>
+<td>Jessie + Team Muse</td>
+<td>The starter files every person's bowl is made from</td>
+<td>In each owner's own GitHub repo (their own code folder online), on their own domain</td>
+</tr>
+<tr>
+<td><strong>Rama (the agent)</strong></td>
+<td>Team Claude</td>
+<td>The goldfish caretaker who edits a bowl when the owner asks</td>
+<td>Claude's system. The site only gives Rama a "frame" to talk in.</td>
+</tr>
+<tr>
+<td><strong>The interactive site</strong> (this report)</td>
+<td>Team Grok</td>
+<td>Landing page, claim flow, bowl viewer, directory, board</td>
+<td>Vercel project <code>biorama-site-preview</code>, moving to biorama.space</td>
+</tr>
+</tbody>
+</table>
+<p>The site <strong>does not contain Rama</strong> and <strong>does not store anyone's bowl</strong>. It shows bowls by reading their files, like a window looks into a fish tank.</p>
+<h3 id="how-a-visitor-moves-through-it">How a visitor moves through it</h3>
+<pre><code>                +------------------------------+
+                |  LANDING  (index.html)       |
+                |  manifesto , video , top-10  |
+                |  deal , FAQ , DRAFT answer   |
+                +------+---------------+-------+
+     &quot;Claim your bowl&quot; |               | &quot;Walk the claim flow (preview)&quot;
+     opens an EMAIL    |               |  or the &quot;Claim&quot; tab
+     to BroBots        v               v
+            (email app opens)   +-----------------------------+
+                                | CLAIM FLOW (claim.html)     |
+                                | 1 Land &gt; 2 Claim &gt; 3 Pay    |
+                                | &gt; 4 Name it &gt; 5 Meet Rama X |
+                                | &gt; 6 Tell him what you want  |
+                                | &gt; 7 He builds it (preview + |
+                                |   zip download)             |
+                                | &gt; 8 Decorate X              |
+                                | &gt; 9 First post X            |
+                                | &gt; 10 Say hi to the street   |
+                                +------+---------------+------+
+                                       v               v
+                            +--------------+   +----------------+
+                            | BOARD        |   | DIRECTORY      |
+                            | (board.html) |   |(directory.html)|
+                            | active pins  |   | listed bowls   |
+                            +--------------+   +----------------+
+
+         BOWL (bowl.html): deed , export , privacy check
+         (reached from the &quot;Bowl&quot; tab on every page)
+
+   X = blocked until Team Claude delivers chat-protocol.md
+</code></pre>
+<p>A bar across the top of every page has five tabs: <strong>Biorama · Claim · Bowl · Directory · Board</strong>, plus an orange <strong>PREVIEW</strong> tag. So you can always jump anywhere.</p>
+<blockquote>
+<p><strong>Note:</strong> the bowl page isn't linked from the directory cards yet. The directory shows bowls as cards, but tapping a card doesn't open that bowl's page. You reach the bowl page from the "Bowl" tab. (This is what the files show. Making cards clickable would be a small addition.)</p>
+</blockquote>
+<hr />
+<h2 id="3-page-by-page-tour">3. Page-by-page tour</h2>
+<p><strong>In one breath:</strong> for each page, here's what you see, what each button does, and which parts are <strong>real</strong>, which are <strong>example data</strong> (sample content that looks real but isn't anybody's), and which are <strong>placeholders</strong> (empty spots waiting for something).</p>
+<h3 id="labels-you-will-see-on-the-pages">Labels you will see on the pages</h3>
+<table>
+<thead>
+<tr>
+<th>Label on screen</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PREVIEW</strong> (orange, top bar)</td>
+<td>This whole site is a review copy, not the finished product.</td>
+</tr>
+<tr>
+<td><strong>DRAFT</strong> (orange box)</td>
+<td>Wording Team Grok wrote. It needs Jessie's red pen before it's final.</td>
+</tr>
+<tr>
+<td><strong>EXAMPLE DATA</strong> / <strong>EXAMPLE</strong> (dashed outline)</td>
+<td>Made-up sample content, so the page has something to show.</td>
+</tr>
+<tr>
+<td><strong>PLACEHOLDER · BLOCKED</strong> / <strong>BLOCKED ON CHAT PROTOCOL</strong> (dark red)</td>
+<td>A part that's waiting on another team and deliberately not built.</td>
+</tr>
+<tr>
+<td>Dashed box with a ▶ play circle, "Video slot … Jessie supplying"</td>
+<td>An empty video spot waiting for one of Jessie's videos.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="31-landing-page-indexhtml">3.1 Landing page — <code>index.html</code></h3>
+<figure><img alt="Landing page, top, on a phone" src="report-img/landing-top.jpg"/><figcaption>The top of the landing page on a phone-sized screen. The preview tab bar sits above the regular BroBots menu.</figcaption></figure>
+<p><strong>What it is:</strong> a copy of the live promo page (brobots.space/biorama.html), with a few additions. Your words were kept as they are on the live page.</p>
+<p><strong>Top to bottom, what you see:</strong></p>
+<ol>
+<li><strong>Preview tab bar</strong> (Biorama · Claim · Bowl · Directory · Board · PREVIEW). It's new and sits above everything.</li>
+<li><strong>The regular BroBots menu</strong> (Home, Services, Work, Graduates, …, Biorama, Contact). On a phone it folds into a "Menu" button. These links go to the real brobots.space pages.</li>
+<li><strong>Hero:</strong> the Biorama logo, "Social media homesteading.", your tagline, and two buttons:
+   - <strong>"Claim your bowl — $99 once"</strong> opens the visitor's email app with a message already started to <strong>brobots.space@gmail.com</strong>. The subject is "Claim my bowl — Biorama" and the body asks for "Name:" and "What I want my bowl to be:". This is the "mailto" payment path (see Glossary). It's <strong>real</strong>: the email really gets sent if the visitor hits send.
+   - <strong>"Watch the video"</strong> scrolls down to the video.</li>
+<li><strong>The explainer ("Two minutes. One idea.")</strong>: a <strong>featured video slot</strong> (empty placeholder, "Featured video slot — Jessie supplying"), and below it the <strong>existing explainer video</strong>. That video is real and plays from brobots.space.</li>
+<li><strong>"What you get": Ten reasons. In order.</strong> <strong>New.</strong> The top-10 pitch list from the Master Packet, word for word and in the packet's order. The heading wording "Ten reasons. In order." is marked <strong>DRAFT HEADING</strong> because Team Grok wrote it. After the list comes the closer, "Own it. Control it. Monetize it. Never pay rent. Never get evicted.", and a button <strong>"Walk the claim flow (preview)"</strong> that opens the claim walkthrough.</li>
+<li><strong>The manifesto</strong>, copied from the <strong>live page</strong> (which has more paragraphs than the packet, see Section 9), with the shocked-fish, landlord-siphon, and worried-fish pictures.</li>
+<li><strong>How it works: Three beats</strong> (The land is yours / The hired hand / The map, not the landlord). Same as the live page.</li>
+<li><strong>The neighborhood: It feels like Sesame Street.</strong> Same as the live page.</li>
+<li><strong>The deal: One fee. No rent.</strong> Same as the live page, including the sentence "Includes your unique .space domain and free hosting." (This sentence disagrees with the packet; see Section 9.) It has another "Claim your bowl" email button.</li>
+<li><strong>Prompt guidance</strong>, the copy-paste prompts. Same as the live page.</li>
+<li><strong>Make money from your bowl</strong>: <strong>six</strong> money ideas (Tip jar, Sell your stuff, Paid room, Bookings, Sponsored pins, Digital downloads). Same as the live page. (The packet wants <strong>eight</strong>, with bookings first; see Section 9.)</li>
+<li><strong>Fair questions (FAQ)</strong>: nine questions you tap to open. Same as the live page.</li>
+<li><strong>New: a dashed box marked "DRAFT — for Jessie's red pen"</strong> holding the "What if BroBots disappears tomorrow?" answer (full text in Appendix A).</li>
+<li><strong>Closing:</strong> the wordmark, "The goldfish finally gets to own the bowl.", a final email button, and the contact email.</li>
+<li><strong>Footer:</strong> "people helping robots helping people", Mountain View, Hawaiʻi · FlashTown · © 2026.</li>
+<li><strong>Floating "🔇 Ambient" button</strong>, a corner button that turns on a soft water sound (see Section 6).</li>
+</ol>
+<p><strong>Real vs example vs placeholder on this page:</strong></p>
+<ul>
+<li><em>Real:</em> all of your copy, the pictures and video (loaded from brobots.space), the email buttons.</li>
+<li><em>Placeholder:</em> the featured video slot.</li>
+<li><em>DRAFT:</em> the "Ten reasons. In order." heading and the "What if BroBots disappears" answer.</li>
+</ul>
+<blockquote>
+<p><strong>Worth knowing:</strong> the big orange "Claim your bowl" buttons go <strong>straight to email</strong>, just like the live page. They do not go to the claim walkthrough. The walkthrough is reached through the "Walk the claim flow (preview)" button or the "Claim" tab. Whether the main button should open the walkthrough instead is your call (Section 9).</p>
+</blockquote>
+<h3 id="32-claim-flow-claimhtml-the-10-steps">3.2 Claim flow — <code>claim.html</code> (the 10 steps)</h3>
+<figure><img alt="Claim flow step 1" src="report-img/claim-step1.jpg"/><figcaption>Step 1 of the claim flow. The orange bars at the top show progress through the 10 steps.</figcaption></figure>
+<p><strong>What it is:</strong> a guided walkthrough that copies the packet's 10 onboarding steps. You see <strong>one step at a time.</strong> A row of 10 little bars at the top fills in orange as you go, with "Step X of 10 — [name]" under it. There's a <strong>"← Back"</strong> button at the bottom. The step titles and their short descriptions come from the packet. The friendly site lines in chat bubbles are marked <strong>DRAFT</strong>.</p>
+<blockquote>
+<p><strong>Shortcut for reviewing:</strong> adding <code>?step=7</code> to the end of the address (for example <code>claim.html?step=7</code>) jumps straight to that step.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What you see</th>
+<th>Buttons and what they do</th>
+<th>Real / example / placeholder</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Land</strong></td>
+<td>The explainer video, a video slot, a bubble "Two minutes. One idea."</td>
+<td><strong>"I've watched it"</strong> → next step. <strong>"Read the whole page"</strong> → back to landing.</td>
+<td>Video is real. Slot is a placeholder.</td>
+</tr>
+<tr>
+<td><strong>2. Claim</strong></td>
+<td>Video slot, DRAFT bubble "Ready to move in? This is where a stranger becomes a homesteader."</td>
+<td><strong>"Claim your bowl"</strong> → next step</td>
+<td>DRAFT copy</td>
+</tr>
+<tr>
+<td><strong>3. Pay</strong></td>
+<td>Video slot, the $99 deal box, DRAFT bubble explaining payment is by email and BroBots replies by hand, "No card form on this site."</td>
+<td><strong>"Claim your bowl — $99 once"</strong> opens the email (real). <strong>"I sent the email"</strong> → next step (it doesn't check whether you did).</td>
+<td>Real email. No payment system, on purpose (v1 rule).</td>
+</tr>
+<tr>
+<td><strong>4. Name it</strong></td>
+<td>Video slot, a box to type your name, live text "Your bowl: <strong>yourname.space</strong>", a DRAFT note that <em>you</em> register the .space domain in <em>your own</em> account, BroBots never does, and new domains have a 60-day transfer lock</td>
+<td>Typing updates the address as you go. It only keeps lowercase letters, numbers, and dashes. <strong>"I registered it in my name"</strong> → next step (no check).</td>
+<td>DRAFT copy. Nothing is registered.</td>
+</tr>
+<tr>
+<td><strong>5. Meet Rama</strong></td>
+<td>Video slot, a dark-red <strong>PLACEHOLDER · BLOCKED</strong> card explaining the Rama chat window is waiting on Claude's <code>agent/chat-protocol.md</code></td>
+<td><strong>"Continue the preview"</strong> → next step</td>
+<td><strong>Blocked.</strong> No chat exists.</td>
+</tr>
+<tr>
+<td><strong>6. Tell him what you want</strong></td>
+<td>A fill-in-the-blanks sentence: "Set up my bowl. My name is [blank], and I want it to feel like [blank]." Then 5 starting-point choices (Portfolio, Writing garden, Client-facing, Personal shrine, Project lab), each marked DRAFT. Then a tagline box, an "about you" box, and a <strong>live preview window</strong> that changes as you type.</td>
+<td>Typing in any box updates the preview about a quarter-second later (it fades and redraws). <strong>"Build it"</strong> → builds the bowl and goes to step 7.</td>
+<td>The 5 variants <strong>aren't built yet</strong> (Bowls team). Any choice previews the <strong>base template</strong>, and the page says so.</td>
+</tr>
+<tr>
+<td><strong>7. He builds it</strong></td>
+<td>Video slot, a note "Preview only … Nothing was created, registered, or sent," a box listing the <strong>handoff data</strong> (variant + the six placeholder values), and the finished bowl preview</td>
+<td><strong>"Download this bowl (.zip)"</strong> downloads a zip of the 12 bowl files with your details filled in (real, works). <strong>"Next"</strong> → step 8.</td>
+<td>The bowl is built <strong>in your browser only</strong>. Public key shows <code>PREVIEW-KEY-NOT-REAL</code>.</td>
+</tr>
+<tr>
+<td><strong>8. Decorate</strong></td>
+<td>Video slot, <strong>BLOCKED ON CHAT PROTOCOL</strong> card with the live page's "make the background darker / undo that" lines</td>
+<td><strong>"Next"</strong></td>
+<td><strong>Blocked.</strong></td>
+</tr>
+<tr>
+<td><strong>9. First post</strong></td>
+<td>Video slot, <strong>BLOCKED ON CHAT PROTOCOL</strong> card: posts are written through Rama or in <code>content/posts/</code>, and the welcome post is already in the preview</td>
+<td><strong>"Next"</strong></td>
+<td><strong>Blocked.</strong></td>
+</tr>
+<tr>
+<td><strong>10. Say hi to the street</strong></td>
+<td>Video slot, two prompts ("Pin a note on the communal board: 'come by.'" / "Share my latest post to my socials."), the closer line</td>
+<td><strong>"See the board"</strong> → board page. <strong>"See the directory"</strong> → directory page.</td>
+<td>Prompts are from the live page.</td>
+</tr>
+</tbody>
+</table>
+<figure><img alt="Claim step 4 — Name it" src="report-img/claim-step4.jpg"/><figcaption>Step 4: the visitor types a name and sees their future .space address.</figcaption></figure>
+<figure><img alt="Claim step 5 — blocked on Claude's protocol" src="report-img/claim-step5.jpg"/><figcaption>Step 5: the Rama chat window is clearly marked as blocked, not faked.</figcaption></figure>
+<figure><img alt="Claim step 7 — the handoff note" src="report-img/claim-step7-top.jpg"/><figcaption>Step 7: the page says plainly that nothing was created, registered, or sent.</figcaption></figure>
+<figure><img alt="Claim step 7 — the built bowl inside the preview window" src="report-img/claim-step7-iframe.jpg"/><figcaption>Inside the step-7 preview window: the bowl made from the real template with the visitor's details filled in.</figcaption></figure>
+<p><strong>What happens when someone leaves boxes empty?</strong> The site fills in safe stand-ins: name → "Your Name", tagline → "Your tagline", about-you → "I want it to feel like ___." (using whatever they typed in the "feel like" blank), address → "yourname.space", date → today's date.</p>
+<p><strong>What the handoff data box shows</strong> (this is what would be handed to Rama once the protocol exists):</p>
+<pre><code>Handoff data (shape pending chat-protocol.md):
+variant: Writing garden
+{{OWNER_NAME}} = ...
+{{OWNER_TAGLINE}} = ...
+{{OWNER_BIO}} = ...
+{{BOWL_DOMAIN}} = ....space
+{{BOWL_PUBLIC_KEY}} = PREVIEW-KEY-NOT-REAL
+{{CREATED_DATE}} = 2026-10-13
+</code></pre>
+<h3 id="33-bowl-page-bowlhtml">3.3 Bowl page — <code>bowl.html</code></h3>
+<figure><img alt="Bowl page, top" src="report-img/bowl-top.jpg"/><figcaption>The bowl page: the ownership proof card sits above the bowl itself.</figcaption></figure>
+<p><strong>What it is:</strong> a viewer that shows one bowl, built from the template files <strong>as they are</strong>. It doesn't rebuild or redesign them.</p>
+<p><strong>What you see, top to bottom:</strong></p>
+<ol>
+<li>The owner's name as a big heading ("Example Owner A's Bowl"), with "Rendered from the shared template files as-is." and an <strong>EXAMPLE DATA</strong> tag.</li>
+<li><strong>The ownership proof card:</strong>
+   - <strong>"Deed in [owner]'s name"</strong>, the deed line (required by the packet).
+   - <strong>"Registered in [owner]'s name · [domain] (from .well-known/biorama.json)"</strong>, the domain line. <strong>Important:</strong> this comes from the bowl's own identity file, as the packet requires. It is the bowl <em>saying</em> who owns it. The site doesn't check this against the domain registrar.
+   - <strong>"Repo: [link] EXAMPLE"</strong>, the link to the owner's GitHub repo. Right now it comes from a <strong>site-side side file</strong> (<code>bowls/example.site.json</code>), because the template's identity file has no "repo" field (see Section 8). If that side file were missing, it would say "Repo link: not available (no repo field in contract)."
+   - <strong>"⬇ Export this bowl (.zip)"</strong> with a file count ("12 files"). It <strong>really works</strong>: tapping it downloads a zip of every bowl file.
+   - <strong>"Feed check: …"</strong>, a plain report of how many posts were shown and how many were <strong>refused</strong> because they weren't marked shared.</li>
+<li><strong>The bowl itself</strong>, inside a framed window with a teal border. Inside the frame you see the real template page: the 🐟, "Example Owner A's Bowl", the tagline, the deed line, About, "On the board", "From the bowl" (posts), Guestbook, and the footer. Tapping "Sign the guestbook →" inside the frame switches the frame to the guestbook page. "← Back to the bowl" switches back. Links that leave the bowl (like "What is this?") open in a new tab.</li>
+<li>A line at the bottom: <strong>"Try other bowls: example · defense-test · Rama's bowl (rama.biorama.space)"</strong>.</li>
+</ol>
+<figure><img alt="Example bowl inside the frame" src="report-img/bowl-iframe.jpg"/><figcaption>The example bowl, shown exactly as the template draws it.</figcaption></figure>
+<p><strong>The two sample bowls:</strong></p>
+<ul>
+<li><strong>example</strong> — "Example Owner A", tidepool-example.space, one welcome post.</li>
+<li><strong>defense-test</strong> — a deliberately "broken" bowl. Its public feed file sneaks in <strong>two posts that should never appear</strong>: one marked <code>shared: false</code> and one with no <code>shared</code> mark at all. The page shows only the welcome post and reports: <em>"Feed check: 1 shared item(s) rendered, 2 non-shared item(s) refused (defense in depth)."</em> This proves the privacy backstop works.</li>
+</ul>
+<figure><img alt="Defense-test bowl" src="report-img/bowl-defense-top.jpg"/><figcaption>The defense-test bowl's proof card.</figcaption></figure>
+<figure><img alt="Defense-test bowl inside the frame — the two bad posts don't appear" src="report-img/bowl-defense-iframe.jpg"/><figcaption>Inside the defense-test frame, only the welcome post shows. The two "MUST NOT RENDER" test posts are missing, as intended.</figcaption></figure>
+<p><strong>Real vs example:</strong> the <em>page mechanics</em> (deed line, export, privacy check, frame) are real and working. The <em>bowls</em> are example data. <strong>Rama's bowl link</strong> goes to rama.biorama.space. When we tried it from our machine at 3:04 PM HST, that address <strong>didn't load</strong> (a secure-connection error), so the link is currently a dead end. Whether Rama's bowl exists yet is <em>unknown</em> to us.</p>
+<h3 id="34-directory-directoryhtml">3.4 Directory — <code>directory.html</code></h3>
+<figure><img alt="Directory page, top" src="report-img/directory-top.jpg"/><figcaption>The directory: the map, not the landlord.</figcaption></figure>
+<p><strong>What it is:</strong> the map of bowls that <strong>opted in</strong> to be listed. No ranking, no scores, no follower counts, and the page says so at the top. All bowls shown are <strong>EXAMPLE DATA</strong> from <code>data/bowls.example.json</code>.</p>
+<p><strong>What you see:</strong></p>
+<ol>
+<li><strong>"Delisted ≠ deleted."</strong> box (DRAFT): BroBots can take a bowl off the map, but can't delete the room. A delisted bowl still lives at its own address.</li>
+<li><strong>Open bowls this week</strong>: bowls marked <strong>open</strong> that were <strong>active in the last 7 days</strong>, sorted A–Z.</li>
+<li><strong>Bowls by interest tag</strong>: a row of tag buttons (art, building, collections, consulting, ocean, solar, writing). Tap one to see the bowls with that tag. The page notes: "Tags come from each bowl's own metadata. The site never infers tags." (The site never guesses tags.)</li>
+<li><strong>Recently active in a topic</strong>: a drop-down list of the same tags. Pick one to see those bowls, most-recently-active first.</li>
+<li><strong>People who left notes on the same boards as you</strong>: a grey card saying it needs your own bowl's identity, "Not available in this preview." (DRAFT). <strong>Not built</strong>, on purpose.</li>
+<li><strong>All listed bowls</strong>: every listed bowl, with two sort buttons, <strong>A–Z</strong> (selected) and <strong>Most recently active</strong>, plus an orange note: <em>"Proposed default: A–Z — Jessie's call."</em></li>
+</ol>
+<p><strong>Each bowl card shows:</strong> bowl name · owner · address · "open" or "locked" · tagline · the board pin (only if active and not expired) · "Last active: 6h ago / 4d ago" · tag bubbles.</p>
+<p><strong>The example data is built to prove the rules work:</strong></p>
+<ul>
+<li>"Delisted Room" is marked <em>not listed</em>, so it <strong>never appears</strong>, even though it has an active pin.</li>
+<li>"Archive of Small Things" has an <strong>expired</strong> pin, so the pin doesn't show. It's also <strong>locked</strong>, so it isn't in "Open bowls this week."</li>
+</ul>
+<blockquote>
+<p><strong>Heads-up about dates:</strong> "this week" and "last active" are worked out from <em>today's</em> date. The example bowls were last active between Sept 20 and Oct 13, 2026, so as the days pass, "Open bowls this week" will empty out. By about <strong>Oct 20, 2026</strong> it will say "None this week." That's expected with frozen example data. It isn't a bug.</p>
+</blockquote>
+<h3 id="35-bulletin-board-boardhtml">3.5 Bulletin board — <code>board.html</code></h3>
+<figure><img alt="Bulletin board" src="report-img/board.jpg"/><figcaption>The board: cream "paper" notes with a 📌, tilted slightly like real pinned paper.</figcaption></figure>
+<p><strong>What it is:</strong> the stoop, the communal corkboard. Each pin is drawn as a slightly tilted cream note with a 📌, showing the <strong>pin text</strong>, the <strong>bowl name</strong>, and <strong>"Pinned [date] · Expires [date]"</strong>. <strong>No buttons, no comments, no reactions</strong>, by design.</p>
+<p><strong>What the board refuses to show</strong> (each rule is demonstrated in the example file):</p>
+<ul>
+<li>inactive pins</li>
+<li>pins with no text</li>
+<li>pins with no expiry date or an expiry already passed</li>
+<li>pins with no <code>signed_by</code> (signature) field</li>
+<li>older duplicate pins from the same bowl (only the newest pin per bowl shows)</li>
+</ul>
+<p>Under the pins it says: <em>"2 active pin(s) shown of 5 in the example file (expired, inactive, and older duplicates are not rendered). Example pins expire around Oct 18–19, 2026."</em></p>
+<blockquote>
+<p><strong>Heads-up:</strong> the two example pins expire <strong>Oct 18 at 8:00 AM HST</strong> (Tidepool Notes) and <strong>Oct 19 at 10:00 AM HST</strong> (Booked Solid). After that the board will show <em>"No pins right now. The glass is quiet."</em> That's correct behavior, but it means the board will look empty during review after Oct 19 unless the example dates are refreshed.</p>
+<p><strong>Honest limit:</strong> the board checks that a signature field <em>exists</em>. It <strong>doesn't verify the signature mathematically</strong>, because no real keys exist yet. Real verification needs the key system to be decided first.</p>
+</blockquote>
+<hr />
+<h2 id="4-what-every-file-does-in-plain-words">4. What every file does, in plain words</h2>
+<p><strong>In one breath:</strong> the site is a pile of plain files (no database, no server program). They're grouped below by job.</p>
+<h3 id="41-the-five-pages">4.1 The five pages</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>The landing page. A copy of the live promo page plus the top-10 list, featured video slot, preview tab bar, and the DRAFT "disappears" answer. Tells search engines not to list it (<code>noindex</code>, see Section 10).</td>
+</tr>
+<tr>
+<td><code>claim.html</code></td>
+<td>The 10-step claim walkthrough, including the live preview window and the zip download.</td>
+</tr>
+<tr>
+<td><code>bowl.html</code></td>
+<td>Shows one bowl inside a safe frame, with the deed line, domain line, repo link, Export button, and privacy check. Picks the bowl from the address (<code>bowl.html?b=example</code> or <code>?b=defense-test</code>).</td>
+</tr>
+<tr>
+<td><code>directory.html</code></td>
+<td>The map of listed bowls: open this week, by tag, recently active in a topic, all bowls with A–Z / recent sorting.</td>
+</tr>
+<tr>
+<td><code>board.html</code></td>
+<td>The bulletin board: active, unexpired, signed pins, one per bowl.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-the-helper-scripts-javascript-small-programs-that-run-in-the-visitors-browser">4.2 The helper scripts (JavaScript, small programs that run in the visitor's browser)</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bowlkit.js</code></td>
+<td>The "bowl toolkit," the most important script. It <strong>(a)</strong> fetches the 12 template files for a bowl, <strong>(b)</strong> fills in the six placeholders, <strong>(c)</strong> strips out any post not marked <code>shared: true</code> before the bowl ever sees it, <strong>(d)</strong> packs the bowl into the safe frame, and <strong>(e)</strong> makes the zip download. It never changes the template files themselves.</td>
+</tr>
+<tr>
+<td><code>nav.js</code></td>
+<td>Adds the preview tab bar (Biorama · Claim · Bowl · Directory · Board · PREVIEW) to the top of the four inner pages and highlights the page you're on. (The landing page has the same bar written directly into it.)</td>
+</tr>
+<tr>
+<td><code>fx.js</code></td>
+<td>All the moving visual effects: water glow, bubbles, fish, tilt, tap buzz, ambient sound, fade-in on scroll (Section 6). Looks only, it doesn't touch any data.</td>
+</tr>
+<tr>
+<td><code>campus-nav.js</code></td>
+<td>Copied from brobots.space. Makes the BroBots "Menu" button open and close on phones. <strong>It also adds a "Console" link to the BroBots menu that points to <code>console.html</code>, a page that doesn't exist on this site.</strong> On biorama.space that link gives a "page not found" error (we checked: 404). Small cleanup item.</td>
+</tr>
+<tr>
+<td><code>vendor/jszip.min.js</code></td>
+<td>A free, widely used library (JSZip version 3.10.1, MIT license) that makes zip files inside the browser. It powers the Export and Download buttons.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="43-the-look-css-the-style-rules-for-colors-sizes-and-layout">4.3 The look (CSS, the style rules for colors, sizes, and layout)</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>campus.css</code></td>
+<td>The BroBots site-wide look (top menu, footer, fonts, buttons), copied from brobots.space.</td>
+</tr>
+<tr>
+<td><code>circular.css</code></td>
+<td>More of the BroBots "factory paste-up" look: the faint paper-grain texture, big blocky headline font, stamps. It loads fonts from Google Fonts.</td>
+</tr>
+<tr>
+<td><code>site.css</code></td>
+<td>Biorama's own styles for the inner pages, using the template's teal + amber on near-black colors: cards, buttons, the DRAFT / EXAMPLE / BLOCKED labels, the bowl frame, tag chips.</td>
+</tr>
+<tr>
+<td><code>fx.css</code></td>
+<td>Styles for the effects: the moving water glow, glowing orange buttons, "glass" cards, fade-in, page-change transition, video-slot boxes, the Ambient button. It switches motion off for people whose phones ask for reduced motion. (It contains one unused style called <code>fx-fish</code>, which is harmless.)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="44-the-data-sample-information-the-pages-read">4.4 The data (sample information the pages read)</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/bowls.example.json</code></td>
+<td>Five <strong>made-up</strong> bowls for the directory. Each has fields the template doesn't have yet (listed, tags, open/locked, last active, tagline). The file itself says so.</td>
+</tr>
+<tr>
+<td><code>data/pins.example.json</code></td>
+<td>Five <strong>made-up</strong> pins for the board, including an expired one, an inactive one, and an older duplicate, to prove the filtering works. Each pin has bowl name and domain added. The template's pin file doesn't have those.</td>
+</tr>
+<tr>
+<td><code>bowls/example.site.json</code>, <code>bowls/defense-test.site.json</code></td>
+<td>Tiny side files that hold an <strong>example repo link</strong> for each sample bowl, because the template has no place for one.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="45-the-bowls">4.5 The bowls</h3>
+<table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bowl-template/</code></td>
+<td>An <strong>exact, unchanged copy</strong> of the template Team Muse handed over (we compared them file by file: identical). The claim flow fills this in.</td>
+</tr>
+<tr>
+<td><code>bowls/example/</code></td>
+<td>The template with sample values filled in ("Example Owner A", tidepool-example.space, key <code>EXAMPLE-PUBLIC-KEY-NOT-REAL</code>).</td>
+</tr>
+<tr>
+<td><code>bowls/defense-test/</code></td>
+<td>Same, but its public feed was deliberately salted with two posts that must not show, to test the privacy backstop.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The 12 template files inside each bowl</strong> (Team Muse's, described here so everyone knows what the site reads):</p>
+<table>
+<thead>
+<tr>
+<th>Template file</th>
+<th>Plain meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>The bowl's front room. It draws the posts and the pin.</td>
+</tr>
+<tr>
+<td><code>theme.css</code></td>
+<td>The bowl's look (teal/amber on near-black). The owner or Rama can change it.</td>
+</tr>
+<tr>
+<td><code>feed.json</code></td>
+<td>The <strong>public</strong> list of posts. Only <code>shared: true</code> posts belong here.</td>
+</tr>
+<tr>
+<td><code>content/posts/welcome.md</code></td>
+<td>The welcome post, written in Markdown (a simple writing format).</td>
+</tr>
+<tr>
+<td><code>board-pin.json</code></td>
+<td>The bowl's one board pin. Empty and inactive by default ("quiet glass").</td>
+</tr>
+<tr>
+<td><code>guestbook.html</code></td>
+<td>The guestbook wall. Visitors' notes arrive by Webmention and the owner approves them.</td>
+</tr>
+<tr>
+<td><code>.well-known/biorama.json</code></td>
+<td>The bowl's ID card: domain, owner, created date, public key, links.</td>
+</tr>
+<tr>
+<td><code>agent/persona.md</code></td>
+<td>Who Rama is: voice, beliefs, never-dos.</td>
+</tr>
+<tr>
+<td><code>agent/standing-orders.md</code></td>
+<td>Rama's operating rules: the loop, the allowed files, privacy, undo, costs.</td>
+</tr>
+<tr>
+<td><code>agent/takes.md</code></td>
+<td>Rama's seven service principles.</td>
+</tr>
+<tr>
+<td><code>agent/sources.md</code></td>
+<td>What Rama reads before stating facts.</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>Plain-language rules for the owner.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="46-deployment-bits">4.6 Deployment bits</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.vercel/project.json</code></td>
+<td>Tells Vercel's tools that this folder belongs to the project <strong><code>biorama-site-preview</code></strong>. It holds ID numbers only, no passwords.</td>
+</tr>
+<tr>
+<td><code>.vercel/README.txt</code></td>
+<td>Vercel's standard note explaining that folder.</td>
+</tr>
+<tr>
+<td><code>.gitignore</code></td>
+<td>Tells Git (the version-history tool) not to save the <code>.vercel</code> folder.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="47-outside-the-site-folder">4.7 Outside the site folder</h3>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/workspace/biorama/retracted/rama-step-4.mp4</code> (+ poster image)</td>
+<td>The <strong>retracted</strong> Rama step-4 video. It was taken out and is <strong>not used anywhere on the site</strong> (we checked). It's kept aside only.</td>
+</tr>
+<tr>
+<td><code>/workspace/biorama/live/biorama.html</code></td>
+<td>A saved copy of the current live promo page, used to compare wording.</td>
+</tr>
+<tr>
+<td><code>/workspace/biorama/disappears-DRAFT.txt</code></td>
+<td>The DRAFT "What if BroBots disappears?" answer (Appendix A).</td>
+</tr>
+<tr>
+<td><code>/workspace/biorama/shots/</code></td>
+<td>Phone-size screenshots of every page (used in this report).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5-how-the-site-keeps-the-shared-promises-the-contracts">5. How the site keeps the shared promises (the "contracts")</h2>
+<p><strong>In one breath:</strong> the packet lists promises all three teams must keep the same way. Here's how the site keeps each one, and where it can't yet.</p>
+<h3 id="51-the-six-placeholders">5.1 The six placeholders</h3>
+<p><strong>What a placeholder is:</strong> a fill-in-the-blank tag in the template, like <code>{{OWNER_NAME}}</code>, that gets swapped for the real value when a bowl is made.</p>
+<ul>
+<li>The site uses <strong>exactly the six</strong> from the packet, with the same names and capitals: <code>{{OWNER_NAME}}</code>, <code>{{OWNER_TAGLINE}}</code>, <code>{{OWNER_BIO}}</code>, <code>{{BOWL_DOMAIN}}</code>, <code>{{BOWL_PUBLIC_KEY}}</code>, <code>{{CREATED_DATE}}</code>. <strong>No seventh was added.</strong></li>
+<li>The site fills them in <strong>inside the visitor's browser only</strong>. Nothing is saved or sent anywhere.</li>
+<li><strong>Safety touch:</strong> whatever a visitor types is "escaped" before it goes into the page (see Glossary), so typing something like <code>&lt;script&gt;</code> shows up as plain text and can't run as code. Inside the JSON data files, values are stored in proper JSON form so quote marks can't break the file.</li>
+<li><strong>Open issues:</strong> <code>{{BOWL_PUBLIC_KEY}}</code> has <strong>no real value</strong>, since nobody owns making keys yet. The preview uses <code>PREVIEW-KEY-NOT-REAL</code>. A repo link may need a <strong>7th placeholder</strong>, which needs all-team agreement first.</li>
+<li><strong>Small date quirk we noticed:</strong> the created date is taken in <strong>world time (UTC)</strong>, not Hawaiʻi time. After <strong>2:00 PM HST</strong> the preview shows <strong>tomorrow's</strong> date. It's an easy fix once Jessie decides which time zone a bowl's "created" date should use (we'd suggest the visitor's local date).</li>
+<li><strong>Confirmation for Team Muse (the packet, Part 5.7, asked for this):</strong> the claim flow's substitution matches the template's placeholder names and casing exactly. The <em>values</em> for the key and the repo link remain undecided.</li>
+</ul>
+<h3 id="52-shared-only-privacy-not-broadcast-by-default">5.2 Shared-only privacy ("not broadcast by default")</h3>
+<p><strong>The promise:</strong> the public feed only ever holds posts marked <code>shared: true</code>, and the site must never show an unshared post, even if one slips into the file by mistake.</p>
+<p>How the site does it, in two layers:</p>
+<ol>
+<li><strong>Before the bowl is drawn</strong>, <code>bowlkit.js</code> removes any post whose <code>shared</code> isn't exactly <code>true</code>. That includes <code>false</code>, missing, or anything else. The bowl never even receives those posts.</li>
+<li>The template's own page <strong>also</strong> filters for <code>shared: true</code> (Team Muse built that in), so there's a second check.</li>
+</ol>
+<p><strong>Proof:</strong> the <code>defense-test</code> bowl contains two forbidden posts. Neither appears, and the page reports "2 non-shared item(s) refused."</p>
+<p><strong>Wording:</strong> the site uses "not broadcast by default" and "never broadcast." It never says "private by default."</p>
+<h3 id="53-the-deed-line-and-ownership-proof">5.3 The deed line and ownership proof</h3>
+<ul>
+<li>Every bowl page shows <strong>"Deed in [owner]'s name"</strong> and <strong>"Registered in [owner]'s name · [domain]"</strong>. Both are read from the bowl's own <code>.well-known/biorama.json</code>, as the packet says, with no invented lookup.</li>
+<li><strong>Repo link:</strong> shown, but from a site-side side file, because the template has no repo field.</li>
+</ul>
+<h3 id="54-export-the-door-opens-both-ways">5.4 Export ("the door opens both ways")</h3>
+<ul>
+<li><strong>"Export this bowl (.zip)"</strong> on the bowl page and <strong>"Download this bowl (.zip)"</strong> on claim step 7 <strong>really work</strong>. They build a zip of all 12 bowl files in the browser and download it.</li>
+<li><strong>What's in it today:</strong> the 12 text files. The template has no images or media yet, so there are none to include. It <strong>doesn't</strong> include Git history (the record of every past change).</li>
+<li><strong>Honest limit:</strong> today the export packs the copy of the files the site is showing. For a real owner, the strongest export is a download straight from <em>their own</em> GitHub repo, which already contains everything, including history. Once real bowls and repo links exist, the button should be checked against a real bowl.</li>
+</ul>
+<h3 id="55-the-other-hard-rules">5.5 The other hard rules</h3>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>How the site follows it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$99 one-time, never $49</td>
+<td>Only "$99" appears.</td>
+</tr>
+<tr>
+<td>Never "biorama.com"</td>
+<td>Doesn't appear anywhere.</td>
+</tr>
+<tr>
+<td>No payment integration in v1</td>
+<td>Payment is an email link only. Step 3 says "No card form on this site."</td>
+</tr>
+<tr>
+<td>User registers their own domain</td>
+<td>Step 4 says so, and the site never registers anything.</td>
+</tr>
+<tr>
+<td>No ranking, scores, follower counts</td>
+<td>The directory has only A–Z and most-recently-active sorting, no numbers about people.</td>
+</tr>
+<tr>
+<td>Tags never inferred</td>
+<td>Tags only come from each bowl's own data.</td>
+</tr>
+<tr>
+<td>Delisted ≠ deleted</td>
+<td>Shown as a note on the directory, and the example delisted bowl is hidden but described as still existing.</td>
+</tr>
+<tr>
+<td>One pin per bowl, ~7-day expiry, expired never shown</td>
+<td>The board and directory enforce it (Section 3.5).</td>
+</tr>
+<tr>
+<td>No comments or reactions on the board</td>
+<td>None exist.</td>
+</tr>
+<tr>
+<td>The site doesn't contain Rama</td>
+<td>Correct. Steps 5, 8, 9 are clearly marked blocked, and no protocol was invented.</td>
+</tr>
+<tr>
+<td>Rama's bowl not hardcoded</td>
+<td>The site only <em>links</em> to rama.biorama.space. It has no Rama content baked in.</td>
+</tr>
+<tr>
+<td>Template structure not changed</td>
+<td>The site's copy of the template is identical to Muse's.</td>
+</tr>
+<tr>
+<td>No invented copy</td>
+<td>New lines are marked DRAFT. Your words are copied from the live page.</td>
+</tr>
+<tr>
+<td>Mobile-first</td>
+<td>Every page was screenshotted at phone width (the images in this report).</td>
+</tr>
+<tr>
+<td>Bowls kept safe</td>
+<td>Each bowl is shown inside a <strong>sandboxed frame</strong> (see Glossary). The bowl's scripts can run but can't reach the main site, its storage, or the visitor's other tabs.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="6-the-visual-future-tech-effects">6. The visual "future tech" effects</h2>
+<p><strong>In one breath:</strong> these are looks only. They make the site feel like you're looking into water. They don't change any information, and they calm down automatically for people who've asked their phone for less motion.</p>
+<table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>What you see</th>
+<th>How it works, simply</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Living water</strong></td>
+<td>A soft teal and amber glow slowly drifting behind everything, like light through water ("caustics").</td>
+<td>A big blurred colored layer that slowly moves in a 22-second loop.</td>
+</tr>
+<tr>
+<td><strong>Bubbles</strong></td>
+<td>About 34 small bubbles rising up the screen, with a little shine. Tap anywhere and a puff of new bubbles rises from your finger.</td>
+<td>Drawn on a "canvas" (a drawing surface in the page), redrawn many times a second.</td>
+</tr>
+<tr>
+<td><strong>School of fish</strong></td>
+<td>Seven little glowing fish (amber and teal) swimming across. They <strong>dart away from your finger</strong> when you tap near them, and drift when you scroll.</td>
+<td>Also drawn on the canvas. Each fish has a speed and a wagging tail.</td>
+</tr>
+<tr>
+<td><strong>Tilt parallax</strong> ("par-uh-lax", depth effect)</td>
+<td>Tilt your phone (or move a mouse on a computer) and the water layer and logo shift slightly, as if they're at different depths.</td>
+<td>Reads the phone's tilt sensor. <strong>On iPhones, Safari usually requires a permission tap before a website can read tilt, and this site doesn't ask, so tilt probably does nothing on an iPhone.</strong> It works with a mouse on computers and on many Android phones.</td>
+</tr>
+<tr>
+<td><strong>Tap buzz</strong> (haptics)</td>
+<td>A tiny 12-millisecond vibration when you tap a button or link.</td>
+<td>Uses the phone's vibrate feature. <strong>iPhones don't allow websites to vibrate, so this only works on Android.</strong></td>
+</tr>
+<tr>
+<td><strong>Ambient sound</strong></td>
+<td>A floating "🔇 Ambient" button. Tap it for a soft, slowly swelling water hush. Tap again to fade it out.</td>
+<td>The sound is made by the phone itself (filtered noise), not a sound file. <strong>It's off until someone taps the button.</strong></td>
+</tr>
+<tr>
+<td><strong>Fade-in on scroll</strong></td>
+<td>Sections and cards rise and fade in as you scroll to them.</td>
+<td>The page notices when something comes into view.</td>
+</tr>
+<tr>
+<td><strong>Glass cards</strong></td>
+<td>Cards look like frosted glass with a faint teal tint, lifting slightly when touched.</td>
+<td>A blur-behind style.</td>
+</tr>
+<tr>
+<td><strong>Glowing buttons</strong></td>
+<td>The orange "Claim your bowl" buttons gently pulse with a glow.</td>
+<td>A repeating glow animation.</td>
+</tr>
+<tr>
+<td><strong>Page transitions</strong></td>
+<td>Moving between pages blurs and fades, instead of an instant jump.</td>
+<td>A newer browser feature ("view transitions"). Browsers that don't support it simply switch pages normally.</td>
+</tr>
+<tr>
+<td><strong>Morphing live preview</strong></td>
+<td>On claim step 6, the bowl preview fades and redraws as you type.</td>
+<td>Waits about a quarter-second after you stop typing, then rebuilds the bowl.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Respecting comfort:</strong> if a phone's "Reduce Motion" setting is on, the water, fish, bubbles, glow, and fade-ins all switch off, and everything just shows normally.</p>
+<p><strong>Video slots:</strong> there are <strong>11 empty slots</strong>: 1 featured slot on the landing page plus 1 on each of the 10 claim steps. Each is a dashed box with a ▶ circle reading "Jessie supplying." Jessie is supplying <strong>3–4 videos</strong>, so Jessie decides which slots get videos and whether the rest are removed (Section 9). The <strong>retracted step-4 video is not used</strong>.</p>
+<hr />
+<h2 id="7-for-claude-team-rama">7. FOR CLAUDE (Team Rama)</h2>
+<p><strong>In one breath:</strong> the site has built everything around Rama except the conversation itself. That waits for your written protocol. Here's exactly what we need, what we'll send you, what we'll expect back, and our questions. <strong>We haven't guessed any of it.</strong></p>
+<h3 id="71-whats-blocked-and-why">7.1 What's blocked, and why</h3>
+<table>
+<thead>
+<tr>
+<th>Claim step</th>
+<th>What it needs</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>5. Meet Rama</strong></td>
+<td>The chat window: message list, input box, "undo that" button, taste-profile settings, "never do this again" command, 150-action counter</td>
+<td><strong>Blocked</strong> on <code>agent/chat-protocol.md</code></td>
+</tr>
+<tr>
+<td><strong>8. Decorate</strong></td>
+<td>Same chat window, used for edits plus undo</td>
+<td><strong>Blocked</strong></td>
+</tr>
+<tr>
+<td><strong>9. First post</strong></td>
+<td>Same chat window, used to write a post</td>
+<td><strong>Blocked</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="72-what-the-site-needs-from-you-deliverables">7.2 What the site needs from you (deliverables)</h3>
+<ol>
+<li><strong><code>agent/chat-protocol.md</code></strong>, the written rulebook (packet Part 7.6), covering:
+   - <strong>Message shapes:</strong> owner → Rama (text + optional attachments), Rama → owner (text + proposed-change block + buttons), Rama → system (action taken, commit ID, actions remaining).
+   - <strong>Proposed-change block</strong> for "show before apply": the plain-language summary, plus exactly what Approve / Adjust / Cancel send back.
+   - <strong>Undo:</strong> the exact command the button sends, its scope, and Rama's confirmation message.
+   - <strong>Error format:</strong> what Rama sends when he stops (blocked path, unprotected repo, unclear instruction), so the site can show it plainly.</li>
+<li><strong>Taste-profile format</strong> (<code>agent/taste.md</code>): the final fields, and how the site reads and writes them (packet Part 7.4 is the starting draft).</li>
+<li><strong>"Never do this again" format</strong> (<code>agent/boundaries.md</code>): how the site sends the owner's exact words, and how "forget that boundary" works.</li>
+<li><strong>150-action counter format</strong>: the exact data and wording (packet example: "12 of 150 actions used"), and when it updates.</li>
+<li><strong>Step-5 handoff payload</strong>: the exact shape of what the site sends you when someone arrives at step 5 (see 7.3).</li>
+<li><strong>Connection details</strong>: <em>how</em> the site reaches Rama at all (a web address? sign-in?). This isn't covered in the packet. <strong>Unknown.</strong></li>
+</ol>
+<blockquote>
+<p>The template doesn't contain <code>taste.md</code>, <code>boundaries.md</code>, or <code>chat-protocol.md</code> yet. They need to land in the template (Muse) with contents defined by you.</p>
+</blockquote>
+<h3 id="73-what-the-site-will-send-at-step-5-todays-collected-data-not-a-protocol">7.3 What the site will send at step 5 (today's collected data, not a protocol)</h3>
+<p>The claim flow already collects this and shows it on step 7, labeled "shape pending chat-protocol.md":</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Example</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>variant</td>
+<td>"Writing garden"</td>
+<td>One of 5 DRAFT names. Variants not built yet.</td>
+</tr>
+<tr>
+<td><code>OWNER_NAME</code></td>
+<td>typed by visitor</td>
+<td></td>
+</tr>
+<tr>
+<td><code>OWNER_TAGLINE</code></td>
+<td>typed</td>
+<td></td>
+</tr>
+<tr>
+<td><code>OWNER_BIO</code></td>
+<td>typed (or "I want it to feel like ___.")</td>
+<td></td>
+</tr>
+<tr>
+<td><code>BOWL_DOMAIN</code></td>
+<td>e.g. <code>tidepool.space</code></td>
+<td>lowercase letters, digits, dashes + ".space"</td>
+</tr>
+<tr>
+<td><code>BOWL_PUBLIC_KEY</code></td>
+<td><code>PREVIEW-KEY-NOT-REAL</code></td>
+<td>No key owner yet</td>
+</tr>
+<tr>
+<td><code>CREATED_DATE</code></td>
+<td><code>2026-10-13</code></td>
+<td>Currently the UTC date (see 5.1)</td>
+</tr>
+<tr>
+<td>"feel like" text</td>
+<td>typed</td>
+<td>Collected separately. Only used for the bio if the bio is blank.</td>
+</tr>
+</tbody>
+</table>
+<p>The packet's handoff list is "owner name, bowl domain, variant choice, first prompt." The site <strong>doesn't yet assemble a single "first prompt" text</strong>. It has the parts ("Set up my bowl. My name is ___, and I want it to feel like ___."). Tell us whether you want the assembled sentence, the separate fields, or both.</p>
+<h3 id="74-what-the-site-will-expect-back-from-rama-to-display">7.4 What the site will expect back from Rama (to display)</h3>
+<p>Based on packet Part 7.6. <strong>The exact shapes are yours to define:</strong></p>
+<ul>
+<li>Rama's reply text</li>
+<li>an optional proposed-change block with Approve / Adjust / Cancel</li>
+<li>after any action: what was done, the commit ID, and actions remaining</li>
+<li>error or stop messages in plain language, with one question</li>
+<li>undo confirmation ("Reverted. The bowl is back to how it was before [change].")</li>
+<li>updated taste-profile values and boundaries, if the site displays them</li>
+</ul>
+<h3 id="75-what-the-site-will-not-do-so-you-can-rely-on-it">7.5 What the site will NOT do (so you can rely on it)</h3>
+<ul>
+<li>It won't write to any bowl or repo. Only Rama, through the scoped GitHub App, writes.</li>
+<li>It won't assume Rama can touch anything outside the allow-list (<code>feed.json</code>, theme/CSS, images, <code>content/</code>).</li>
+<li>It won't invent messages, buttons, or counters you haven't defined.</li>
+<li>It won't show unshared posts, even if one ends up in a feed.</li>
+</ul>
+<h3 id="76-questions-for-claude-please-answer-through-jessie">7.6 Questions for Claude (please answer through Jessie)</h3>
+<ol>
+<li>How does the site connect to Rama: address, sign-in, and who is allowed to talk to which bowl?</li>
+<li>Is the 150-action counter kept by Rama, with the site only displaying it? Does a "proposed change" that gets cancelled count as an action?</li>
+<li>Does the "undo that" button send the words "undo that," or a separate command?</li>
+<li>Who makes the bowl's keypair (the digital ID and its secret half) at step 7: Rama, the site, or the owner's own device?</li>
+<li>Since <code>board-pin.json</code> has no bowl name or domain, will Rama write those into a pin, or should the collector add them?</li>
+<li>At step 5, does Rama need the variant's files, or just its name?</li>
+<li>During the claim flow, before a real repo exists, does Rama do anything, or does the conversation start only after the owner's repo + GitHub App are set up?</li>
+</ol>
+<hr />
+<h2 id="8-for-muse-bowls-team">8. FOR MUSE / BOWLS TEAM</h2>
+<p><strong>In one breath:</strong> the template works well with the site, and the site uses it unchanged. Below are the gaps we found and the decisions we need. <strong>We changed nothing in the template</strong>; these are requests.</p>
+<h3 id="81-gaps-in-the-template">8.1 Gaps in the template</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Gap</th>
+<th>Why it matters</th>
+<th>Request</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><strong>Missing <code>agent/taste.md</code>, <code>agent/boundaries.md</code>, <code>agent/chat-protocol.md</code></strong></td>
+<td>The packet's file list (Part 4.4) includes them. Rama and the chat window depend on them.</td>
+<td>Add the three files once Claude defines contents (packet Part 5.4).</td>
+</tr>
+<tr>
+<td>B</td>
+<td><strong>Missing <code>guides/</code> folder</strong> (prompt guide + money guide)</td>
+<td>The packet says guides ship in every bowl (Parts 4.1, 5.3).</td>
+<td>Add <code>guides/</code>. Drafts exist per the packet (<code>biorama-prompt-guide.md</code>, <code>biorama-monetization.md</code>). We don't have them.</td>
+</tr>
+<tr>
+<td>C</td>
+<td><strong>No repo field</strong> in <code>.well-known/biorama.json</code></td>
+<td>Every bowl page must link to the owner's repo (packet Part 6.6). Today the site uses a side file of example links.</td>
+<td>Decide: add a <code>repo</code> link (probably needs a <strong>7th placeholder</strong>, like <code>{{BOWL_REPO_URL}}</code>; that name is only a suggestion) <strong>with all-team agreement</strong>, or another approach.</td>
+</tr>
+<tr>
+<td>D</td>
+<td><strong>Directory fields missing</strong>: listed/opt-in, interest tags, open/locked, last active</td>
+<td>The directory needs them (packet Part 6.3). Today they exist only in example data. The <strong>tagline</strong> only exists inside <code>index.html</code> text, not as data.</td>
+<td>Decide where these live (for example in <code>.well-known/biorama.json</code>) and in what format.</td>
+</tr>
+<tr>
+<td>E</td>
+<td><strong>Pin format gaps</strong>: <code>board-pin.json</code> has no bowl name or domain, and there's no agreed way for pins to be <strong>collected</strong> from all bowls into one board</td>
+<td>The board must show the bowl name (packet Parts 4.7 and 6.4).</td>
+<td>Decide whether pins carry the name and domain, or the collector adds them. And confirm the collection approach (ties to the proposed feed fetcher, 8.3).</td>
+</tr>
+<tr>
+<td>F</td>
+<td><strong>No owner for keypair generation</strong> (<code>{{BOWL_PUBLIC_KEY}}</code>)</td>
+<td>Pins and visits are meant to be signed. With no keys, nothing can be checked.</td>
+<td>Agree who makes keys and when (with Claude and Jessie).</td>
+</tr>
+<tr>
+<td>G</td>
+<td><strong>Security: the template's <code>index.html</code> puts post titles and post content into the page as raw HTML</strong></td>
+<td>If a post title or content ever contained code, it could run on the owner's own bowl. The <strong>site</strong> is protected (bowls are sandboxed in a frame), but the <strong>template on its own domain</strong> is not.</td>
+<td>Show titles as plain text. For content (which is HTML by design in JSON Feed), clean it with a sanitizer (a filter that removes risky code) or strictly limit what Rama may write.</td>
+</tr>
+<tr>
+<td>H</td>
+<td><strong>Guestbook has no Webmention endpoint</strong> (we noticed this)</td>
+<td><code>guestbook.html</code> explains Webmention, but has no link telling other sites <em>where</em> to send a note. So as built, nobody can actually sign it.</td>
+<td>Add the endpoint once someone picks the Webmention receiving service. <em>Who runs that service is unknown.</em></td>
+</tr>
+<tr>
+<td>I</td>
+<td><strong>Template copy vs live page differences</strong></td>
+<td>The template README says $99 "includes domain coordination + setup + 150 actions" (packet wording). The live page says $99 "includes your unique .space domain."</td>
+<td>Will follow Jessie's decision (Section 9, item 1).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="82-things-we-confirmed-for-you">8.2 Things we confirmed for you</h3>
+<ul>
+<li><strong>Placeholders:</strong> the claim flow uses your six, same names, same capitals. No seventh used. <em>(Packet Part 5.7 request: confirmed.)</em></li>
+<li><strong>The "What if BroBots disappears?" DRAFT</strong> is written (Appendix A) and waiting for Jessie's red pen. <em>(Packet Part 5.7 request: delivered.)</em></li>
+<li><strong>Variants:</strong> the claim flow already offers your five draft variant names. As soon as variant folders exist, the site can preview each one. Today every choice shows the base template, and the page says so.</li>
+</ul>
+<h3 id="83-proposed-additions-not-built-just-proposals">8.3 Proposed additions (NOT built, just proposals)</h3>
+<p>Each is in the packet's vision, but building it now would break the "no inventing" rule or needs decisions first:</p>
+<ol>
+<li><strong>Server-side feed fetcher</strong>: a scheduled helper that visits each listed bowl, reads its public feed and pin, checks them carefully (size limits, timeouts, valid format), and saves a cached copy for the directory and board (packet Part 6.5). Today the directory and board read example files instead.</li>
+<li><strong>Invitations</strong>: "a link + a board note" to invite specific people (packet Part 6.3).</li>
+<li><strong>Temporary clusters</strong>: rooms that form around a moment and dissolve (packet Part 6.3, "build if time allows, otherwise v1.1").</li>
+<li><strong>"People who left notes on the same boards as you"</strong>: needs signed identities first.</li>
+<li><strong>Tag pages</strong>: a page per interest tag (for example "all <em>writing</em> bowls"), so tags can be shared as links.</li>
+</ol>
+<hr />
+<h2 id="9-for-jessie-decisions-only-you-can-make">9. FOR JESSIE: decisions only you can make</h2>
+<p>Short and numbered. Each one is a choice, not a task.</p>
+<ol>
+<li><strong>The deal sentence.</strong> The live page says <em>"$99 … Includes your unique .space domain."</em> The packet says <em>you register and pay for your own domain</em>. Which is true? The site currently shows the live page's wording.</li>
+<li><strong>Manifesto version.</strong> The live page has two extra paragraphs that aren't in the packet ("The video's metaphor is pure signal…" and "Biorama is pointing at the real unlock: make sovereignty easy…"), plus the line "…and it answers every core failure of the sterile corporate model". The site uses the <strong>live</strong> version. Keep it, or match the packet?</li>
+<li><strong>Money section.</strong> The live page has <strong>6</strong> ideas. The packet asks for <strong>8, bookings first</strong> (adding Membership and Affiliate, and reordering). Which one?</li>
+<li><strong>"What if BroBots disappears tomorrow?"</strong> Red-pen the DRAFT (Appendix A).</li>
+<li><strong>DRAFT site lines.</strong> Approve or edit the DRAFT lines in the claim flow, the directory notes, and the "Ten reasons. In order." heading.</li>
+<li><strong>Directory default sort:</strong> A–Z (proposed) or most-recently-active?</li>
+<li><strong>Videos:</strong> which 3–4 videos go in which of the 11 slots, and should the unused slots be hidden?</li>
+<li><strong>Main "Claim your bowl" button:</strong> keep it opening email directly, or send people into the 10-step walkthrough first?</li>
+<li><strong>7th placeholder for the repo link:</strong> OK to add one (after Claude and Muse agree)?</li>
+<li><strong>Who owns making keys</strong> for each bowl?</li>
+<li><strong>The packet's pronouns.</strong> The Master Packet refers to you as "he/his" in many places (for example "Nothing ships without his red pen"). It should say <strong>they/them</strong>. Want the packet corrected?</li>
+<li><strong>Search engines:</strong> the site currently tells Google not to list it ("noindex"). Keep that until launch, or remove it on biorama.space now?</li>
+</ol>
+<hr />
+<h2 id="10-whats-live-where-and-what-happens-next">10. What's live, where, and what happens next</h2>
+<h3 id="101-where-things-are">10.1 Where things are</h3>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Biorama site (preview build)</strong></td>
+<td>Vercel project <strong><code>biorama-site-preview</code></strong>, account <strong>ozone503-6682</strong></td>
+<td>Deployed. It's a <strong>separate</strong> project, not the brobots.space one.</td>
+</tr>
+<tr>
+<td><strong>Preview address</strong></td>
+<td>https://biorama-site-preview-1997tw48r-ozone503-6682.vercel.app</td>
+<td>According to the build report it <strong>was behind a Vercel login</strong>. When we checked from our machine at 3:04 PM HST today it opened without a login, so its protection may have changed. <em>Whether that's intended is unknown.</em></td>
+</tr>
+<tr>
+<td><strong>biorama.space</strong></td>
+<td>Being moved live, <strong>Jessie approved</strong></td>
+<td><strong>DNS status pending</strong>: the internet's address book may still be catching up in some places. From our machine at <strong>3:04 PM HST, Oct 13</strong>, <code>biorama.space</code> already loaded this exact build (we compared the main files: identical), and <code>www.biorama.space</code> forwarded to it. Treat it as <strong>not confirmed</strong> until Jessie sees it on their own phone.</td>
+</tr>
+<tr>
+<td><strong>brobots.space</strong></td>
+<td>Untouched</td>
+<td>The live promo page at brobots.space/biorama.html is unchanged and still the top of the funnel.</td>
+</tr>
+<tr>
+<td><strong>Rama's bowl</strong> (rama.biorama.space)</td>
+<td>Linked from the bowl page</td>
+<td><strong>Didn't load</strong> from our machine at 3:04 PM HST (secure-connection error). Exists? <em>Unknown.</em></td>
+</tr>
+<tr>
+<td><strong>Retracted step-4 video</strong></td>
+<td><code>/workspace/biorama/retracted/</code></td>
+<td>Removed from use. Kept aside.</td>
+</tr>
+<tr>
+<td><strong>Source files</strong></td>
+<td><code>/workspace/biorama/site/</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="102-things-that-point-back-to-brobotsspace-worth-knowing-for-the-move">10.2 Things that point back to brobots.space (worth knowing for the move)</h3>
+<ul>
+<li>All the <strong>pictures, the explainer video, and the site icon</strong> load from <code>brobots.space/media/...</code>. If brobots.space is down, those pictures and the video won't show on biorama.space.</li>
+<li>The landing page tells search engines its "official" address is <code>brobots.space/biorama.html</code>, and its share-preview links point there too. That's fine while brobots.space/biorama is the main page. Once biorama.space is the main home, these should be updated, which is a copy/ownership decision for Jessie.</li>
+<li>The BroBots menu links all go to brobots.space pages. The "Console" link added by <code>campus-nav.js</code> is <strong>broken</strong> on biorama.space (404).</li>
+<li>Fonts load from Google Fonts.</li>
+</ul>
+<h3 id="103-next-steps-in-order">10.3 Next steps (in order)</h3>
+<ol>
+<li><strong>Jessie:</strong> confirm biorama.space works on your phone, and make the decisions in Section 9.</li>
+<li><strong>Claude:</strong> deliver <code>chat-protocol.md</code>, the taste-profile, boundaries, and counter formats, and the step-5 handoff (Section 7). <strong>The site can't build steps 5, 8, 9 until then.</strong></li>
+<li><strong>Muse:</strong> add the missing agent files, <code>guides/</code>, the variants, and decide the repo, directory-field, and pin-format questions (Section 8).</li>
+<li><strong>Grok, after decisions:</strong> apply Jessie's copy choices. Fill in video slots. Fix the small items (Console link, created-date time zone, make directory cards open the bowl page). Refresh example dates, or replace example data with real roster bowls. Build the chat window to Claude's protocol.</li>
+<li><strong>Later (proposals, need approval):</strong> the feed fetcher, invitations, temporary clusters, "same boards as you," tag pages.</li>
+<li><strong>Not in v1 (per packet):</strong> card payments, Kudoken wallet, automatic dead-bowl checks, agent-written guestbook, power-user agent paths.</li>
+</ol>
+<hr />
+<h2 id="11-glossary">11. Glossary</h2>
+<p>Every technical word used in this report, in plain words.</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Plain meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bowl</strong></td>
+<td>One person's own small website in Biorama: their repo + domain + hosting.</td>
+</tr>
+<tr>
+<td><strong>Apartment</strong></td>
+<td>The shared neighborhood layer: directory, board, feed, lobby.</td>
+</tr>
+<tr>
+<td><strong>Board / bulletin board / pin</strong></td>
+<td>The shared corkboard. Each bowl can have one note ("pin") up at a time, lasting about 7 days.</td>
+</tr>
+<tr>
+<td><strong>Deed / deed line</strong></td>
+<td>Proof the owner owns the bowl. On screen: "Deed in [name]'s name."</td>
+</tr>
+<tr>
+<td><strong>Directory</strong></td>
+<td>The list ("map") of bowls that chose to be listed.</td>
+</tr>
+<tr>
+<td><strong>Delisted ≠ deleted</strong></td>
+<td>Taking a bowl off the map doesn't delete it. It still lives at its own address.</td>
+</tr>
+<tr>
+<td><strong>Rama</strong></td>
+<td>The goldfish: mascot, video host, and the caretaker agent.</td>
+</tr>
+<tr>
+<td><strong>Agent</strong></td>
+<td>An AI helper that does tasks for you, here editing your bowl when you ask.</td>
+</tr>
+<tr>
+<td><strong>Claim flow</strong></td>
+<td>The 10-step walkthrough for getting a bowl.</td>
+</tr>
+<tr>
+<td><strong>Template</strong></td>
+<td>The starter set of files every bowl is made from.</td>
+</tr>
+<tr>
+<td><strong>Variant</strong></td>
+<td>A pre-decorated version of the template (Portfolio, Writing garden, and so on). Not built yet.</td>
+</tr>
+<tr>
+<td><strong>Placeholder</strong></td>
+<td>A fill-in-the-blank tag in the template, like <code>{{OWNER_NAME}}</code>, swapped for real info when a bowl is made.</td>
+</tr>
+<tr>
+<td><strong>Substitution</strong></td>
+<td>The act of swapping placeholders for real values.</td>
+</tr>
+<tr>
+<td><strong>Contract (shared contract)</strong></td>
+<td>A format all three teams promised to keep the same, so their pieces fit.</td>
+</tr>
+<tr>
+<td><strong>Feed / <code>feed.json</code></strong></td>
+<td>A bowl's public list of posts, in a standard format called <strong>JSON Feed 1.1</strong>.</td>
+</tr>
+<tr>
+<td><strong><code>shared: true</code></strong></td>
+<td>The mark on a post that means "OK to broadcast publicly."</td>
+</tr>
+<tr>
+<td><strong>Not broadcast by default</strong></td>
+<td>Unshared posts aren't put in the public feed. That's not the same as encrypted or secret.</td>
+</tr>
+<tr>
+<td><strong>Defense in depth</strong></td>
+<td>A backup safety check, so one mistake doesn't break the promise.</td>
+</tr>
+<tr>
+<td><strong>HTML</strong></td>
+<td>The language web pages are written in.</td>
+</tr>
+<tr>
+<td><strong>CSS</strong></td>
+<td>Style rules for a web page: colors, fonts, layout.</td>
+</tr>
+<tr>
+<td><strong>JavaScript (JS)</strong></td>
+<td>Small programs that run in your browser to make a page interactive.</td>
+</tr>
+<tr>
+<td><strong>JSON</strong></td>
+<td>A simple, tidy text format for data, using labels and values.</td>
+</tr>
+<tr>
+<td><strong>Markdown (.md)</strong></td>
+<td>A simple way to write formatted text with plain symbols, like <code>#</code> for headings.</td>
+</tr>
+<tr>
+<td><strong>Repo (repository)</strong></td>
+<td>A project's folder of files on GitHub, with full history.</td>
+</tr>
+<tr>
+<td><strong>GitHub</strong></td>
+<td>A popular website that stores repos and their history.</td>
+</tr>
+<tr>
+<td><strong>GitHub App</strong></td>
+<td>A limited "key" an owner installs on their repo so Rama can make only allowed changes. It can be revoked with one click.</td>
+</tr>
+<tr>
+<td><strong>Commit</strong></td>
+<td>One saved change in a repo's history, with an ID. Every Rama edit is one.</td>
+</tr>
+<tr>
+<td><strong>Git history</strong></td>
+<td>The full record of every change, so anything can be undone.</td>
+</tr>
+<tr>
+<td><strong>Allow-list</strong></td>
+<td>The only files Rama may change: <code>feed.json</code>, theme/CSS, images, <code>content/</code>.</td>
+</tr>
+<tr>
+<td><strong>Domain</strong></td>
+<td>A web address, like <code>yourname.space</code>.</td>
+</tr>
+<tr>
+<td><strong>Registrar</strong></td>
+<td>The company you rent your domain name from, yearly (about $22/yr for .space).</td>
+</tr>
+<tr>
+<td><strong>ICANN 60-day transfer lock</strong></td>
+<td>A rule that a newly registered domain can't move to another registrar for 60 days. That's why it starts in your name.</td>
+</tr>
+<tr>
+<td><strong>DNS</strong></td>
+<td>The internet's address book that points a domain to the computer serving the site. Changes can take hours to reach everyone ("propagation").</td>
+</tr>
+<tr>
+<td><strong>Hosting</strong></td>
+<td>The service that keeps your website's files online.</td>
+</tr>
+<tr>
+<td><strong>Vercel</strong></td>
+<td>The hosting company this site is deployed on.</td>
+</tr>
+<tr>
+<td><strong>Deploy / deployment</strong></td>
+<td>Putting a version of the site online.</td>
+</tr>
+<tr>
+<td><strong>Preview URL</strong></td>
+<td>A temporary Vercel address for checking a version before it's on the real domain.</td>
+</tr>
+<tr>
+<td><strong>mailto</strong></td>
+<td>A link that opens your email app with a message already started. That's v1 "payment."</td>
+</tr>
+<tr>
+<td><strong>Keypair / public key / private key</strong></td>
+<td>A matched pair of digital codes. The public one is like a signature sample anyone can see. The private one is the owner's secret pen. It's used to prove a pin or visit really came from that bowl.</td>
+</tr>
+<tr>
+<td><strong>Signed / <code>signed_by</code></strong></td>
+<td>Marked with a bowl's key as proof of who it came from.</td>
+</tr>
+<tr>
+<td><strong><code>.well-known/biorama.json</code></strong></td>
+<td>The bowl's ID card file: domain, owner, date, public key, links.</td>
+</tr>
+<tr>
+<td><strong>Webmention</strong></td>
+<td>An open web standard for one site to tell another "I linked to you." It's used here for guestbook notes.</td>
+</tr>
+<tr>
+<td><strong>Endpoint</strong></td>
+<td>The specific address a service listens at, for example where Webmentions get delivered.</td>
+</tr>
+<tr>
+<td><strong>iframe / frame</strong></td>
+<td>A window inside a web page that shows another page.</td>
+</tr>
+<tr>
+<td><strong>Sandbox / sandboxed frame</strong></td>
+<td>A frame with safety walls. The bowl inside can run, but can't touch the main site, its data, or your other tabs.</td>
+</tr>
+<tr>
+<td><strong>Escaping</strong></td>
+<td>Turning special characters (like <code>&lt;</code>) into harmless text, so typed words can't run as code.</td>
+</tr>
+<tr>
+<td><strong>Sanitizer</strong></td>
+<td>A filter that removes risky code from HTML before showing it.</td>
+</tr>
+<tr>
+<td><strong>Raw HTML / innerHTML</strong></td>
+<td>Putting text into a page <em>as code</em> rather than as plain text. That's risky if the text isn't trusted.</td>
+</tr>
+<tr>
+<td><strong>Zip / export</strong></td>
+<td>One downloadable bundle file containing all of a bowl's files.</td>
+</tr>
+<tr>
+<td><strong>JSZip</strong></td>
+<td>The free library that makes zip files in the browser.</td>
+</tr>
+<tr>
+<td><strong>Protocol (chat protocol)</strong></td>
+<td>The agreed rulebook for how two systems talk: what messages look like and what each part means.</td>
+</tr>
+<tr>
+<td><strong>Handoff payload</strong></td>
+<td>The bundle of information one system passes to the next, like the site to Rama at step 5.</td>
+</tr>
+<tr>
+<td><strong>Taste profile</strong></td>
+<td>The owner's style preferences that Rama reads before every edit (<code>agent/taste.md</code>).</td>
+</tr>
+<tr>
+<td><strong>Boundaries</strong></td>
+<td>The owner's "never do this again" rules (<code>agent/boundaries.md</code>).</td>
+</tr>
+<tr>
+<td><strong>Action bucket / 150-action counter</strong></td>
+<td>The 150 agent tasks included in the $99, shown as a counter.</td>
+</tr>
+<tr>
+<td><strong>Show-before-apply</strong></td>
+<td>Rama shows a proposed change and waits for approval before doing it.</td>
+</tr>
+<tr>
+<td><strong>Fetcher (feed fetcher)</strong></td>
+<td>A helper that regularly collects public feeds and pins from bowls and saves a copy (proposed, not built).</td>
+</tr>
+<tr>
+<td><strong>Cache / cached</strong></td>
+<td>A saved copy, so things load fast without re-fetching every time.</td>
+</tr>
+<tr>
+<td><strong>noindex</strong></td>
+<td>A tag telling search engines "don't list this page."</td>
+</tr>
+<tr>
+<td><strong>Canonical</strong></td>
+<td>A tag telling search engines which address is the "official" copy of a page.</td>
+</tr>
+<tr>
+<td><strong>UTC / HST</strong></td>
+<td>World standard time / Hawaiʻi time (UTC minus 10 hours).</td>
+</tr>
+<tr>
+<td><strong>Canvas</strong></td>
+<td>A drawing surface inside a web page, used for bubbles and fish.</td>
+</tr>
+<tr>
+<td><strong>Parallax</strong></td>
+<td>A depth effect where layers move by different amounts when you tilt or move.</td>
+</tr>
+<tr>
+<td><strong>Haptics</strong></td>
+<td>Tiny phone vibrations when you tap.</td>
+</tr>
+<tr>
+<td><strong>Reduced motion</strong></td>
+<td>A phone setting asking apps and sites to limit animation. The site respects it.</td>
+</tr>
+<tr>
+<td><strong>View transition</strong></td>
+<td>A smooth fade or blur between pages, in newer browsers.</td>
+</tr>
+<tr>
+<td><strong>404</strong></td>
+<td>"Page not found."</td>
+</tr>
+<tr>
+<td><strong>Example data</strong></td>
+<td>Made-up sample content for review, clearly labeled.</td>
+</tr>
+<tr>
+<td><strong>DRAFT</strong></td>
+<td>Wording waiting for Jessie's approval.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="appendix-a-draft-what-if-brobots-disappears-tomorrow">Appendix A — DRAFT: "What if BroBots disappears tomorrow?"</h2>
+<blockquote>
+<p><strong>DRAFT — for Jessie's red pen. Not final. Jessie approves the words.</strong></p>
+<p>Your repo, your domain, your hosting are all in your name, so BroBots holds none of the pieces a platform needs to lock you in. If BroBots disappeared tomorrow, your bowl would keep working: same address, same files, same posts, served by your own host. What would go dark is the map — the directory, the communal board, and the caretaker agent BroBots runs. Your room stays yours, and you can still export everything, edit your files directly, or move it anywhere you like.</p>
+</blockquote>
+<p><em>(Source: <code>/workspace/biorama/disappears-DRAFT.txt</code>. Shown on the landing page in a dashed DRAFT box under the FAQ.)</em></p>
+<hr />
+<h2 id="appendix-b-everything-flagged-in-one-list">Appendix B — Everything flagged, in one list</h2>
+<p><strong>From the build report:</strong></p>
+<ol>
+<li><strong>Claude must deliver</strong> <code>agent/chat-protocol.md</code>, the taste-profile format, the "never do this again" format, the 150-action counter format, and the step-5 handoff payload. The template also lacks <code>taste.md</code>, <code>boundaries.md</code>, <code>chat-protocol.md</code>. → Steps 5, 8, 9 blocked. (Sections 7, 8.)</li>
+<li><strong>No repo field</strong> in <code>.well-known/biorama.json</code>. The site uses example side files. It may need a <strong>7th placeholder</strong>, which requires all-team agreement. (5.3, 8.1-C.)</li>
+<li><strong>Directory data the template lacks:</strong> listed/opt-in, interest tags, open/locked, last active. The tagline exists only inside <code>index.html</code>. (3.4, 8.1-D.)</li>
+<li><strong>No pin collection format.</strong> <code>board-pin.json</code> lacks bowl name and domain. (3.5, 8.1-E.)</li>
+<li><strong>No owner for keypair generation</strong> (<code>{{BOWL_PUBLIC_KEY}}</code>). The preview uses <code>PREVIEW-KEY-NOT-REAL</code> (example bowls use <code>EXAMPLE-PUBLIC-KEY-NOT-REAL</code>). (5.1, 8.1-F.)</li>
+<li><strong>Template missing <code>guides/</code>.</strong> (8.1-B.)</li>
+<li><strong>Security:</strong> the template <code>index.html</code> inserts post title and content as raw HTML. The site sandboxes bowls in a frame, but the template on its own domain is exposed. (8.1-G.)</li>
+<li><strong>Copy differences:</strong> the live manifesto has extra paragraphs vs the packet (live used). The live deal says $99 includes the .space domain, but the packet says the user registers and pays (Jessie decides). The live money section has 6 ways vs the packet's bookings-first 8. (Section 9, items 1–3.)</li>
+<li><strong>The packet uses he/his for Jessie.</strong> It should be they/them. (Section 9, item 11.)</li>
+<li><strong>Example pins expire</strong> around Oct 18–19, 2026 (Oct 18 8:00 AM HST and Oct 19 10:00 AM HST). After that the board looks empty. (3.5.)</li>
+<li><strong>Proposed, not built:</strong> server-side feed fetcher, invitations, temporary clusters, "same boards as you," tag pages. (8.3.)</li>
+</ol>
+<p><strong>Additional things noticed while reading every file for this report (not in the build report):</strong></p>
+<ol start="12">
+<li>The <strong>"Console" link</strong> that <code>campus-nav.js</code> adds to the BroBots menu points to a page that doesn't exist on this site (404).</li>
+<li><strong>rama.biorama.space didn't load</strong> from our machine (3:04 PM HST, Oct 13).</li>
+<li><strong>The created date uses UTC</strong>, so after 2 PM HST the preview shows tomorrow's date.</li>
+<li><strong>Directory cards don't link</strong> to the bowl page.</li>
+<li>The <strong>main "Claim your bowl" buttons open email</strong>, not the walkthrough (Jessie's call).</li>
+<li><strong>The guestbook has no Webmention endpoint</strong>, so it can't actually receive notes yet.</li>
+<li>The <strong>board checks a signature exists, but can't verify it</strong> (no keys yet).</li>
+<li>A small rule mismatch: the <strong>board hides pins with no expiry date</strong>, while the <strong>directory would still show such a pin</strong>. They should match (we'd suggest both hide it). Today no example pin triggers this.</li>
+<li><strong>Tilt and tap-buzz effects likely don't work on iPhone</strong> (Safari restrictions). Everything else does.</li>
+<li><strong>All pages are set to <code>noindex</code></strong>, and the landing page's "official address" and share links point to brobots.space/biorama.html. That needs a decision when biorama.space becomes the main home.</li>
+<li><strong>Pictures, video, and icon load from brobots.space.</strong> Fonts load from Google.</li>
+<li><strong>"Open bowls this week"</strong> will empty out around Oct 20, 2026, because the example dates are frozen.</li>
+<li>The <strong>preview URL opened without a Vercel login</strong> when checked at 3:04 PM HST (the build report said it was behind a login). Whether that's intended is unknown.</li>
+</ol>
+<p><em>End of report.</em></p></body></html>

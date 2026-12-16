@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css">
+<title>Directory — Biorama (preview)</title><style>
+#samples .sgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin:14px 0 28px}
+#samples .scard{position:relative;display:block;border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 40px -20px var(--sa);transition:transform .25s,box-shadow .25s}
+#samples .scard:hover,#samples .scard:focus-visible{transform:translateY(-4px);box-shadow:0 24px 50px -16px var(--sa)}
+#samples .scard img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:1px solid rgba(255,255,255,.12)}
+#samples .scard .sb{padding:12px 14px 14px}
+#samples .scard h3{margin:0 0 4px;font-size:1.05rem}
+#samples .scard p{margin:0;font-size:.88rem;opacity:.8}
+#samples .scard .go{display:inline-block;margin-top:8px;font-size:.82rem;font-weight:700;background:linear-gradient(90deg,var(--sa),var(--sc));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-reduced-motion:reduce){#samples .scard{transition:none}}
+</style></head>
+<body class="factory"><main>
+<div class="pghead"><span class="stamp">The directory</span><h1 class="blk">The map, <span class="grad">not the landlord.</span></h1>
+<p class="dim">Opt-in bowls only. No ranking. No scores. No follower counts. <span class="example">EXAMPLE DATA</span></p></div>
+<div class="note"><strong>Delisted ≠ deleted.</strong> BroBots can delist a bowl from the directory. It cannot delete the room — a delisted bowl still lives at its own domain.</div>
+<section id="samples"><h2>Sample bowls</h2><p class="dim">Inspiration examples built from the bowl template. Made-up personas, not real residents. <span class="example">SAMPLE</span></p><div class="sgrid"><a class="scard" style="--sa:#ff7a59;--sc:#0fb5c9" href="bowls/sample-portfolio/"><img src="media/samples/portfolio.jpg" alt="Preview of the Maya Chen sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Maya Chen</h3><p>Dawn-lit surf photography in a salt-glass gallery.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#9be3a8;--sc:#5fb3a1" href="bowls/sample-writing-garden/"><img src="media/samples/writing-garden.jpg" alt="Preview of the Ellis Ward sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Ellis Ward</h3><p>Slow essays on attention, grown under green glass.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#7c9cff;--sc:#38e1ff" href="bowls/sample-client-facing/"><img src="media/samples/client-facing.jpg" alt="Preview of the Dana Okafor sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Dana Okafor</h3><p>A crisp, bookable front door for an operations fixer.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#ff3df2;--sc:#7cff6b" href="bowls/sample-personal-shrine/"><img src="media/samples/personal-shrine.jpg" alt="Preview of the The Glass Bees Archive sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>The Glass Bees Archive</h3><p>A maximalist neon shrine to a band that never made it.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#ffb020;--sc:#ff5e3a" href="bowls/sample-project-lab/"><img src="media/samples/project-lab.jpg" alt="Preview of the Jun Park sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Jun Park</h3><p>A solar build log, failures and all, on blueprint glass.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#ff8fb1;--sc:#ffc04d" href="bowls/sample-small-business/"><img src="media/samples/small-business.jpg" alt="Preview of the Hilo Bake Shop sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Hilo Bake Shop</h3><p>Warm malasadas and lilikoi glow from a Hilo bakery window.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#ff4f6d;--sc:#6b5bff" href="bowls/sample-musician/"><img src="media/samples/musician.jpg" alt="Preview of the Kai Rivers sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Kai Rivers</h3><p>Volcano songs and loop pedals in a lava-lamp bowl.</p><span class="go">Visit this sample bowl</span></div></a><a class="scard" style="--sa:#2fe0c8;--sc:#ffd36b" href="bowls/sample-educator/"><img src="media/samples/educator.jpg" alt="Preview of the Lani Kealoha sample bowl" loading="lazy" width="420" height="420"><div class="sb"><h3>Lani Kealoha</h3><p>Big Island surf lessons in a sunlit ocean bowl.</p><span class="go">Visit this sample bowl</span></div></a></div></section>
+<h2>Open bowls this week</h2><div id="open"></div>
+<h2>Bowls by interest tag</h2><p class="dim">Tags come from each bowl's own metadata. The site never infers tags.</p><div class="chips" id="tags"></div><div id="bytag"></div>
+<h2>Recently active in a topic</h2><select id="topic"></select><div id="rtopic"></div>
+<h2>People who left notes on the same boards as you</h2><div class="card dim">Needs your own bowl's identity (signed visits). Not available in this preview.</div>
+<h2>All listed bowls</h2>
+<p>Sort: <span class="chips"><button id="sa" class="on">A–Z</button><button id="sr">Most recently active</button></span></p>
+<div id="all"></div>
+</main><script src="bowlkit.js"></script><script src="nav.js"></script><script src="fx.js"></script>
+<script>
+var NOW=new Date();
+function live(p){return p&&p.active&&p.text&&(!p.expires||new Date(p.expires)>NOW)}
+function ago(d){var h=Math.round((NOW-new Date(d))/36e5);return h<24?h+'h ago':Math.round(h/24)+'d ago'}
+function card(b){return '<div class="card"><h3 style="margin:0">'+esc(b.name)+'</h3><p class="dim" style="margin:2px 0">'+esc(b.owner)+' · <code>'+esc(b.domain)+'</code> · '+(b.open?'open':'locked')+'</p><p style="margin:6px 0">'+esc(b.tagline)+'</p>'+(live(b.pin)?'<p class="note pin" style="margin:8px 0">📌 '+esc(b.pin.text)+'</p>':'')+'<p class="dim" style="margin:0">Last active: '+ago(b.last_active)+' · '+b.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>'}).join('')+'</p></div>'}
+fetch('data/bowls.example.json').then(function(r){return r.json()}).then(function(d){var B=d.bowls.filter(function(b){return b.listed});
+ var az=function(a,b){return a.name.localeCompare(b.name)},rc=function(a,b){return new Date(b.last_active)-new Date(a.last_active)};
+ var wk=B.filter(function(b){return b.open&&(NOW-new Date(b.last_active))<7*864e5}).sort(az);
+ document.getElementById('open').innerHTML=wk.map(card).join('')||'<p class="dim">None this week.</p>';
+ var T=[];B.forEach(function(b){b.tags.forEach(function(t){if(T.indexOf(t)<0)T.push(t)})});T.sort();
+ function tag(t){[].forEach.call(document.querySelectorAll('#tags button'),function(x){x.classList.toggle('on',x.textContent===t)});document.getElementById('bytag').innerHTML=B.filter(function(b){return b.tags.indexOf(t)>=0}).sort(az).map(card).join('')}
+ document.getElementById('tags').innerHTML=T.map(function(t){return '<button>'+esc(t)+'</button>'}).join('');[].forEach.call(document.querySelectorAll('#tags button'),function(x){x.onclick=function(){tag(x.textContent)}});tag(T[0]);
+ var sel=document.getElementById('topic');sel.innerHTML=T.map(function(t){return '<option>'+esc(t)+'</option>'}).join('');
+ sel.onchange=function(){document.getElementById('rtopic').innerHTML=B.filter(function(b){return b.tags.indexOf(sel.value)>=0}).sort(rc).map(card).join('')};sel.onchange();
+ function all(f){document.getElementById('all').innerHTML=B.slice().sort(f).map(card).join('');document.getElementById('sa').classList.toggle('on',f===az);document.getElementById('sr').classList.toggle('on',f===rc)}
+ document.getElementById('sa').onclick=function(){all(az)};document.getElementById('sr').onclick=function(){all(rc)};all(az);
+});
+</script></body></html>

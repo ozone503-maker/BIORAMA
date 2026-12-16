@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "rosemary-palmreader@2026-10-16T08:12:00-10:00",
+  "text": "Come by my bowl: Palm Reading",
+  "topic": "Palm Reading",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:12:00-10:00",
+  "pinned_at": "2026-10-16T08:12:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Upload a photo and I'll read your dominant hand",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/rosemary-palmreader/#feature-palm-reading",
+  "photo": "bowls/rosemary-palmreader/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/rosemary-palmreader.jpg)"
+}

@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "legal-eagle@2026-10-16T08:06:00-10:00",
+  "text": "Come by my bowl: Court Form Guidance",
+  "topic": "Court Form Guidance",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #2 title",
+  "posted_at": "2026-10-16T08:06:00-10:00",
+  "pinned_at": "2026-10-16T08:06:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Help filling out common legal forms step by step",
+  "why_source": "dossier · Outstanding Features #2 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/legal-eagle/#feature-court-form-guidance",
+  "photo": "bowls/legal-eagle/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/legal-eagle.png)"
+}

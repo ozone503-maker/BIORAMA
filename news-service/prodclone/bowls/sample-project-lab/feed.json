@@ -1,0 +1,33 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Jun Park's Bowl",
+  "home_page_url": "https://biorama.space/bowls/sample-project-lab/",
+  "feed_url": "https://biorama.space/bowls/sample-project-lab/feed.json",
+  "description": "Jun Park's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is my room. I own it. Rama keeps it clean.\n\nI'm Jun. I'm building a solar food dehydrator out of scrap, in public, failures and all.\n\nIf you want the highlight reel, you're in the wrong bowl.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-project-lab/"
+    },
+    {
+      "id": "failure-12",
+      "title": "Failure #12: the fan melted",
+      "content_text": "The 12V fan melted at 2pm. Ambient temp: 31°C. Internal temp: I don't want to talk about it.\n\nLesson: the fan housing can't be PLA. Switching to a salvaged metal housing. Failure #13, I'm ready for you.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-project-lab/"
+    },
+    {
+      "id": "it-works",
+      "title": "It works (mostly)",
+      "content_text": "Batch #7 came out perfect. Mango, 8 hours, zero electricity.\n\nMostly works = the door latch still sticks and it smells faintly of melted plastic. But the mango? Perfect.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-project-lab/"
+    }
+  ]
+}

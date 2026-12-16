@@ -1,0 +1,12 @@
+Final picks from the GenerateImage tool (1024x576 JPEG), stored host-side in /home/box/agent-data/agents/9a0c84af-ae16-4217-96a3-06f2805c17f5/assets/
+They were not visible from the box shell during the run. Once on the box, run: bash /workspace/biorama/gen/money-finish.sh
+01 230779db19bb7bcc8ea42647cacf22fad5125adcd7eb196f013b042206dee360.jpg  products, shop counter
+02 56f309d26ae7c6248d21f526c159f860e640b58ab62c9c3c80cb3c1a6ede9ec5.jpg  digital products, tablet icons with price tags
+03 ef88f95f3f72b35401478aadeda78aeab84b0d0704166c76bb8b6b460edf5125.jpg  fans, tip jar
+04 66ad84f5fa3c2ed3097462e4da64df8e9f3bcd6f95aacc719d1392f2a686272d.jpg  skills, studio for hire
+05 0ed2d3bb2632bb7e007409f532722ce5181a3bd63e20ec72ac7082fd8206856f.jpg  affiliate, sneakers + coin link
+06 bd8643ae982a92eb21ed3557f66a40712fb4842bc7a7b3ad4d447818ac8c6076.jpg  videos, camera + play-button coins
+07 41d7c092c4e40e598b1979a0374d5aa11a6fefade32010bc2c6ff5a40df69e23.jpg  tickets, ticket booth
+08 8bf981f798ae01a6413b21fccbe2d4bd57d0682a37055b814613a8ad4127ba14.jpg  advertising, robots hang sponsor banner
+09 92a18b9c480b22aa7adefbb2effe54f23120e36b034466723399ee83f253afe5.jpg  licensing, sealed scroll + gallery
+10 0ac81b40f9aa571b3f82de1913a8efd72376046196504478feb0a2644ba2ce30.jpg  community, linked bowls

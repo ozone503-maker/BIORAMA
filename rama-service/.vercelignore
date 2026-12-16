@@ -1,0 +1,6 @@
+smoke.mjs
+docs
+engine/test
+.env*
+.agents
+skills-lock.json

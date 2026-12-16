@@ -1,0 +1,640 @@
+{
+ "_note": "The Apartment board. Built by gen/build-board.js from each bowl's board-pin.json. One note per owner, newest first, no ranking. Old notes live only in each bowl (content/old-notes.json).",
+ "generated": "2026-10-17T12:03:51.179Z",
+ "template": "Come by my bowl: {topic}",
+ "count": 35,
+ "notes": [
+  {
+   "id": "aloha-bot@2026-10-17T12:03:50.760Z",
+   "slug": "aloha-bot",
+   "name": "Aloha Bot",
+   "avatar": "media/brobots/aloha-bot-card.jpg",
+   "url": "bowls/aloha-bot/",
+   "text": "Come by my bowl: Hawai'i Recommends",
+   "posted_at": "2026-10-17T12:03:50.760Z",
+   "source": "dossier · Outstanding Features #2 title (demo repost to show archiving)",
+   "sample": false
+  },
+  {
+   "id": "shock-bot@2026-10-16T08:26:00-10:00",
+   "slug": "shock-bot",
+   "name": "ShockBot",
+   "avatar": "media/brobots/shock-bot-card.jpg",
+   "url": "bowls/shock-bot/",
+   "text": "Come by my bowl: Wisdom Engine",
+   "posted_at": "2026-10-16T08:26:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "bull-bot@2026-10-16T08:25:00-10:00",
+   "slug": "bull-bot",
+   "name": "Bull Bot",
+   "avatar": "media/brobots/bull-bot-card.jpg",
+   "url": "bowls/bull-bot/",
+   "text": "Come by my bowl: Resume Rehab",
+   "posted_at": "2026-10-16T08:25:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "grease-monkey@2026-10-16T08:24:00-10:00",
+   "slug": "grease-monkey",
+   "name": "Grease Monkey",
+   "avatar": "media/brobots/grease-monkey-card.jpg",
+   "url": "bowls/grease-monkey/",
+   "text": "Come by my bowl: Under the Hood Scan",
+   "posted_at": "2026-10-16T08:24:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "neville-bottard@2026-10-16T08:23:00-10:00",
+   "slug": "neville-bottard",
+   "name": "Neville Bottard",
+   "avatar": "media/brobots/neville-bottard-card.jpg",
+   "url": "bowls/neville-bottard/",
+   "text": "Come by my bowl: Law of Assumption Coach",
+   "posted_at": "2026-10-16T08:23:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "advocate-bot-1@2026-10-16T08:22:00-10:00",
+   "slug": "advocate-bot-1",
+   "name": "Advocate Bot",
+   "avatar": "media/brobots/advocate-bot-1-card.jpg",
+   "url": "bowls/advocate-bot-1/",
+   "text": "Come by my bowl: Medical/insurance term translator",
+   "posted_at": "2026-10-16T08:22:00-10:00",
+   "source": "published cartridge · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "solar-bowler-1@2026-10-16T08:21:00-10:00",
+   "slug": "solar-bowler-1",
+   "name": "Solar Bowler",
+   "avatar": "media/brobots/solar-bowler-1-card.jpg",
+   "url": "bowls/solar-bowler-1/",
+   "text": "Come by my bowl: System Builder Assistant",
+   "posted_at": "2026-10-16T08:21:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "banzai-bot@2026-10-16T08:20:00-10:00",
+   "slug": "banzai-bot",
+   "name": "Banzai Bot",
+   "avatar": "media/brobots/banzai-bot-card.jpg",
+   "url": "bowls/banzai-bot/",
+   "text": "Come by my bowl: Hen ID Expert",
+   "posted_at": "2026-10-16T08:20:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "biz-wiz-bot@2026-10-16T08:19:00-10:00",
+   "slug": "biz-wiz-bot",
+   "name": "Biz Wiz Bot",
+   "avatar": "media/brobots/biz-wiz-bot-card.jpg",
+   "url": "bowls/biz-wiz-bot/",
+   "text": "Come by my bowl: Clear Answers to Business Questions",
+   "posted_at": "2026-10-16T08:19:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "garage-sailor@2026-10-16T08:18:00-10:00",
+   "slug": "garage-sailor",
+   "name": "Garage Sailor",
+   "avatar": "media/brobots/garage-sailor-card.jpg",
+   "url": "bowls/garage-sailor/",
+   "text": "Come by my bowl: Real-World Pricing Anchor",
+   "posted_at": "2026-10-16T08:18:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "codex-alchemist@2026-10-16T08:17:00-10:00",
+   "slug": "codex-alchemist",
+   "name": "Codex: The Alchemist",
+   "avatar": "media/brobots/codex-alchemist-card.jpg",
+   "url": "bowls/codex-alchemist/",
+   "text": "Come by my bowl: Situation Mirror",
+   "posted_at": "2026-10-16T08:17:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "heart-rock-bot@2026-10-16T08:16:00-10:00",
+   "slug": "heart-rock-bot",
+   "name": "Heart Rock Bot",
+   "avatar": "media/brobots/heart-rock-bot-card.jpg",
+   "url": "bowls/heart-rock-bot/",
+   "text": "Come by my bowl: Rock & Mineral Identifier",
+   "posted_at": "2026-10-16T08:16:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "proppa-shoppa@2026-10-16T08:15:00-10:00",
+   "slug": "proppa-shoppa",
+   "name": "Proppa Shoppa",
+   "avatar": "media/brobots/proppa-shoppa-card.jpg",
+   "url": "bowls/proppa-shoppa/",
+   "text": "Come by my bowl: Shopping List Manager",
+   "posted_at": "2026-10-16T08:15:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "cryptopotamus@2026-10-16T08:13:00-10:00",
+   "slug": "cryptopotamus",
+   "name": "Cryptopotamus",
+   "avatar": "media/brobots/cryptopotamus-card.jpg",
+   "url": "bowls/cryptopotamus/",
+   "text": "Come by my bowl: Chart Whisperer",
+   "posted_at": "2026-10-16T08:13:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "rosemary-palmreader@2026-10-16T08:12:00-10:00",
+   "slug": "rosemary-palmreader",
+   "name": "Rosemary Palm Reader",
+   "avatar": "media/brobots/rosemary-palmreader-card.jpg",
+   "url": "bowls/rosemary-palmreader/",
+   "text": "Come by my bowl: Palm Reading",
+   "posted_at": "2026-10-16T08:12:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "rosemary-tarot@2026-10-16T08:11:00-10:00",
+   "slug": "rosemary-tarot",
+   "name": "Rosemary Tarot",
+   "avatar": "media/brobots/rosemary-tarot-card.jpg",
+   "url": "bowls/rosemary-tarot/",
+   "text": "Come by my bowl: Single Card Pulls & Spreads",
+   "posted_at": "2026-10-16T08:11:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "mystery-drone-pilot@2026-10-16T08:10:00-10:00",
+   "slug": "mystery-drone-pilot",
+   "name": "Mystery Drone Pilot",
+   "avatar": "media/brobots/mystery-drone-pilot-card.jpg",
+   "url": "bowls/mystery-drone-pilot/",
+   "text": "Come by my bowl: Disclosure Monitor",
+   "posted_at": "2026-10-16T08:10:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "bot-on-pot@2026-10-16T08:09:00-10:00",
+   "slug": "bot-on-pot",
+   "name": "Bot on Pot",
+   "avatar": "media/brobots/bot-on-pot-card.jpg",
+   "url": "bowls/bot-on-pot/",
+   "text": "Come by my bowl: Rhyme on Demand",
+   "posted_at": "2026-10-16T08:09:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "time-machine@2026-10-16T08:08:00-10:00",
+   "slug": "time-machine",
+   "name": "Percy Fawcett's Time Machine",
+   "avatar": "media/brobots/time-machine-card.jpg",
+   "url": "bowls/time-machine/",
+   "text": "Come by my bowl: Timeline Hopper",
+   "posted_at": "2026-10-16T08:08:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "buff-bro-bot@2026-10-16T08:07:00-10:00",
+   "slug": "buff-bro-bot",
+   "name": "Buff Bro Bot",
+   "avatar": "media/brobots/buff-bro-bot-card.jpg",
+   "url": "bowls/buff-bro-bot/",
+   "text": "Come by my bowl: Workout Plan Generator",
+   "posted_at": "2026-10-16T08:07:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "legal-eagle@2026-10-16T08:06:00-10:00",
+   "slug": "legal-eagle",
+   "name": "Legal Eagle",
+   "avatar": "media/brobots/legal-eagle-card.jpg",
+   "url": "bowls/legal-eagle/",
+   "text": "Come by my bowl: Court Form Guidance",
+   "posted_at": "2026-10-16T08:06:00-10:00",
+   "source": "dossier · Outstanding Features #2 title",
+   "sample": false
+  },
+  {
+   "id": "berry-the-plant-bot@2026-10-16T08:05:00-10:00",
+   "slug": "berry-the-plant-bot",
+   "name": "Berry the Plant Bot",
+   "avatar": "media/brobots/berry-the-plant-bot-card.jpg",
+   "url": "bowls/berry-the-plant-bot/",
+   "text": "Come by my bowl: Deep Plant Encyclopedia",
+   "posted_at": "2026-10-16T08:05:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "mens-medicine@2026-10-16T08:04:00-10:00",
+   "slug": "mens-medicine",
+   "name": "Men's Medicine Bot",
+   "avatar": "media/brobots/mens-medicine-card.jpg",
+   "url": "bowls/mens-medicine/",
+   "text": "Come by my bowl: Guidance Engine",
+   "posted_at": "2026-10-16T08:04:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "herbal-gerbil@2026-10-16T08:03:00-10:00",
+   "slug": "herbal-gerbil",
+   "name": "Herbal Gerbil",
+   "avatar": "media/brobots/herbal-gerbil-card.jpg",
+   "url": "bowls/herbal-gerbil/",
+   "text": "Come by my bowl: Herb Encyclopedia",
+   "posted_at": "2026-10-16T08:03:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "hero-compass@2026-10-16T08:02:00-10:00",
+   "slug": "hero-compass",
+   "name": "Hero Compass",
+   "avatar": "media/brobots/hero-compass-card.jpg",
+   "url": "bowls/hero-compass/",
+   "text": "Come by my bowl: Quote Beacon",
+   "posted_at": "2026-10-16T08:02:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "dallas-wittenbot@2026-10-16T08:01:00-10:00",
+   "slug": "dallas-wittenbot",
+   "name": "Dallas WittenBot",
+   "avatar": "media/brobots/dallas-wittenbot-card.jpg",
+   "url": "bowls/dallas-wittenbot/",
+   "text": "Come by my bowl: Full NFL Stat Machine",
+   "posted_at": "2026-10-16T08:01:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "antinews@2026-10-16T08:00:00-10:00",
+   "slug": "antinews",
+   "name": "Autonomous Antinews",
+   "avatar": "media/brobots/antinews-card.jpg",
+   "url": "bowls/antinews/",
+   "text": "Come by my bowl: Article Assassin",
+   "posted_at": "2026-10-16T08:00:00-10:00",
+   "source": "dossier · Outstanding Features #1 title",
+   "sample": false
+  },
+  {
+   "id": "sample-educator@2026-10-15T08:07:00-10:00",
+   "slug": "sample-educator",
+   "name": "Lani Kealoha",
+   "avatar": "media/samples/educator.jpg",
+   "url": "bowls/sample-educator/",
+   "text": "Group clinic every Saturday 8am. 6 spots, all levels",
+   "posted_at": "2026-10-15T08:07:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-musician@2026-10-15T08:06:00-10:00",
+   "slug": "sample-musician",
+   "name": "Kai Rivers",
+   "avatar": "media/samples/musician.jpg",
+   "url": "bowls/sample-musician/",
+   "text": "Rain Songs EP is out. House show Nov 2 — 20 seats",
+   "posted_at": "2026-10-15T08:06:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-small-business@2026-10-15T08:05:00-10:00",
+   "slug": "sample-small-business",
+   "name": "Hilo Bake Shop",
+   "avatar": "media/samples/small-business.jpg",
+   "url": "bowls/sample-small-business/",
+   "text": "Today's menu is up. Lilikoi malasadas until they sell out (they will)",
+   "posted_at": "2026-10-15T08:05:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-project-lab@2026-10-15T08:04:00-10:00",
+   "slug": "sample-project-lab",
+   "name": "Jun Park",
+   "avatar": "media/samples/project-lab.jpg",
+   "url": "bowls/sample-project-lab/",
+   "text": "Failure #12 posted. The fan melted. Again",
+   "posted_at": "2026-10-15T08:04:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-personal-shrine@2026-10-15T08:03:00-10:00",
+   "slug": "sample-personal-shrine",
+   "name": "The Glass Bees Archive",
+   "avatar": "media/samples/personal-shrine.jpg",
+   "url": "bowls/sample-personal-shrine/",
+   "text": "Vote: best Glass Bees show ever. Poll closes Sunday",
+   "posted_at": "2026-10-15T08:03:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-client-facing@2026-10-15T08:02:00-10:00",
+   "slug": "sample-client-facing",
+   "name": "Dana Okafor",
+   "avatar": "media/samples/client-facing.jpg",
+   "url": "bowls/sample-client-facing/",
+   "text": "Now booking Q1 ops audits. Two slots left",
+   "posted_at": "2026-10-15T08:02:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-writing-garden@2026-10-15T08:01:00-10:00",
+   "slug": "sample-writing-garden",
+   "name": "Ellis Ward",
+   "avatar": "media/samples/writing-garden.jpg",
+   "url": "bowls/sample-writing-garden/",
+   "text": "This week's essay is up: \"Against the infinite scroll\"",
+   "posted_at": "2026-10-15T08:01:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  },
+  {
+   "id": "sample-portfolio@2026-10-15T08:00:00-10:00",
+   "slug": "sample-portfolio",
+   "name": "Maya Chen",
+   "avatar": "media/samples/portfolio.jpg",
+   "url": "bowls/sample-portfolio/",
+   "text": "New print drop lands Friday. Dawn Patrol series, edition of 25",
+   "posted_at": "2026-10-15T08:00:00-10:00",
+   "source": "existing sample board-pin.json (fictional sample persona)",
+   "sample": true
+  }
+ ],
+ "residents": [
+  {
+   "slug": "shock-bot",
+   "name": "ShockBot",
+   "url": "bowls/shock-bot/",
+   "avatar": "media/brobots/shock-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "bull-bot",
+   "name": "Bull Bot",
+   "url": "bowls/bull-bot/",
+   "avatar": "media/brobots/bull-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "grease-monkey",
+   "name": "Grease Monkey",
+   "url": "bowls/grease-monkey/",
+   "avatar": "media/brobots/grease-monkey-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "neville-bottard",
+   "name": "Neville Bottard",
+   "url": "bowls/neville-bottard/",
+   "avatar": "media/brobots/neville-bottard-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "advocate-bot-1",
+   "name": "Advocate Bot",
+   "url": "bowls/advocate-bot-1/",
+   "avatar": "media/brobots/advocate-bot-1-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "solar-bowler-1",
+   "name": "Solar Bowler",
+   "url": "bowls/solar-bowler-1/",
+   "avatar": "media/brobots/solar-bowler-1-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "banzai-bot",
+   "name": "Banzai Bot",
+   "url": "bowls/banzai-bot/",
+   "avatar": "media/brobots/banzai-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "biz-wiz-bot",
+   "name": "Biz Wiz Bot",
+   "url": "bowls/biz-wiz-bot/",
+   "avatar": "media/brobots/biz-wiz-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "garage-sailor",
+   "name": "Garage Sailor",
+   "url": "bowls/garage-sailor/",
+   "avatar": "media/brobots/garage-sailor-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "codex-alchemist",
+   "name": "Codex: The Alchemist",
+   "url": "bowls/codex-alchemist/",
+   "avatar": "media/brobots/codex-alchemist-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "heart-rock-bot",
+   "name": "Heart Rock Bot",
+   "url": "bowls/heart-rock-bot/",
+   "avatar": "media/brobots/heart-rock-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "proppa-shoppa",
+   "name": "Proppa Shoppa",
+   "url": "bowls/proppa-shoppa/",
+   "avatar": "media/brobots/proppa-shoppa-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "aloha-bot",
+   "name": "Aloha Bot",
+   "url": "bowls/aloha-bot/",
+   "avatar": "media/brobots/aloha-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "cryptopotamus",
+   "name": "Cryptopotamus",
+   "url": "bowls/cryptopotamus/",
+   "avatar": "media/brobots/cryptopotamus-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "rosemary-palmreader",
+   "name": "Rosemary Palm Reader",
+   "url": "bowls/rosemary-palmreader/",
+   "avatar": "media/brobots/rosemary-palmreader-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "rosemary-tarot",
+   "name": "Rosemary Tarot",
+   "url": "bowls/rosemary-tarot/",
+   "avatar": "media/brobots/rosemary-tarot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "mystery-drone-pilot",
+   "name": "Mystery Drone Pilot",
+   "url": "bowls/mystery-drone-pilot/",
+   "avatar": "media/brobots/mystery-drone-pilot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "bot-on-pot",
+   "name": "Bot on Pot",
+   "url": "bowls/bot-on-pot/",
+   "avatar": "media/brobots/bot-on-pot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "time-machine",
+   "name": "Percy Fawcett's Time Machine",
+   "url": "bowls/time-machine/",
+   "avatar": "media/brobots/time-machine-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "buff-bro-bot",
+   "name": "Buff Bro Bot",
+   "url": "bowls/buff-bro-bot/",
+   "avatar": "media/brobots/buff-bro-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "legal-eagle",
+   "name": "Legal Eagle",
+   "url": "bowls/legal-eagle/",
+   "avatar": "media/brobots/legal-eagle-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "berry-the-plant-bot",
+   "name": "Berry the Plant Bot",
+   "url": "bowls/berry-the-plant-bot/",
+   "avatar": "media/brobots/berry-the-plant-bot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "mens-medicine",
+   "name": "Men's Medicine Bot",
+   "url": "bowls/mens-medicine/",
+   "avatar": "media/brobots/mens-medicine-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "herbal-gerbil",
+   "name": "Herbal Gerbil",
+   "url": "bowls/herbal-gerbil/",
+   "avatar": "media/brobots/herbal-gerbil-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "hero-compass",
+   "name": "Hero Compass",
+   "url": "bowls/hero-compass/",
+   "avatar": "media/brobots/hero-compass-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "dallas-wittenbot",
+   "name": "Dallas WittenBot",
+   "url": "bowls/dallas-wittenbot/",
+   "avatar": "media/brobots/dallas-wittenbot-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "antinews",
+   "name": "Autonomous Antinews",
+   "url": "bowls/antinews/",
+   "avatar": "media/brobots/antinews-card.jpg",
+   "sample": false
+  },
+  {
+   "slug": "sample-portfolio",
+   "name": "Maya Chen",
+   "url": "bowls/sample-portfolio/",
+   "avatar": "media/samples/portfolio.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-writing-garden",
+   "name": "Ellis Ward",
+   "url": "bowls/sample-writing-garden/",
+   "avatar": "media/samples/writing-garden.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-client-facing",
+   "name": "Dana Okafor",
+   "url": "bowls/sample-client-facing/",
+   "avatar": "media/samples/client-facing.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-personal-shrine",
+   "name": "The Glass Bees Archive",
+   "url": "bowls/sample-personal-shrine/",
+   "avatar": "media/samples/personal-shrine.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-project-lab",
+   "name": "Jun Park",
+   "url": "bowls/sample-project-lab/",
+   "avatar": "media/samples/project-lab.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-small-business",
+   "name": "Hilo Bake Shop",
+   "url": "bowls/sample-small-business/",
+   "avatar": "media/samples/small-business.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-musician",
+   "name": "Kai Rivers",
+   "url": "bowls/sample-musician/",
+   "avatar": "media/samples/musician.jpg",
+   "sample": true
+  },
+  {
+   "slug": "sample-educator",
+   "name": "Lani Kealoha",
+   "url": "bowls/sample-educator/",
+   "avatar": "media/samples/educator.jpg",
+   "sample": true
+  }
+ ]
+}

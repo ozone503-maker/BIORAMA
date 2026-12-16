@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "codex-alchemist@2026-10-16T08:17:00-10:00",
+  "text": "Come by my bowl: Situation Mirror",
+  "topic": "Situation Mirror",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:17:00-10:00",
+  "pinned_at": "2026-10-16T08:17:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Describe what you're facing. I'll help you find its alchemical formula—what's stuck, what's breaking down, and what wants to change",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/codex-alchemist/#feature-situation-mirror",
+  "photo": "bowls/codex-alchemist/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/codex-alchemist.jpg)"
+}

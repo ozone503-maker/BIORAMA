@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "solar-bowler-1@2026-10-16T08:21:00-10:00",
+  "text": "Come by my bowl: System Builder Assistant",
+  "topic": "System Builder Assistant",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:21:00-10:00",
+  "pinned_at": "2026-10-16T08:21:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Helps you design a full off-grid solar setup for cabins vans or jungle outposts",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/solar-bowler-1/#feature-system-builder-assistant",
+  "photo": "bowls/solar-bowler-1/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/solar-bowler-1.png)"
+}

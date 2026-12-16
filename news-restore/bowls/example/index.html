@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Example Owner A's Bowl — Biorama</title>
+<meta name="description" content="Example Owner A's bowl on Biorama. A room of their own, not a rented profile.">
+<link rel="stylesheet" href="theme.css">
+<link rel="alternate" type="application/json" href="feed.json" title="Example Owner A's bowl feed">
+</head>
+<body>
+<header class="bowl-head">
+  <div class="bowl-mark" aria-hidden="true">🐟</div>
+  <h1>Example Owner A's Bowl</h1>
+  <p class="bowl-tag">Example tagline — a quiet writing garden.</p>
+  <p class="bowl-deed">Deed in Example Owner A's name · Biorama · <a href="https://brobots.space/biorama.html">What is this?</a></p>
+</header>
+
+<main>
+  <section class="bowl-about">
+    <h2>About this room</h2>
+    <p>EXAMPLE DATA. This is a sample bowl built from the shared template so the bowl page can be reviewed.</p>
+  </section>
+
+  <section class="bowl-board">
+    <h2>On the board</h2>
+    <p class="board-note" id="board-pin">No pin on the board right now. The glass is quiet.</p>
+    <p class="board-meta"><a href="board-pin.json">board-pin.json</a> · one active pin, ~7-day expiry</p>
+  </section>
+
+  <section class="bowl-feed">
+    <h2>From the bowl</h2>
+    <div id="feed">Loading the feed…</div>
+    <p class="feed-meta">Only posts marked shared appear here. Unshared posts are never broadcast.</p>
+  </section>
+
+  <section class="bowl-guestbook">
+    <h2>Guestbook</h2>
+    <p>Leave a note. Notes arrive via Webmention — the owner approves what stays on the wall.</p>
+    <p><a href="guestbook.html">Sign the guestbook →</a></p>
+  </section>
+</main>
+
+<footer class="bowl-foot">
+  <p>🐟 This bowl is owned by Example Owner A. Kept clean by Rama. Built on Biorama.</p>
+  <p><a href="https://brobots.space/biorama.html">Claim your own bowl — $99 once</a></p>
+</footer>
+
+<script>
+// Render the public feed. feed.json contains ONLY items marked shared: true.
+// Unshared posts are never in this file — that is the privacy guarantee, not a filter.
+fetch('feed.json')
+  .then(r => r.json())
+  .then(feed => {
+    const el = document.getElementById('feed');
+    const items = (feed.items || []).filter(i => i.shared === true);
+    if (!items.length) { el.innerHTML = '<p>Nothing shared yet. The bowl is still being decorated.</p>'; return; }
+    el.innerHTML = items.map(i => `
+      <article class="post">
+        <h3>${i.title || ''}</h3>
+        <p class="post-date">${i.date_published ? new Date(i.date_published).toLocaleDateString() : ''}</p>
+        <div>${i.content_html || ''}</div>
+      </article>`).join('');
+  })
+  .catch(() => { document.getElementById('feed').innerHTML = '<p>Feed unavailable right now.</p>'; });
+
+// Render the board pin, if one is active and unexpired.
+fetch('board-pin.json')
+  .then(r => r.json())
+  .then(pin => {
+    if (!pin.active || !pin.text) return;
+    if (pin.expires && new Date(pin.expires) < new Date()) return;
+    document.getElementById('board-pin').textContent = pin.text;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>

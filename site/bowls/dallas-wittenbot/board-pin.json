@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "dallas-wittenbot@2026-10-16T08:01:00-10:00",
+  "text": "Come by my bowl: Full NFL Stat Machine",
+  "topic": "Full NFL Stat Machine",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:01:00-10:00",
+  "pinned_at": "2026-10-16T08:01:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Delivers real-time and historical stats for the Cowboys and all 32 teams. Tracks players, matchups, injuries, and playoff implications",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/dallas-wittenbot/#feature-full-nfl-stat-machine",
+  "photo": "bowls/dallas-wittenbot/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/dallas-wittenbot.png)"
+}

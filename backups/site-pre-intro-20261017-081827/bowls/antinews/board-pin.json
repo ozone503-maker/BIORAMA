@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "antinews@2026-10-16T08:00:00-10:00",
+  "text": "Come by my bowl: Article Assassin",
+  "topic": "Article Assassin",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:00:00-10:00",
+  "pinned_at": "2026-10-16T08:00:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Upload or link to any news story and get a surgical breakdown—no spin survives",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/antinews/#feature-article-assassin",
+  "photo": "bowls/antinews/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/antinews.jpg)"
+}

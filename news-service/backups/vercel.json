@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/api/rama/v1/bowls/:bowl/:action", "destination": "/api/rama?bowl=:bowl&action=:action" }],
+  "functions": { "api/rama.js": { "maxDuration": 120 }, "api/news-refresh.js": { "maxDuration": 600 } },
+  "crons": [{ "path": "/api/news-refresh", "schedule": "0 */4 * * *" }]
+}

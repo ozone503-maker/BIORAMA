@@ -1,0 +1,63 @@
+{
+ "version": 3,
+ "generated": "2026-10-17T16:05:00Z",
+ "model": "grok-4.20-0309-non-reasoning",
+ "source": "fixture",
+ "sections": [
+  {
+   "key": "feed",
+   "group": null,
+   "era": null,
+   "title": "The feed",
+   "updated": "2026-10-17T16:05:00Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "Startup says its new battery cell doubles EV range",
+     "summary": "Voltlab claims a solid-state cell that doubles electric car range and charges in 10 minutes; no independent test results have been posted",
+     "handle": "voltlab_demo",
+     "urls": [
+      "https://x.com/voltlab_demo/status/2111274047673663777"
+     ],
+     "era": "future"
+    },
+    {
+     "headline": "Fixture story: county opens new reef monitoring program",
+     "summary": "Sample card for the local preview, not a real story",
+     "handle": "reefwatch_demo",
+     "urls": [
+      "https://x.com/reefwatch_demo/status/2111274047673600001"
+     ],
+     "era": "present"
+    },
+    {
+     "headline": "Fixture story: divers map a sunken harbor wall",
+     "summary": "Sample card for the local preview, not a real story",
+     "handle": "deepdig_demo",
+     "urls": [
+      "https://x.com/deepdig_demo/status/2111274047673600002"
+     ],
+     "era": "past"
+    }
+   ]
+  },
+  {
+   "key": "robots",
+   "group": "Future",
+   "era": "future",
+   "title": "Robots",
+   "updated": "2026-10-17T16:05:00Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "Fixture story: warehouse robot fleet passes a safety audit",
+     "summary": "Sample card for the local preview, not a real story",
+     "handle": "botyard_demo",
+     "urls": [
+      "https://x.com/botyard_demo/status/2111274047673600003"
+     ]
+    }
+   ]
+  }
+ ]
+}

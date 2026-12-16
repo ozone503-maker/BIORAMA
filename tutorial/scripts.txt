@@ -1,0 +1,84 @@
+01  01-landing-hero.png
+CAPTION: Social media homesteading
+RAMA: Hi, I'm Rama, a goldfish and a computer program. This is Biorama: social media homesteading.
+NOTES: Headline verbatim from landing; script DRAFT
+
+02  02-manifesto-video.png
+CAPTION: Two minutes. One idea.
+RAMA: Got two minutes? Watch the manifesto. It works with the sound off, so blub away.
+NOTES: Caption verbatim (manifesto section); script DRAFT
+
+03  03-top10-pitch.png
+CAPTION: Ten reasons, in order
+RAMA: Ten reasons, one promise: Own it. Control it. Monetize it. Never pay rent. Never get evicted.
+NOTES: Closer verbatim from pitch; intro DRAFT
+
+04  04-claim-walkthrough.png
+CAPTION: Claim your bowl
+RAMA: Claiming your bowl takes ten steps. I'll swim you through every one.
+NOTES: 'Claim your bowl' verbatim; script DRAFT
+
+05  05-pay-99-once.png
+CAPTION: $99 once. That's it.
+RAMA: It's ninety-nine dollars, one time. No monthly rent. You pay by email, no card form here.
+NOTES: $99 one-time only; mailto payment as on live page; DRAFT
+
+06  06-name-it-space.png
+CAPTION: Name it .space
+RAMA: Pick your bowl name. That's your own dot space domain, registered in your own account.
+NOTES: User registers own .space domain; DRAFT
+
+07  07-meet-rama.png
+CAPTION: Meet Rama
+RAMA: That's me! I help build your bowl. I'm a program, not a person, and I always ask first.
+NOTES: DRAFT; never pretends to be human
+
+08  08-tell-him-what-you-want.png
+CAPTION: Tell him what you want
+RAMA: Tell me how your bowl should feel, in your words. Cozy rainforest mornings? I can work with that.
+NOTES: DRAFT; example input from capture
+
+09  09-rama-proposes-approve.png
+CAPTION: Rama proposes. You approve.
+RAMA: I show you exactly what I'll change. Tap Approve, Adjust, or Cancel. Nothing happens without you.
+NOTES: Approve/Adjust/Cancel per chat-protocol; DRAFT
+
+10  10-change-applied-counter.png
+CAPTION: Change applied
+RAMA: Done! The counter shows how many of your 150 actions are used. No surprises.
+NOTES: 'N of 150 actions used' counter; DRAFT
+
+11  11-undo-that.png
+CAPTION: Undo that
+RAMA: Changed your mind? Tap 'Undo that' and it goes right back. Easy as a flick of the fin.
+NOTES: Fish pun; DRAFT
+
+12  12-never-do-this-again.png
+CAPTION: Never do this again
+RAMA: Say 'never do this again,' and I'll remember. Your boundaries are yours, and I keep them.
+NOTES: Boundaries panel; DRAFT
+
+13  13-taste-settings.png
+CAPTION: Your taste, your rules
+RAMA: Your taste settings live here. Change them any time; I follow what you set.
+NOTES: Taste-profile panel; DRAFT
+
+14  14-first-post.png
+CAPTION: Your first post
+RAMA: I'll write your first post as a draft. It's not broadcast by default. You share it when you're ready.
+NOTES: Uses approved phrase 'not broadcast by default'; DRAFT
+
+15  15-board-pin.png
+CAPTION: Pin it to the board
+RAMA: Want neighbors to notice? Pin one note on the board. One pin per bowl, and it expires.
+NOTES: Board: one active pin per bowl, expiry; sample data; DRAFT
+
+16  16-directory.png
+CAPTION: The map, not the landlord
+RAMA: The directory is the map, not the landlord. Bowls choose to be listed. No scores, no ranking.
+NOTES: 'The map, not the landlord' verbatim from page; opt-in; DRAFT
+
+17  17-bowl-deed-export.png
+CAPTION: Your bowl, your deed
+RAMA: Here's your bowl, with your deed line. Export the whole thing in one tap. It's yours to keep.
+NOTES: Deed line + one-click zip export; DRAFT

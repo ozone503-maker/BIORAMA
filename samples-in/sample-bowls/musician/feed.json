@@ -1,0 +1,30 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Kai Rivers's Bowl",
+  "home_page_url": "https://kai-rivers.biorama.space/",
+  "feed_url": "https://kai-rivers.biorama.space/feed.json",
+  "description": "Kai Rivers's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is my room. I own it. Rama keeps it clean.\n\nI'm Kai. I write songs on the Big Island \u2014 guitar, loop pedal, rain on the roof.\n\nThe jukebox has everything. The EP is new. Come to the house show.",
+      "date_published": "2026-10-16",
+      "shared": true
+    },
+    {
+      "id": "rain-songs",
+      "title": "New EP: Rain Songs",
+      "content_text": "Five songs, all recorded during one stormy week in September. You can hear the rain if you listen close \u2014 I left it in on purpose.\n\nPress play in the jukebox. Track 3 is the one.",
+      "date_published": "2026-10-16",
+      "shared": true
+    },
+    {
+      "id": "house-show",
+      "title": "House show Nov 2",
+      "content_text": "20 seats, my carport, potluck. I'll play the EP front to back plus the old ones people yell for.\n\nTell Rama: \"Save me a seat at Kai's show\" and you're in.",
+      "date_published": "2026-10-16",
+      "shared": true
+    }
+  ]
+}

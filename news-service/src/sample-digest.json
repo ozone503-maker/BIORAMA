@@ -1,0 +1,373 @@
+{
+ "version": 1,
+ "generated": "2026-10-17T12:20:01.703Z",
+ "model": "grok-4.7",
+ "source": "Posts found with xAI X search",
+ "sections": [
+  {
+   "key": "top",
+   "title": "Top stories",
+   "updated": "2026-10-17T12:20:01.700Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "Trump waives Russia sanctions passed by Congress",
+     "summary": "President Trump signed an order exempting Russia from new sanctions legislation Congress passed last month, stating the waiver serves US national interests",
+     "handle": "AP",
+     "urls": [
+      "https://x.com/AP/status/2111274047673663777",
+      "https://x.com/nytimes/status/2111276969690038485"
+     ]
+    },
+    {
+     "headline": "Teen shooter kills four at Oregon elementary school",
+     "summary": "A 16-year-old opened fire at an elementary school in Bend, Oregon, killing three children and a teacher before armed bystanders stopped the attack",
+     "handle": "AP",
+     "urls": [
+      "https://x.com/AP/status/2111331979421466707",
+      "https://x.com/NBCNews/status/2111261002062766118"
+     ]
+    },
+    {
+     "headline": "Russian strikes kill at least eight across Ukraine",
+     "summary": "Russia launched 332 drones and missiles overnight, with 293 intercepted. At least eight people were killed and nearly 60 injured",
+     "handle": "AJEnglish",
+     "urls": [
+      "https://x.com/AJEnglish/status/2111426038047846863"
+     ]
+    },
+    {
+     "headline": "Peshawar school roof collapse kills 34 children",
+     "summary": "A school roof collapse in Peshawar, Pakistan, killed 34 children and a teacher. Authorities arrested the owner and started inspections of other schools",
+     "handle": "AJEnglish",
+     "urls": [
+      "https://x.com/AJEnglish/status/2111298780855480800"
+     ]
+    },
+    {
+     "headline": "Federal raid on Ilhan Omar home tied to immigration probe",
+     "summary": "Federal agents raided Rep. Ilhan Omar’s Washington home in an expanding investigation into her US immigration paperwork, sources familiar with the case said",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2110927476834664581"
+     ]
+    },
+    {
+     "headline": "Protests continue in Albania amid calls for change",
+     "summary": "A young lawmaker is demanding a new future as protests rage in Albania under the message of reclaiming the country",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2111429542438998162"
+     ]
+    },
+    {
+     "headline": "Trump declines to rule out midterms national emergency",
+     "summary": "President Trump has not ruled out declaring a national emergency over the 2026 midterms. Experts say it could cause confusion, lawsuits and certification delays",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2111406137777995970"
+     ]
+    },
+    {
+     "headline": "Houthi forces encircle Taiz and cut key supply road",
+     "summary": "Houthi forces have surrounded Taiz in Yemen by severing its main road to Aden, displacing residents and deepening the humanitarian crisis",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2111204284159193568"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ancient_history",
+   "title": "Ancient history",
+   "updated": "2026-10-17T12:20:01.700Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "Alaska dig reports 13,800-year-old base camp finds",
+     "summary": "Science Advances reports discoveries at a 13,800-year-old base camp in interior Alaska that may show a cultural link with sites west of the Bering region",
+     "handle": "ScienceAdvances",
+     "urls": [
+      "https://x.com/ScienceAdvances/status/2111151699335225602"
+     ]
+    },
+    {
+     "headline": "Chinese pottery found at medieval Great Zimbabwe",
+     "summary": "Live Science reports archaeologists recovered pottery from eastern China while excavating a medieval African kingdom, evidence of links spanning thousands of miles",
+     "handle": "LiveScience",
+     "urls": [
+      "https://x.com/LiveScience/status/2110720080204243345"
+     ]
+    },
+    {
+     "headline": "Villager's find leads to two Ramesses II statues",
+     "summary": "The New Arab reports an Egyptian villager's chance discovery of a carved stone led archaeologists to two colossal statues of Ramesses II",
+     "handle": "The_NewArab",
+     "urls": [
+      "https://x.com/The_NewArab/status/2111366736092037226",
+      "https://x.com/FOX26Houston/status/2111411964102557754"
+     ]
+    },
+    {
+     "headline": "Early Bronze Age shipwreck reported off Turkey",
+     "summary": "KYMA cites Turkey's culture minister saying a shipwreck dates to about 4,700 years ago, in the Early Bronze Age, roughly as old as Egypt's pyramids",
+     "handle": "KYMA11",
+     "urls": [
+      "https://x.com/KYMA11/status/2111260970844574002",
+      "https://x.com/GetawayMagazine/status/2110626731484742026"
+     ]
+    },
+    {
+     "headline": "Readable text recovered from Herculaneum scrolls",
+     "summary": "Linguist Danny Hieber reports that scanning and AI recovered substantial readable text from unopened carbonized scrolls found at Herculaneum",
+     "handle": "lingdiscovery",
+     "urls": [
+      "https://x.com/lingdiscovery/status/2111179134722289867"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "title": "World",
+   "updated": "2026-10-17T12:20:01.701Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "China jails nursery owner for life over child poisonings",
+     "summary": "A Chinese court sentenced a nursery owner to life in prison after hundreds of children were poisoned, the BBC reported",
+     "handle": "BBCWorld",
+     "urls": [
+      "https://x.com/BBCWorld/status/2111430726352613574"
+     ]
+    },
+    {
+     "headline": "Mexico sentences three men to 158 years in surfer killings",
+     "summary": "A Mexican judge gave three men more than 158 years each for the 2024 murders of two Australian surfers and their American friend",
+     "handle": "AFP",
+     "urls": [
+      "https://x.com/AFP/status/2111425602326605934"
+     ]
+    },
+    {
+     "headline": "Dozens arrested in Paris as protests begin across France",
+     "summary": "Police arrested dozens in Paris as a day of nationwide cost-of-living protests started after weeks of student demonstrations",
+     "handle": "BBCWorld",
+     "urls": [
+      "https://x.com/BBCWorld/status/2111412581353115713"
+     ]
+    },
+    {
+     "headline": "Pope Leo XIV to leave hospital after lung cancer surgery",
+     "summary": "The Vatican said Pope Leo XIV will leave a Rome hospital on Saturday after doctors deemed him fit for discharge following surgery",
+     "handle": "AFP",
+     "urls": [
+      "https://x.com/AFP/status/2111410323748012297"
+     ]
+    },
+    {
+     "headline": "Drone strike kills at least 30 at market in Nyala, Sudan",
+     "summary": "Al Jazeera reported at least 30 people were killed in a drone strike on a livestock market as Sudan’s army and the RSF traded blame",
+     "handle": "AJEnglish",
+     "urls": [
+      "https://x.com/AJEnglish/status/2111412277127848367"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hawaii",
+   "title": "Hawaiʻi",
+   "updated": "2026-10-17T12:20:01.701Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "Strong trade winds and windward showers forecast this weekend",
+     "summary": "KHON2 forecasts sunshine with passing windward showers and strong trade winds across Hawaii this weekend while tracking a potential super typhoon near Guam and the Marianas",
+     "handle": "KHONnews",
+     "urls": [
+      "https://x.com/KHONnews/status/2110979049933934613"
+     ]
+    },
+    {
+     "headline": "New playgrounds planned for Waianae and Aina Haina",
+     "summary": "A city project shaped with input from the Waianae Valley Homestead community will add slides, climbing structures, swings, exercise equipment and shaded play areas",
+     "handle": "KHONnews",
+     "urls": [
+      "https://x.com/KHONnews/status/2111381720159129683"
+     ]
+    },
+    {
+     "headline": "HMSA to disenroll 16000 from Medicare Advantage plan",
+     "summary": "Hawaii News Now reports HMSA is removing 16000 Akamai Advantage Complete Plus members, citing restricted federal funding and rising medical costs",
+     "handle": "HawaiiNewsNow",
+     "urls": [
+      "https://x.com/HawaiiNewsNow/status/2111327402840240410"
+     ]
+    },
+    {
+     "headline": "Kilauea summit shows spatter and a small lava flow",
+     "summary": "The Hawaiian Volcano Education and Resilience Institute said summit activity built from flames and spatter to a small tube-fed flow as magma pressures areas beneath the crater",
+     "handle": "HVERI_org",
+     "urls": [
+      "https://x.com/HVERI_org/status/2111162860776587419"
+     ]
+    },
+    {
+     "headline": "Elections commission asks court to break meeting standoff",
+     "summary": "Local outlets report a polarized state elections commission that has not met since June may have the Hawaii Supreme Court resolve the impasse",
+     "handle": "HawaiiNewsNow",
+     "urls": [
+      "https://x.com/HawaiiNewsNow/status/2111306272247071083",
+      "https://x.com/StarAdvertiser/status/2111160627347542090"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ai_tech",
+   "title": "AI & tech",
+   "updated": "2026-10-17T12:20:01.701Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "BoE Bailey tells G30 they must address AI agent concerns",
+     "summary": "FT Technology News reported that Bank of England’s Bailey told the G30 they have got to address concerns about AI agents",
+     "handle": "fttechnews",
+     "urls": [
+      "https://x.com/fttechnews/status/2111425973308494181"
+     ]
+    },
+    {
+     "headline": "Anthropic quietly pitches its own AI safety bill",
+     "summary": "Reuters, citing Politico, reported that Anthropic has quietly pitched its own artificial intelligence safety bill to lawmakers",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2111298707752673457"
+     ]
+    },
+    {
+     "headline": "Anthropic signs lease for first Canadian data center",
+     "summary": "Reuters reported that Anthropic has signed a lease for its first data center in Canada",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2111328889813270939"
+     ]
+    },
+    {
+     "headline": "China AI supply-chain IPOs hold firm, Citi says",
+     "summary": "Reuters reported that Citi said China artificial intelligence supply-chain IPOs have held firm despite a valuation pullback",
+     "handle": "Reuters",
+     "urls": [
+      "https://x.com/Reuters/status/2111420732819288121"
+     ]
+    },
+    {
+     "headline": "Europe is racing China to bring AI to the factory floor",
+     "summary": "Bloomberg reported that China appears well placed to lead factory-floor AI deployment, while Europe is racing to compete",
+     "handle": "business",
+     "urls": [
+      "https://x.com/business/status/2111398087390363915"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "robots",
+   "title": "Robots",
+   "updated": "2026-10-17T12:20:01.702Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "Coca-Cola expands Spot robot inspections after Barcelona pilot",
+     "summary": "Boston Dynamics said Coca-Cola Europacific Partners is scaling Spot globally after a Barcelona deployment. Spot is already locating air leaks and monitoring equipment in Scotland",
+     "handle": "BostonDynamics",
+     "urls": [
+      "https://x.com/BostonDynamics/status/2110755540401827986"
+     ]
+    },
+    {
+     "headline": "Unitree introduces swarm control for groups of robots",
+     "summary": "Unitree unveiled UniUni, a system for choreographing swarm robot movements and formations. It also supports real-time device monitoring and safety braking",
+     "handle": "UnitreeRobotics",
+     "urls": [
+      "https://x.com/UnitreeRobotics/status/2111015545869107471"
+     ]
+    },
+    {
+     "headline": "NEURA Robotics describes multimodal model for robot skills",
+     "summary": "NEURA Robotics said its Neuron AI model fuses vision, touch, force, audio, motion, and language. It also adds memory so robots can track objects that leave their field of view",
+     "handle": "NEURARobotics",
+     "urls": [
+      "https://x.com/NEURARobotics/status/2111007560123699578"
+     ]
+    },
+    {
+     "headline": "Agility selects Nyobolt batteries for Digit 5 humanoid",
+     "summary": "Agility Robotics said Digit 5 will use Nyobolt ultra-fast charging batteries. The company said the pack is built for about 90 minutes of work and a 9-minute charge",
+     "handle": "agilityrobotics",
+     "urls": [
+      "https://x.com/agilityrobotics/status/2110800374793699601"
+     ]
+    },
+    {
+     "headline": "Former NVIDIA robotics lead says field is still in Lego era",
+     "summary": "TechCrunch said former NVIDIA robotics marketing lead Amulya Vishwanath calls the field a Lego era. She cited actuators, robotic hands, software, and safety standards as blocks still being built",
+     "handle": "TechCrunch",
+     "urls": [
+      "https://x.com/TechCrunch/status/2111133336621953439"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "science_space",
+   "title": "Science & space",
+   "updated": "2026-10-17T12:20:01.703Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "SpaceX Falcon 9 launches USSF-481 to orbit from California",
+     "summary": "SpaceX confirmed a Falcon 9 rocket launched the USSF-481 mission to orbit from pad 4E in California",
+     "handle": "SpaceX",
+     "urls": [
+      "https://x.com/SpaceX/status/2110960995703341477"
+     ]
+    },
+    {
+     "headline": "ISS crew activates new retina heart and cancer research",
+     "summary": "Expedition 75 is unloading a SpaceX Dragon and starting experiments to create artificial retinas grow heart tissues and develop more precise cancer treatments",
+     "handle": "Space_Station",
+     "urls": [
+      "https://x.com/Space_Station/status/2111148338271895917"
+     ]
+    },
+    {
+     "headline": "Hubble images low-mass galaxy NGC 1827 for model tests",
+     "summary": "The Hubble Space Telescope captured NGC 1827 as part of a program to test cosmological model predictions on smaller scales",
+     "handle": "NASAHubble",
+     "urls": [
+      "https://x.com/NASAHubble/status/2111104814251712620"
+     ]
+    },
+    {
+     "headline": "NASA Marshall shares edge-on view of Whale Galaxy",
+     "summary": "An image of spiral galaxy NGC 4631 known as the Whale Galaxy shows its flat stellar disk and material located above and below the disk",
+     "handle": "NASA_Marshall",
+     "urls": [
+      "https://x.com/NASA_Marshall/status/2111121460936773873"
+     ]
+    },
+    {
+     "headline": "NASA discusses role in JAXA Martian moons mission",
+     "summary": "Agency leaders and partners reviewed NASA contributions to JAXA's Martian Moons eXploration mission scheduled to lift off on October 19",
+     "handle": "NASA",
+     "urls": [
+      "https://x.com/NASA/status/2110823965954637903"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css"><link rel="stylesheet" href="rama/shell.css">
+<title>Talk to Rama — Biorama (demo)</title></head>
+<body class="factory"><main>
+<div class="pghead"><span class="stamp">Rama · the caretaker</span><h1 class="blk">Talk to <span class="grad">Rama</span></h1>
+<p class="dim">Chat shell built against Claude's <code>chat-protocol.md</code> v1 <span class="example">DEMO BOWL</span></p></div>
+<div id="rama"></div>
+<details class="card" open><summary>The demo bowl right now</summary><iframe class="bowl" id="rbowl" sandbox="allow-scripts" title="Demo bowl" style="height:560px"></iframe></details>
+<p class="dim">Try: "make the background darker" · "move the guestbook to the top" · "pin a note that says 'come by'" · "never change my fonts without asking" · "undo that" · "how many actions"</p>
+</main><script src="rama-config.js"></script><script src="bowlkit.js"></script><script src="nav.js?v=20261017c"></script><script src="fx.js"></script>
+<script type="module">
+import { RamaShell } from './rama/shell.js';
+const shell=new RamaShell(document.getElementById('rama'),{onFiles:(f)=>{document.getElementById('rbowl').srcdoc=bowlDoc(f,'index.html')}});
+shell.handoff({owner_name:'Kai',bowl_domain:'kai.space',variant:'Writing garden',_placeholders:{OWNER_TAGLINE:'Example tagline',OWNER_BIO:'EXAMPLE DATA. A demo bowl.'}});
+window.__ramaShell=shell;
+if(shell.t.mode==='service'){const d=document.getElementById('rbowl').closest('details');d.querySelector('iframe').remove();d.querySelector('summary').textContent='Bowl preview';const n=document.createElement('p');n.className='dim';n.innerHTML='The live demo bowl is stored by the Rama service; a file view for the site is not in the protocol yet (flagged)<br>Use the "Details" fold-out on each change';d.appendChild(n)}
+</script></body></html>

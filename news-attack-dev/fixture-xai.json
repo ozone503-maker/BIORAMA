@@ -1,0 +1,31 @@
+{
+ "status": "completed",
+ "citations": [
+  "https://x.com/voltlab_demo/status/2110972057785663777",
+  "https://x.com/voltlab_demo/status/2109824496211263777",
+  "https://x.com/voltlab_demo/status/2107650169017663777",
+  "https://x.com/voltlab_demo/status/2103724300473663777",
+  "https://x.com/cellcheck_demo/status/2111198550201663777",
+  "https://x.com/evbeat_demo/status/2111228749190463777"
+ ],
+ "output": [
+  {
+   "type": "message",
+   "content": [
+    {
+     "type": "output_text",
+     "text": "{\"hook\": \"Double the range, zero test data. I smell hype in the water, so let's unspool it\", \"spin\": \"It is framed as a finished breakthrough, with the headline number up front and the missing test buried. The story reads like a launch ad, not a lab result.\", \"loaded\": [{\"w\": \"doubles\", \"why\": \"A clean 2x figure with no baseline car, temperature or test cycle named\"}, {\"w\": \"game-changer\", \"why\": \"Hype word from the source post that does the persuading for the data\"}, {\"w\": \"10 minutes\", \"why\": \"Charge time with no charger power or state of charge range given\"}], \"benefits\": \"Possibly Voltlab and its investors, since the posts mention an open funding round. Early buzz can raise valuation before anyone checks the cell.\", \"missing\": \"No third-party lab, cycle count or cell size is named. The search shows no carmaker confirming a supply deal.\", \"claims\": [{\"c\": \"The cell doubles EV range\", \"st\": \"unverified\", \"why\": \"Only Voltlab says so. No independent test showed up in the search\", \"u\": []}, {\"c\": \"It charges in 10 minutes\", \"st\": \"disputed\", \"why\": \"A battery researcher says the stated power would need cooling the post never mentions\", \"u\": [\"https://x.com/cellcheck_demo/status/2111198550201663777\"]}, {\"c\": \"A carmaker is testing the cells\", \"st\": \"unverified\", \"why\": \"Claimed in a reply, no carmaker named or confirming\", \"u\": [\"https://x.com/evbeat_demo/status/2111228749190463777\"]}], \"psyop\": {\"lvl\": \"low\", \"why\": \"Several new accounts replied with the same game-changer line within an hour. That fits a hype push, but it is a small sample and proves nothing about who is behind it.\"}, \"author\": {\"posts\": [{\"u\": \"https://x.com/voltlab_demo/status/2110972057785663777\", \"note\": \"Teaser video of the cell, no specs\"}, {\"u\": \"https://x.com/voltlab_demo/status/2109824496211263777\", \"note\": \"Announces the funding round and a waitlist\"}, {\"u\": \"https://x.com/voltlab_demo/status/2107650169017663777\", \"note\": \"Claimed 1.5x range in an earlier post, now 2x\"}, {\"u\": \"https://x.com/voltlab_demo/status/2103724300473663777\", \"note\": \"Hiring post for a test engineer\"}], \"pattern\": \"Mostly product hype tied to fundraising. The range claim grew from 1.5x to 2x in three weeks with no correction or explanation.\"}, \"unsure\": \"The search could not show test data, cell chemistry details or who funds the round. Reply accounts could be real fans.\", \"bite\": {\"score\": 7, \"why\": \"A big number with no independent test, a claim that grew over time and a funding ask in the same breath. Wait for a third-party test before you share.\"}}"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "input_tokens": 6400,
+  "output_tokens": 890,
+  "cost_in_usd_ticks": 0,
+  "server_side_tool_usage_details": {
+   "x_search_calls": 2,
+   "x_posts_fetched": 12
+  }
+ }
+}

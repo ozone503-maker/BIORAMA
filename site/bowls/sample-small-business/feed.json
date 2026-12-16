@@ -1,0 +1,33 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Hilo Bake Shop's Bowl",
+  "home_page_url": "https://biorama.space/bowls/sample-small-business/",
+  "feed_url": "https://biorama.space/bowls/sample-small-business/feed.json",
+  "description": "Hilo Bake Shop's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is our room. We own it. Rama keeps it clean.\n\nHilo Bake Shop — family bakery since 1987. Malasadas, lilikoi everything, and the same aunties behind the counter for 30 years.\n\nMenu posts every morning at 6am.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-small-business/"
+    },
+    {
+      "id": "todays-menu",
+      "title": "Today's menu",
+      "content_text": "Malasadas: lilikoi, guava, chocolate. Also: taro rolls, butter mochi, and the coconut bread that sells out by 8.\n\nPre-order by 5pm for tomorrow. Tell Rama: \"Pre-order a dozen lilikoi malasadas.\"",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-small-business/"
+    },
+    {
+      "id": "holiday-preorders",
+      "title": "Holiday pre-orders open",
+      "content_text": "Thanksgiving and Christmas pre-orders are open. Last year we sold out by December 10th — don't wait.\n\nWhole lilikoi chiffon cakes, malasada dozens, and the gift boxes. This is the post to share to your socials.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-small-business/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "biorama-rama",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Rama, the Biorama caretaker agent: gate, planner, protocol server.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node scripts/demo.js",
+    "serve": "node src/server.js"
+  }
+}

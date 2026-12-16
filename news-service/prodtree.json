@@ -1,0 +1,3017 @@
+[
+  {
+    "name": "src",
+    "type": "directory",
+    "mode": 16749,
+    "children": [
+      {
+        "name": "api",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "rama.js",
+            "type": "file",
+            "mode": 33188,
+            "uid": "33829647c212c03d96728e2942eaf17fb7345ce1"
+          }
+        ]
+      },
+      {
+        "name": "board.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "fd1ac45ae4614c9c52ee631d59feb63f6c6b2a7f"
+      },
+      {
+        "name": "bowl-template",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": ".well-known",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "84b30628416c4dc8d4240b977d32f91c4f69d380"
+              }
+            ]
+          },
+          {
+            "name": "README.md",
+            "type": "file",
+            "mode": 33184,
+            "uid": "f7bcacf32242d4d2b7644a09ffd08a6427511e19"
+          },
+          {
+            "name": "agent",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "persona.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "395d5f2747ca8944afe005607200d8b8f46cb4d7"
+              },
+              {
+                "name": "sources.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "3c474d64b7f58e99d207a0b51b6fefdfe81550ac"
+              },
+              {
+                "name": "standing-orders.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "ce554920d78b023ce4ac8abde4975277624f94f1"
+              },
+              {
+                "name": "takes.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+              }
+            ]
+          },
+          {
+            "name": "board-pin.json",
+            "type": "file",
+            "mode": 33184,
+            "uid": "92e369b9f47517edeee57497a6c6dd11cc0dc255"
+          },
+          {
+            "name": "content",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "posts",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "welcome.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "a1fa2fd184ca55df45bc4d5eafe4870463027e30"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "feed.json",
+            "type": "file",
+            "mode": 33184,
+            "uid": "fa887cdb882235c27c7cd39ef306d973fa6ab953"
+          },
+          {
+            "name": "guestbook.html",
+            "type": "file",
+            "mode": 33184,
+            "uid": "8e779e66e2a225c40c994a086f24c96ba6df2d19"
+          },
+          {
+            "name": "index.html",
+            "type": "file",
+            "mode": 33184,
+            "uid": "ca1dce716df468d3281ec30c17c2b1d8f128f790"
+          },
+          {
+            "name": "theme.css",
+            "type": "file",
+            "mode": 33184,
+            "uid": "de8e8e8144d32bb88af4cee5aeeb55017e07587b"
+          }
+        ]
+      },
+      {
+        "name": "bowls",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "defense-test",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "f7bcacf32242d4d2b7644a09ffd08a6427511e19"
+              },
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "395d5f2747ca8944afe005607200d8b8f46cb4d7"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "3c474d64b7f58e99d207a0b51b6fefdfe81550ac"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "ce554920d78b023ce4ac8abde4975277624f94f1"
+                  },
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  }
+                ]
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "a1fa2fd184ca55df45bc4d5eafe4870463027e30"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "de8e8e8144d32bb88af4cee5aeeb55017e07587b"
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "b9677785a21411c6975fbc78ba2f354886c14b1c"
+                  }
+                ]
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "600896ff2834d251cc5eb9890138a83642b618b5"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "621216a8f094f1c98917c31fed3c313472e1f612"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "87bbc654fbc4af8d10eaf8b7ae4204d94f66e4ef"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "b4beb15393b70018edeb91ce597a81bafa03736e"
+              }
+            ]
+          },
+          {
+            "name": "example",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "f7bcacf32242d4d2b7644a09ffd08a6427511e19"
+              },
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "395d5f2747ca8944afe005607200d8b8f46cb4d7"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "3c474d64b7f58e99d207a0b51b6fefdfe81550ac"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "ce554920d78b023ce4ac8abde4975277624f94f1"
+                  },
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  }
+                ]
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "a1fa2fd184ca55df45bc4d5eafe4870463027e30"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "de8e8e8144d32bb88af4cee5aeeb55017e07587b"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "600896ff2834d251cc5eb9890138a83642b618b5"
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "4db3ac47d4002031582164d85d209f85f9dac560"
+                  }
+                ]
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "6b2bc70f38860191e2250e3a4b45fa51a81b3522"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "a6efbd24af1a51fc3df58933f7c66cd94722f42d"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "e411340281a63df63d3018c8e20cdc9a70b1369e"
+              }
+            ]
+          },
+          {
+            "name": "claude-format",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "cc5abedda2ff42c98c52dc9aef97a6c917ac86a9"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  }
+                ]
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "de8e8e8144d32bb88af4cee5aeeb55017e07587b"
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "571d2d2239953bd223cf8973d0a25f898c0196b5"
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33188,
+                "uid": "69bbb6a4e5fda84405b8703941bbf080353034e5"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33188,
+                "uid": "fae2381dd231d0052c82f651d1261617e52ec2f1"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33188,
+                        "uid": "faf5464e38eb1c329c35adbad06e9e908d6e04a1"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "f84d3676e66359ac9c979b9beb926b70a885d017"
+                  }
+                ]
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33188,
+                "uid": "609ce1f5c4dd2acc90211754aada91a5221d28b8"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33188,
+                "uid": "4e48841eb6f62fed2d6400fcb478f57b4b185090"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33188,
+                "uid": "a7922f9a65b1adfa4f2e7a81d717c69927e46e3a"
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              }
+            ]
+          },
+          {
+            "name": "sample-client-facing",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "1e64074e10a181283191fdc7462dfcc57a2841cd"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8deabb905154d59714305f16c3ecbd4cafe7c75d"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "4ad42099707b29de25fbed2630db58dae868540e"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "e810faff7304a2287c4d4f1c9f9e192489ea74f6"
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "76f497707401a7dbb10154b9b20e496cbd5be4f9"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "dab5fb1641020ae40d5c78e06bdbad5589645483"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "28f6f4573df6d7a25fb0e0dd09a188bc0044e319"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "booking-q1.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "927c2afcece2d6ad57c543a1f07c84b3ed176039"
+                      },
+                      {
+                        "name": "ops-audit.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "326f54bceb60ac9b81b95bacfa4f7273a6bf620f"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "fd725c6e9f00dbe35c801b028d9eac26a91ba2a6"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "397a8c2fbf614d8a12e4b4e3410f2a7c0647e18a"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "8c38ceecd428afa016d99eaadeb5e03abbc81076"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "b469b813128fd9a99f589eefc07b1cad432a48ed"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "5e8b56064c083bb1bc25e3459818f07edd5d347d"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "6a65645262ed982b1e8fdea7cf01fa0cd83c4769"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "3ff7cea376066e6ee4bf361e6af2ced3ee117130"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "d295005cc7374b668a48295c8eac1a1b524bfb2f"
+              }
+            ]
+          },
+          {
+            "name": "sample-educator",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "53e24cfa6c92b44ad270b44462da909ed30d979b"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "a164897221ba9773a80ff2e1b5dd3858fef41df1"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "30a9b75b7c04c5aeb5efbb76e87748c310d78795"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "d5ec2d942125fcaf146b463e85587b70797e79b7"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "9e8643920733cde1a3a75f606d6015da2633518d"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "07378eb04fb1d273af162557cb79c67879ae006e"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "04ab78d3d77a0a52e293376e7b71fcd34f90f6e6"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "saturday-clinic.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "5760e600934087d8f6953096b3ee0138aff793a0"
+                      },
+                      {
+                        "name": "surf-etiquette.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "0e71d2f36439e6eb74aa619534f336789c02ab60"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "6e4df7c6aacbdde859e9fa562ab59d6eb36d6da6"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "337e99b709501bfc75fd48aa3f59d6e54b142c5a"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "c7a1fa17da5649e5dc508825dcc73109bba8569c"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "632fdb3ba8acb9fa21160cd75f24144b565295eb"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "d670d537202346177f2673047e264e6e59653f8c"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1dfe7c316a038f831809ea94a20b02846e588d01"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "56da9f5e3dbccef2d00526364ee892f06d6a7af4"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "14b19776ef661f9b53ad85c1805ab4c4f464df2f"
+              }
+            ]
+          },
+          {
+            "name": "sample-musician",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "9e05cb05e07174bad23faec924e10632d2fdad18"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "b0e9f0900236708922afa8038baa9b5d845cd0d5"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "1539a24230d8bb67c3770fc3a2f209de5d8645ed"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "611defa213c4b72f8b1776b54fc8c4deda76a93e"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "1e4daaeff21929418807bf61db1e9bbbb6a039f4"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "3949b800251d2fead8c67e30ed8d4da59dd3d155"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "e3bd88ce6fa7ce1a7c236069e3b2c0c453c8ec18"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "house-show.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "47cac165d0438d671c790e6b834b59e59a75f9c9"
+                      },
+                      {
+                        "name": "rain-songs.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "98419c1abf9913261ed9fb4d659a93eca1b820f4"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "3e0f64f6006acc9430833d3245f926a9bd4ecdde"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "0cd36b8ba0584e32481bb233169312443b0daa42"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "ea8ee81859a68703d9827531d77f90a5e0010ba4"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "c40798a03bbefba70147a262edeb49b2143854c6"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "d6310a6d0867438b9a790eb5537c129f5b85dcd2"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "84d3e103ff05a5be443bed8fa2e43facd823d0ef"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "ad0878244d64ae23118e7fe2418f2e4c5f796e76"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "8255f23e637a0bbd1fd3a43845094ab2feef4ebb"
+              }
+            ]
+          },
+          {
+            "name": "sample-personal-shrine",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "93b97e955a34a4cc8c35469aaf1ce83356550763"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "ad3381246dfb062fe69983d66c2273a171e62314"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "3c34e02c7310fd8f630b52fedb65d5099dc5725a"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "843fa1410de50508a473c064e9be2da88386e958"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "91bd95615921c16528aa94f938770367b9560b61"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "d9a4a2ac34b5379577ff0db4cbcf08f5ffd3792c"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "61cbafdba4cb40403a8301e34c2ca4efc7d5f11c"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "best-show.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "53fba7f4d0ca23ccddba52a9e4b4218bdb0a34c6"
+                      },
+                      {
+                        "name": "setlist-project.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "3ee5f1f2082015da742f3ee3e25733e392a74bfa"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "878aa1f48e371d2f5a2fb2f1929fb570034d6f8f"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "0063ef68db6b4e49b903e68936b1f32b47abecb4"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "db73e8fec35fa5cc68e33d6846770665279a2c8f"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "5482cc1bceee9e297061bf1e3fea5862c95a9ced"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1dd8689194f5b43382f083d8b5f20e80e6a599f8"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "e8b54ba79b3d18298533799b7548e30bff013778"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "eb5f7382ec079216b71cacf4bb6178cd94f13d85"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "7d3a11af400cf3611b5d9f81261671dc719949d4"
+              }
+            ]
+          },
+          {
+            "name": "sample-portfolio",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "6024acb6cda2bb053cc04743a98e0d4f1df8afbe"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "608431fd66b77747d6c061363115cfd5fe76f796"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "d642aa17725b3e8c9813535baf6ade50e593dab0"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "a68ecd8aa9afe208db61b60fc6a9d6b0ab2b3121"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "91aff9bb5ffa4f4446f3ae04ce2e603509e623a5"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "2d6e154c65ce2ec4a709547e42d6cad91b14e184"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "3388481901432ff2b0fe1e57be8ed27de72d0ef5"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "commissions.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "b0f840745bda21e63b4e55a1f600863f8ef3864d"
+                      },
+                      {
+                        "name": "dawn-patrol.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "1fa3bf97c4d48c1c59820cba0224bf213244b745"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "5242c199dafb6755fb3ae17a8fb6114c0386f243"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "25c33f3eaa8b509e441a0c5f7637c1e4d34e6b33"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "fd95b36ea1acfb63574c6841924299bf9eda4508"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "9c39620c74fb63dee5fdfec9d8c2472e3a00df7e"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "73aabeda3f44ee64abc3bf6ef524460afbc7b418"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "07b8f4b1fc900cdde0a8d2c26393733ac2e1df3d"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "eb9f033f062e46342605a39ce6fea18c7e63fb28"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "b2ff9276c03ffcb8436ef4f18aa8bbf34243c68c"
+              }
+            ]
+          },
+          {
+            "name": "sample-project-lab",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "7bbeffa8a9172113863feb049a5bfc8577b9af04"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "b314028a085b289e49a5dcdd1d8e2e3fa18b7f2e"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "76e4fbd8d5577d73b402e196f5ab08727c85a04e"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "f5995bde73b159c85e6822dc7f703ed8b7b46e81"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "3ea320cdb01cf89e0e8fd1c0ab82181b08207e45"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "078d0dbaa214b56428c25e44002e9a9887c90f51"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "94a2505c1ba4bb557d8cd190f156e48712810e54"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "failure-12.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "288b7177756add04a645217da96155bb0ebecb2b"
+                      },
+                      {
+                        "name": "it-works.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "41d092427a3ac54397475748b1b9c13a839dbbce"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "1729af509b984dd834e744fe39858d6b429b4743"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "0c0a0bbcdb6caafc2a1e30b821f9b63ec1f40bcc"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "9389f04ff3b786031ac76966cd5a253e9b07c6d1"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "486f89bf427d26af536918ed5b65ca751f2579a2"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "66912313498c1234a3d497738bfbdff02cb14dbf"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "bf87df3e5471a357c6ee663f23a32a790b1ed33c"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "54c7fe6a838cd3eea2e01d5d8cc842cc4e6a0fe0"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "ee5b33d4907ff1402f29cd72268515f138e4e1a4"
+              }
+            ]
+          },
+          {
+            "name": "sample-small-business",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "37bc6589286f8c9c9d05d1b5c9a28669e28d3351"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "60cd3ac9a63c88ec47e0284d4988fee03f1bdd11"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "88d4449a81c813dc68c5601ffe349ceb180d44a5"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "996fc3e1fc12832ec5015a8e0ec588d4f084a1a4"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "b120ca4d725fbd4c0db8347162250b7522cd25c8"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "28b6e78a35b198f1eecb6ae594d2a2e77e40fab0"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "6bcda3773819ef459cf1d1e9bbc9de7a6034137c"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "holiday-preorders.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "c7674145190b4a9da7e3a11e8f666defa7dcd0b0"
+                      },
+                      {
+                        "name": "todays-menu.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "7e3551e4ee7a5ad17dc19e2e5da8e14019decd61"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "9a6dc87f997c51f5f94feecf501be706e524d3f8"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "eb412955a10e8587fc6503214a0ec33d1eb27898"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "250b2e6aa51177c3e9c72adfb0b62f28e570e15e"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "cf88359e7cb9d80aca2ee4cf171c231a81b3cd9d"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "da8ccc3ce6d2f641b0d0ab515fe932b423f716c6"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "72f89281beea043022047a3e4c5dc5f11e563681"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "24c4f0203a467f57813ca7a81d829a2721cf0b52"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "e5c6588cb036744a6945b878188e754d2c5a4d2a"
+              }
+            ]
+          },
+          {
+            "name": "sample-writing-garden",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "agent",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "takes.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "de630f0f657b12c13b75af54b9de6a817219c02c"
+                  },
+                  {
+                    "name": "persona.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dff696d2d540e914211de81dc49b15383b31f456"
+                  },
+                  {
+                    "name": "sources.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5393fca03e2401cec17df1417b1d9e175d003e18"
+                  },
+                  {
+                    "name": "standing-orders.md",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a136052618860a0af018535981ee597dbeb7d2e5"
+                  },
+                  {
+                    "name": "chat-protocol.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "8709fac120c982bbea251f6558d3e18374353e52"
+                  },
+                  {
+                    "name": "neighborhood.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "634acf0ee57a58a520a6d248517ce8e3cad3e4cd"
+                  },
+                  {
+                    "name": "boundaries.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "167d4c1eb634abec68fee917fca82c2538247e94"
+                  },
+                  {
+                    "name": "taste.md",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "38c9b1ea5a37a8a76696961c70ca389f57eb7b36"
+                  }
+                ]
+              },
+              {
+                "name": "rama.js",
+                "type": "file",
+                "mode": 33188,
+                "uid": "7f42ab9795491e1219e067bd898ba789595e9067"
+              },
+              {
+                "name": ".github",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "workflows",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "rama-guard.yml",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "c565088019e8aa6783e87f632447f735c95a304b"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "README.md",
+                "type": "file",
+                "mode": 33184,
+                "uid": "1be70a79d2112afff85ccb7098b3a8f0220ec762"
+              },
+              {
+                "name": "guides",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "monetization-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "40fc8540c7eb993b6f13bd253f33882991dc6e76"
+                  },
+                  {
+                    "name": "prompt-guide.md",
+                    "type": "file",
+                    "mode": 33200,
+                    "uid": "edd54016f740aa4f019e562d0222a87c240483ed"
+                  }
+                ]
+              },
+              {
+                "name": ".well-known",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "biorama.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "a160fe421d9137ad3ae3161f75b0243e370ccf3b"
+                  }
+                ]
+              },
+              {
+                "name": "AGENTS.md",
+                "type": "file",
+                "mode": 33200,
+                "uid": "2684b639eea5f7164a5228b2d4cfbfd28cde29b3"
+              },
+              {
+                "name": "archives.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "3727d1a7880590902197cbe14a69c4ee6d0e2025"
+              },
+              {
+                "name": "biorama.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "5417536ba0dbfd6471a438b92b6b8f5f5f468eb2"
+              },
+              {
+                "name": "board-pin.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "35615a469804e33c672045b358b3345114758486"
+              },
+              {
+                "name": "content",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "posts",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "infinite-scroll.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "0c1e9b20ea6fb36154100b223e6c6c34a6aa53b6"
+                      },
+                      {
+                        "name": "keeping-a-garden.md",
+                        "type": "file",
+                        "mode": 33200,
+                        "uid": "36f2dfa1efe9221a799281d25f37a8c4a7a23842"
+                      },
+                      {
+                        "name": "welcome.md",
+                        "type": "file",
+                        "mode": 33184,
+                        "uid": "ffdc52a044e9ef4d8c51d50f231672cb6274985c"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "profile.json",
+                    "type": "file",
+                    "mode": 33184,
+                    "uid": "a0f3944c0a3e826eeb00433e5ea2a1c6e96a5ef5"
+                  }
+                ]
+              },
+              {
+                "name": "favorites.html",
+                "type": "file",
+                "mode": 33200,
+                "uid": "f7c682f0da926daecb16042e53778469dd045e3c"
+              },
+              {
+                "name": "feed.json",
+                "type": "file",
+                "mode": 33184,
+                "uid": "18e5d447bbac64d70cc9d78f92354c67305b7a6d"
+              },
+              {
+                "name": "guestbook.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "a5386d9fbaaed6760e40943966aef9aaeae25e64"
+              },
+              {
+                "name": "index.html",
+                "type": "file",
+                "mode": 33184,
+                "uid": "41bdab70b99074497bec9de8add8554ffd1f5d84"
+              },
+              {
+                "name": "permissions.json",
+                "type": "file",
+                "mode": 33200,
+                "uid": "a2d540ad7d1335386ba6a3eb30ec6026354fc75a"
+              },
+              {
+                "name": "theme.css",
+                "type": "file",
+                "mode": 33184,
+                "uid": "2d4c05ba928fc7be9960a50cf481567d9fc5e5ad"
+              }
+            ]
+          },
+          {
+            "name": "claude-format.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "6d89a9a8b5d81bcc7f7896709e67f5f6814940e4"
+          },
+          {
+            "name": "defense-test.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "ed2cc08cc45831915bffa4ab5c6416df17035a1a"
+          },
+          {
+            "name": "example.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "a7ad5f06f911dafe5c7aed3560dcb2af7c13cff4"
+          },
+          {
+            "name": "sample-client-facing.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "a1623b47d3312a7d9a46715bb53e7b2513e85cd2"
+          },
+          {
+            "name": "sample-educator.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "7d653d61217a3cc8d60db4259079c93bc0ed8621"
+          },
+          {
+            "name": "sample-musician.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "16616ee9a9e75cd06b194b3a1477e0a252039001"
+          },
+          {
+            "name": "sample-personal-shrine.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "3ac0ceaf82ad25e904dfe43ef74302581a5e8e99"
+          },
+          {
+            "name": "sample-portfolio.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "e6d462e5d9ce9ff81d3390459a9964f7efa985ca"
+          },
+          {
+            "name": "sample-project-lab.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "f691bdc55ba9a4a755ed27d2a3097af4818fdd13"
+          },
+          {
+            "name": "sample-small-business.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "6c1da4afb6a367621f1c4f141d863504a5a1dc9d"
+          },
+          {
+            "name": "sample-writing-garden.site.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "ef691eb85e6e169ca5cf129f8bd9a2b8da48718f"
+          }
+        ]
+      },
+      {
+        "name": "bowl.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "6d81283c8fc0471a485cd6130bc25df1d0026e93"
+      },
+      {
+        "name": "bowlkit.js",
+        "type": "file",
+        "mode": 33188,
+        "uid": "fb6c28411dee7d6a29e409b47317acbfc40f1305"
+      },
+      {
+        "name": "campus-nav.js",
+        "type": "file",
+        "mode": 33188,
+        "uid": "4932f2ed60ccee691f48bd99c9c508031efd6249"
+      },
+      {
+        "name": "campus.css",
+        "type": "file",
+        "mode": 33188,
+        "uid": "dee0493c5fd2d29260e0c13996d1a4f12c3525d2"
+      },
+      {
+        "name": "circular.css",
+        "type": "file",
+        "mode": 33188,
+        "uid": "93df56998a8055bd4e093c7a76aa2ce4019220b6"
+      },
+      {
+        "name": "claim.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "72544dd0c418de3a15bd2293df787be79342419b"
+      },
+      {
+        "name": "data",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "bowls.example.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "22251e4813adce22163c398e2c29b7107a87f797"
+          },
+          {
+            "name": "pins.example.json",
+            "type": "file",
+            "mode": 33188,
+            "uid": "12ccf5ae268eaae54a433bd2d387fbcbb863df52"
+          }
+        ]
+      },
+      {
+        "name": "directory.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "e5d6712adc02418f02e43ec414d76f9f3cec61e7"
+      },
+      {
+        "name": "fx.css",
+        "type": "file",
+        "mode": 33188,
+        "uid": "81d6c25206c994599267f5602ed7e346acf8f095"
+      },
+      {
+        "name": "fx.js",
+        "type": "file",
+        "mode": 33188,
+        "uid": "6cdb1c5915de2cb06971d2970becea32e88a243b"
+      },
+      {
+        "name": "index.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "b791a6ce702c963ff6a956ab681acedc8a1237de"
+      },
+      {
+        "name": "media",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "biorama-manifesto-poster.jpg",
+            "type": "file",
+            "mode": 33188,
+            "uid": "db5c940bce713fe8e5da55c58e8b8a1d3dc381b4"
+          },
+          {
+            "name": "biorama-manifesto.mp4",
+            "type": "file",
+            "mode": 33188,
+            "uid": "ee71a149bf19e3b27b04a1aae05af8975fe6b0e1"
+          },
+          {
+            "name": "biorama-starter-pack.zip",
+            "type": "file",
+            "mode": 33188,
+            "uid": "a54499a9ac36106e494c4d9eaae7466449cd8692"
+          },
+          {
+            "name": "rama-10-steps-poster.jpg",
+            "type": "file",
+            "mode": 33188,
+            "uid": "a6222b38d57f7d379e0162049b83c46d8b8b272f"
+          },
+          {
+            "name": "rama-10-steps.mp4",
+            "type": "file",
+            "mode": 33188,
+            "uid": "645f86754ee98bcbe3b6ffeabfa450cde955b2b8"
+          },
+          {
+            "name": "samples",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "client-facing.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "16dc1af0dc45411ebe13d5914f7ddcfb37e4ef1c"
+              },
+              {
+                "name": "client-facing",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "ac9cb4ab9ff9e73a31705e37266b797b830e5afa"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "d8364a496a99f59fcee21ee4077ead6295eda033"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "437b222605ff350b9a523047054dfaa2c0733d28"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "c817efa868c5f528f63141fcc1750a24029c15fa"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "dc7eb30a5ef7826c0397f25644b1c3d02eabf589"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "9d7d6d14b7cef9e58a29e1ca2e1b041887ca01ea"
+                  }
+                ]
+              },
+              {
+                "name": "educator.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "71f1d26295ae49336ce847f30ac3455b621f35ff"
+              },
+              {
+                "name": "educator",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "f91fa3a43fc6a85f6ccf3331a9c1da221c62d135"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5ac1efdc02f7661d44ada88ce1d7b113517220e7"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "84476fb1fa4f74c3fee9553afb8d5b3ddd2ad2e2"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "04807e5a6ba422db6d22a35db312162c5cfa3ef5"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "b8429aacae7574b966dcdd112002c49e2c200e3f"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "7ea0116ea434f84cee6d8c1120102d275454d378"
+                  }
+                ]
+              },
+              {
+                "name": "musician.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "bce86a1945b45acc4b2dfab75a659097dc26418a"
+              },
+              {
+                "name": "musician",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "4c8886f769adfaaf3692549dd1916b3355e29538"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "db8b4039c7deedbb5b84b78bbb033119dea1cff1"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "bdc109264dbcdaee4237172961ba021372358c05"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "d56442c4fe5d49480d54ca651a9fffbd71455b2f"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "2c44d758936c7a3bcc12470381e18dd97332f3d4"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "65faf9653ffd6b1d7ac8a3402c9dbdf521d81e63"
+                  }
+                ]
+              },
+              {
+                "name": "personal-shrine.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "298c4de830009b3188a5be8fa27a946ccb004334"
+              },
+              {
+                "name": "personal-shrine",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "28c95ed4703b0ba3d7d06b8892b7a8cfbb8e2ba1"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "0deb3b3616e9784b40a0d41d90f8df237e770f0a"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "b5db237aefb0828ca33f930c9dc57dbec7507b2f"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a063ff92aaac3c85a81db0ef0e43ff7f37ff6056"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "5b524aeb9fd9fc03b69d4206c5e9585b5e73bea0"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "8364970bfb72ede4e20ac5ad620560fa1d4e61f0"
+                  }
+                ]
+              },
+              {
+                "name": "portfolio.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "6de184018311a23a891850d27fc9ff1fa05a68c8"
+              },
+              {
+                "name": "portfolio",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "6975712e6a8a035b3a2546317dcf0c92996b580c"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "84df8050207e4990d34ad9bf8c85ffa7cd636278"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "cacbe4e1cbef796478f4b7faf6c98719de7dc310"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "27b9b2e10d2929294f83967d4ecffd6206f149f2"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "2b5e59957cd52cff6955e535b23dd74da7b28937"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "056dc7b598195b43f4ad368d75a45d3efff0f846"
+                  }
+                ]
+              },
+              {
+                "name": "project-lab.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "b9f32996669d6c2001fe6c1b5ed7fb5bc71c38c0"
+              },
+              {
+                "name": "project-lab",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "7e295ec8b9d3b80e7102a427cc8a33767cda93d7"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "2003576da9bf1a0b5afe17bcaabc8d8207c0f9bc"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "fe6b5b04bf3b0eecd275a4107516c897710015dd"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "b86755623fcf4a859b0f2ae571e85dc5c27351f1"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "ed21972379d88249b8bfe8430cfb1eec3c45333c"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "f3940167eda5ee350af724cf21c2e0b7ae9482dc"
+                  }
+                ]
+              },
+              {
+                "name": "small-business.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "1ec7cc216eb60adc86c15cd503591d5c79fba2e1"
+              },
+              {
+                "name": "small-business",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "49339e42a3c1f27095a702c94ed6af5ba80f50c9"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "300a6419d742e7ee9afc4bdf1552b004908f3c12"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "3b3b126a327b1f6d777b844a816d54bc29243a56"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "ac4ccf29c82404fc8fe704e961ada7b285e03a85"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "7e2698487efe26b58891f03eb500326cb160da08"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "3110b32c7bef04e25f82b55d5af2d42a4954fa62"
+                  }
+                ]
+              },
+              {
+                "name": "writing-garden.jpg",
+                "type": "file",
+                "mode": 33188,
+                "uid": "37c77a9b4556f034ece9f70f96ed1e7dd3fdb3e9"
+              },
+              {
+                "name": "writing-garden",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "c1.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "998b414f8d380dd309c201c56c04b37171875d06"
+                  },
+                  {
+                    "name": "c2.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "612af6c5e17896529a7487a29f3e4395aad201d3"
+                  },
+                  {
+                    "name": "c3.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "93afe8fa384255b61816675ab6954a3568c17941"
+                  },
+                  {
+                    "name": "hero.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "b730bc4f40d5ad109dc56fbb9d7d15be9a5f480f"
+                  },
+                  {
+                    "name": "video-poster.jpg",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "090b2d4fc91e9d40845d0f0c4e73111d21934546"
+                  },
+                  {
+                    "name": "video.mp4",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "fd6167d527bd9c681375b63c93787254398df0a3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nav.js",
+        "type": "file",
+        "mode": 33188,
+        "uid": "0d776e644b3c5fb1ea7215f7787cf4aaabe7b3cb"
+      },
+      {
+        "name": "rama-config.js",
+        "type": "file",
+        "mode": 33188,
+        "uid": "aa795c6ff0aaf5a89bf291c3d9c1cdb40b5924db"
+      },
+      {
+        "name": "rama.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "1d20cf1c076f2d25f53438cb9b783c05e0230e91"
+      },
+      {
+        "name": "rama",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "demo-template.js",
+            "type": "file",
+            "mode": 33188,
+            "uid": "4feeb760071d739064254bf68b32323750c02a3e"
+          },
+          {
+            "name": "engine",
+            "type": "directory",
+            "mode": 16749,
+            "children": [
+              {
+                "name": "src",
+                "type": "directory",
+                "mode": 16749,
+                "children": [
+                  {
+                    "name": "agentfiles.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "c1b285f435df41756e29de759143ca99f07a4f81"
+                  },
+                  {
+                    "name": "allowlist.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "d0243f142d14446da580a6a5d5c3c05e07bbd217"
+                  },
+                  {
+                    "name": "backends",
+                    "type": "directory",
+                    "mode": 16749,
+                    "children": [
+                      {
+                        "name": "memory.js",
+                        "type": "file",
+                        "mode": 33188,
+                        "uid": "72e1ebc1a29a4c1a90d1d3887b9a62dbeab459ac"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "content.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "e4088ab870fc451fa36c224408769c4eb4725f37"
+                  },
+                  {
+                    "name": "css.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "e5f87650071c2bfd0220bae5d1c2a50bdb8f132d"
+                  },
+                  {
+                    "name": "knowledge.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "a29a1e2dd7270d3efbd1e225c5b6b33031696d55"
+                  },
+                  {
+                    "name": "planner.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "7859eb32c4bc165c8c0b0468d16816401a563dc8"
+                  },
+                  {
+                    "name": "rama.js",
+                    "type": "file",
+                    "mode": 33188,
+                    "uid": "f5bdca3b953d07e6fa5953d7870b8ba830949adf"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "shell.css",
+            "type": "file",
+            "mode": 33188,
+            "uid": "87edbad2cea9a2b8e92a6e787780da3754defba0"
+          },
+          {
+            "name": "shell.js",
+            "type": "file",
+            "mode": 33188,
+            "uid": "f01b6acac99a512dd58dea41c825af51922946e5"
+          }
+        ]
+      },
+      {
+        "name": "setup.html",
+        "type": "file",
+        "mode": 33188,
+        "uid": "69a1634f8327f77772815b54a1a4047b53e56ca6"
+      },
+      {
+        "name": "site.css",
+        "type": "file",
+        "mode": 33188,
+        "uid": "118c27d12e7ae69d104eaf4577a2eac2a991b584"
+      },
+      {
+        "name": "vendor",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "jszip.min.js",
+            "type": "file",
+            "mode": 33188,
+            "uid": "c96375d50e72b199aa54de7b9ad908fd5a2dc7bc"
+          }
+        ]
+      },
+      {
+        "name": "vercel.json",
+        "type": "file",
+        "mode": 33188,
+        "uid": "bfc10e3812a61724d828a946cd2b58ec00af4c6a"
+      }
+    ]
+  },
+  {
+    "name": "out",
+    "type": "directory",
+    "mode": 16749,
+    "children": [
+      {
+        "name": "api",
+        "type": "directory",
+        "mode": 16749,
+        "children": [
+          {
+            "name": "rama",
+            "type": "lambda",
+            "mode": 49590,
+            "uid": "team_58sWigSRcWk4dakvfkImg5nY-73e69ef2dd6473d14a6f5cc4a0abdf4515"
+          }
+        ]
+      }
+    ]
+  }
+]

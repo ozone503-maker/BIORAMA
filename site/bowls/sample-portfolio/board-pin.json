@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "id": "sample-portfolio@2026-10-15T08:00:00-10:00",
+  "text": "New print drop lands Friday. Dawn Patrol series, edition of 25",
+  "topic": null,
+  "template": null,
+  "source": "existing sample board-pin.json (fictional sample persona)",
+  "posted_at": "2026-10-15T08:00:00-10:00",
+  "pinned_at": "2026-10-15T08:00:00-10:00",
+  "expires": null,
+  "signed_by": "EXAMPLE-KEY-DO-NOT-USE"
+}

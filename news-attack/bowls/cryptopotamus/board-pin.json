@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "cryptopotamus@2026-10-16T08:13:00-10:00",
+  "text": "Come by my bowl: Chart Whisperer",
+  "topic": "Chart Whisperer",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:13:00-10:00",
+  "pinned_at": "2026-10-16T08:13:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Reads crypto charts with brutal honesty. No hopium, just reality",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/cryptopotamus/#feature-chart-whisperer",
+  "photo": "bowls/cryptopotamus/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/cryptopotamus.png)"
+}

@@ -1,0 +1,184 @@
+{
+ "version": 4,
+ "generated": "2026-10-18T16:30:13.673Z",
+ "model": "grok-4.20-0309-non-reasoning",
+ "source": "X posts by independent voices, found with xAI X search (no legacy media)",
+ "sections": [
+  {
+   "key": "top",
+   "group": "Present",
+   "era": "present",
+   "title": "Current news",
+   "updated": "2026-10-18T16:30:13.673Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "wordaaq wordbaq wordcaq worddaq wordeaq",
+     "summary": "Researcher says finding 0",
+     "handle": "indietop0",
+     "urls": [
+      "https://x.com/indietop0/status/100001"
+     ],
+     "domains": [
+      "arxiv.org"
+     ],
+     "era": "present"
+    },
+    {
+     "headline": "wordfaq wordgaq wordhaq wordiaq wordjaq",
+     "summary": "Researcher says finding 1",
+     "handle": "indietop1",
+     "urls": [
+      "https://x.com/indietop1/status/100002"
+     ],
+     "domains": [],
+     "era": "present"
+    },
+    {
+     "headline": "wordkaq wordlaq wordmaq wordnaq wordoaq",
+     "summary": "Researcher says finding 2",
+     "handle": "indietop2",
+     "urls": [
+      "https://x.com/indietop2/status/100003"
+     ],
+     "domains": [],
+     "era": "present"
+    },
+    {
+     "headline": "wordpaq wordqaq wordraq wordsaq wordtaq",
+     "summary": "Researcher says finding 3",
+     "handle": "indietop3",
+     "urls": [
+      "https://x.com/indietop3/status/100004"
+     ],
+     "domains": [],
+     "era": "present"
+    },
+    {
+     "headline": "worduaq wordvaq wordwaq wordxaq wordyaq",
+     "summary": "Researcher says finding 4",
+     "handle": "indietop4",
+     "urls": [
+      "https://x.com/indietop4/status/100005"
+     ],
+     "domains": [],
+     "era": "present"
+    }
+   ]
+  },
+  {
+   "key": "ancient_history",
+   "group": "Past",
+   "era": "past",
+   "title": "Ancient news",
+   "updated": "2026-10-18T16:30:13.673Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "wordzaq wordabq wordbbq wordcbq worddbq",
+     "summary": "Researcher says finding 0",
+     "handle": "indieanc0",
+     "urls": [
+      "https://x.com/indieanc0/status/100006"
+     ],
+     "domains": [
+      "arxiv.org"
+     ],
+     "era": "past"
+    },
+    {
+     "headline": "wordebq wordfbq wordgbq wordhbq wordibq",
+     "summary": "Researcher says finding 1",
+     "handle": "indieanc1",
+     "urls": [
+      "https://x.com/indieanc1/status/100007"
+     ],
+     "domains": [],
+     "era": "past"
+    },
+    {
+     "headline": "wordjbq wordkbq wordlbq wordmbq wordnbq",
+     "summary": "Researcher says finding 2",
+     "handle": "indieanc2",
+     "urls": [
+      "https://x.com/indieanc2/status/100008"
+     ],
+     "domains": [],
+     "era": "past"
+    },
+    {
+     "headline": "wordobq wordpbq wordqbq wordrbq wordsbq",
+     "summary": "Researcher says finding 3",
+     "handle": "indieanc3",
+     "urls": [
+      "https://x.com/indieanc3/status/100009"
+     ],
+     "domains": [],
+     "era": "past"
+    }
+   ]
+  },
+  {
+   "key": "ai_tech",
+   "group": "Future",
+   "era": "future",
+   "title": "Future news",
+   "updated": "2026-10-18T16:30:13.673Z",
+   "fresh": true,
+   "items": [
+    {
+     "headline": "wordtbq wordubq wordvbq wordwbq wordxbq",
+     "summary": "Researcher says finding 0",
+     "handle": "indieai_0",
+     "urls": [
+      "https://x.com/indieai_0/status/100010"
+     ],
+     "domains": [
+      "arxiv.org"
+     ],
+     "era": "future"
+    },
+    {
+     "headline": "wordybq wordzbq wordacq wordbcq wordccq",
+     "summary": "Researcher says finding 1",
+     "handle": "indieai_1",
+     "urls": [
+      "https://x.com/indieai_1/status/100011"
+     ],
+     "domains": [],
+     "era": "future"
+    },
+    {
+     "headline": "worddcq wordecq wordfcq wordgcq wordhcq",
+     "summary": "Researcher says finding 2",
+     "handle": "indieai_2",
+     "urls": [
+      "https://x.com/indieai_2/status/100012"
+     ],
+     "domains": [],
+     "era": "future"
+    },
+    {
+     "headline": "wordicq wordjcq wordkcq wordlcq wordmcq",
+     "summary": "Researcher says finding 3",
+     "handle": "indieai_3",
+     "urls": [
+      "https://x.com/indieai_3/status/100013"
+     ],
+     "domains": [],
+     "era": "future"
+    },
+    {
+     "headline": "wordncq wordocq wordpcq wordqcq wordrcq",
+     "summary": "Researcher says finding 4",
+     "handle": "indieai_4",
+     "urls": [
+      "https://x.com/indieai_4/status/100014"
+     ],
+     "domains": [],
+     "era": "future"
+    }
+   ]
+  }
+ ]
+}

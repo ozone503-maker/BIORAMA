@@ -1,0 +1,5 @@
+{
+  "name": "{{OWNER_NAME}}",
+  "tagline": "{{OWNER_TAGLINE}}",
+  "bio": "{{OWNER_BIO}}"
+}

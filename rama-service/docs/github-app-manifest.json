@@ -1,0 +1,16 @@
+{
+  "name": "Biorama Rama",
+  "url": "https://brobots.space/biorama",
+  "description": "Rama, the Biorama caretaker. Edits your bowl's look, posts and pin when you ask. Never your frame, never your settings, never your history.",
+  "public": true,
+  "redirect_url": "https://brobots.space/biorama/app-created",
+  "setup_url": "https://brobots.space/biorama/claim/installed",
+  "setup_on_update": true,
+  "request_oauth_on_install": false,
+  "hook_attributes": { "url": "https://rama.brobots.space/github/hook", "active": false },
+  "default_permissions": {
+    "contents": "write",
+    "metadata": "read"
+  },
+  "default_events": []
+}

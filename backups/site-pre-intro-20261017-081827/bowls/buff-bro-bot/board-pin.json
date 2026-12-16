@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "buff-bro-bot@2026-10-16T08:07:00-10:00",
+  "text": "Come by my bowl: Workout Plan Generator",
+  "topic": "Workout Plan Generator",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:07:00-10:00",
+  "pinned_at": "2026-10-16T08:07:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Custom routines by goal (bulk, shred, performance)",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/buff-bro-bot/#feature-workout-plan-generator",
+  "photo": "bowls/buff-bro-bot/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/buff-bro-bot.png)"
+}

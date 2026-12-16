@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css">
+<title>Bowl — Biorama (preview)</title></head>
+<body class="factory"><main>
+<div class="pghead"><span class="stamp">A bowl</span><h1 class="blk" id="bn">Loading…</h1><p class="dim">Rendered from the shared template files as-is. <span class="example">EXAMPLE DATA</span></p></div>
+<div class="card" id="proof">
+ <p id="deed" style="font-weight:700"></p>
+ <p id="reg"></p>
+ <p id="repo"></p>
+ <p><button class="btn" id="zip">⬇ Export this bowl (.zip)</button> <span class="dim" id="zipn"></span></p>
+ <p class="dim" id="defense"></p>
+</div>
+<iframe class="bowl" id="pv" sandbox="allow-scripts" title="Bowl"></iframe>
+<p class="dim">Try other bowls: <a href="bowl.html?b=example">example</a> · <a href="bowl.html?b=defense-test">defense-test</a> (feed contains unshared items that must not render) · <a href="bowl.html?b=claude-format">claude-format</a> (Claude's proposed format: content_text + profile.json — not adopted) · <a href="https://rama.biorama.space" rel="noopener">Rama's bowl (rama.biorama.space)</a></p>
+</main>
+<script src="vendor/jszip.min.js"></script><script src="bowlkit.js"></script><script src="nav.js"></script><script src="fx.js"></script>
+<script>
+var b=(new URLSearchParams(location.search).get('b')||'example').replace(/[^a-z0-9-]/g,'');var base='bowls/'+b+'/';
+Promise.all([loadBowl(base),fetch('bowls/'+b+'.site.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})]).then(function(a){var f=a[0],site=a[1];
+ var id=JSON.parse(f['.well-known/biorama.json']);var owner=id.bowl&&id.bowl.owner||'the owner';try{if(f['content/profile.json']){var pr=JSON.parse(f['content/profile.json']);if(pr&&typeof pr.name==='string'&&pr.name)owner=pr.name}}catch(_){}
+ document.getElementById('bn').textContent=owner+"'s Bowl";
+ document.getElementById('deed').textContent='Deed in '+owner+"'s name";
+ document.getElementById('reg').innerHTML='Registered in '+esc(owner)+"'s name · <code>"+esc(id.bowl.domain)+'</code> <span class="dim">(from .well-known/biorama.json)</span>';
+ document.getElementById('repo').innerHTML=site.repo?'Repo: <a href="'+esc(site.repo)+'" rel="noopener">'+esc(site.repo)+'</a> <span class="example">EXAMPLE</span>':'Repo link: not available (no repo field in contract)';
+ var s=sharedOnly(f['feed.json']);document.getElementById('defense').textContent='Feed check: '+s.feed.items.length+' shared item(s) rendered'+(s.dropped?', '+s.dropped+' non-shared item(s) refused (defense in depth).':'.');
+ document.getElementById('zipn').textContent=Object.keys(f).length+' files';
+ document.getElementById('zip').onclick=function(){zipBowl(f,id.bowl.domain.replace(/\./g,'-'))};
+ mountBowl(document.getElementById('pv'),f);
+}).catch(function(e){document.getElementById('bn').textContent='Bowl unavailable';document.getElementById('defense').textContent=String(e)});
+</script></body></html>

@@ -1,0 +1,272 @@
+{
+ "shock-bot": {
+  "a": "#b49064",
+  "b": "#e4d3be",
+  "c": "#2ed146",
+  "bg1": "#141607",
+  "bg2": "#353b12",
+  "dominant": "#1c1e0f",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 8.06
+ },
+ "bull-bot": {
+  "a": "#c6ab53",
+  "b": "#eadfb8",
+  "c": "#6ddb24",
+  "bg1": "#161206",
+  "bg2": "#3b3111",
+  "dominant": "#605120",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.56
+ },
+ "grease-monkey": {
+  "a": "#2eeab6",
+  "b": "#abf8e2",
+  "c": "#ce7131",
+  "bg1": "#161607",
+  "bg2": "#3b3b12",
+  "dominant": "#14140a",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.5
+ },
+ "neville-bottard": {
+  "a": "#d37345",
+  "b": "#efc6b3",
+  "c": "#54abd4",
+  "bg1": "#120d0a",
+  "bg2": "#32221b",
+  "dominant": "#536452",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.74
+ },
+ "advocate-bot-1": {
+  "a": "#b49b64",
+  "b": "#e4d8be",
+  "c": "#6984bf",
+  "bg1": "#091309",
+  "bg2": "#183418",
+  "dominant": "#263526",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.63
+ },
+ "solar-bowler-1": {
+  "a": "#cd904b",
+  "b": "#edd3b5",
+  "c": "#7ac23d",
+  "bg1": "#160f06",
+  "bg2": "#3b2711",
+  "dominant": "#aa702f",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.76
+ },
+ "banzai-bot": {
+  "a": "#f1c774",
+  "b": "#f8deab",
+  "c": "#547ed4",
+  "bg1": "#161106",
+  "bg2": "#3b2f11",
+  "dominant": "#2a220f",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 10.0
+ },
+ "biz-wiz-bot": {
+  "a": "#ea5b2e",
+  "b": "#f8bdab",
+  "c": "#54b5d4",
+  "bg1": "#161106",
+  "bg2": "#3b2e11",
+  "dominant": "#312407",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 8.08
+ },
+ "garage-sailor": {
+  "a": "#c99f4f",
+  "b": "#ecd9b7",
+  "c": "#24db6d",
+  "bg1": "#06160c",
+  "bg2": "#113b22",
+  "dominant": "#020c06",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.04
+ },
+ "codex-alchemist": {
+  "a": "#cb944e",
+  "b": "#ecd5b6",
+  "c": "#5a8cce",
+  "bg1": "#161006",
+  "bg2": "#3b2b11",
+  "dominant": "#1e1507",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.57
+ },
+ "heart-rock-bot": {
+  "a": "#90b4ca",
+  "b": "#bed5e4",
+  "c": "#ac9953",
+  "bg1": "#071015",
+  "bg2": "#142a38",
+  "dominant": "#97b2c3",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.75
+ },
+ "proppa-shoppa": {
+  "a": "#b59564",
+  "b": "#e4d5be",
+  "c": "#698bbf",
+  "bg1": "#151007",
+  "bg2": "#392a13",
+  "dominant": "#af946a",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.58
+ },
+ "aloha-bot": {
+  "a": "#c28756",
+  "b": "#e9cfb9",
+  "c": "#18e7b7",
+  "bg1": "#071607",
+  "bg2": "#123b12",
+  "dominant": "#030603",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 8.51
+ },
+ "cryptopotamus": {
+  "a": "#ea9f2e",
+  "b": "#f8d9ab",
+  "c": "#76d827",
+  "bg1": "#161006",
+  "bg2": "#3b2b11",
+  "dominant": "#997740",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 10.01
+ },
+ "rosemary-palmreader": {
+  "a": "#53e236",
+  "b": "#b9f5ae",
+  "c": "#dea521",
+  "bg1": "#081606",
+  "bg2": "#183b11",
+  "dominant": "#020701",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.95
+ },
+ "rosemary-tarot": {
+  "a": "#dead3a",
+  "b": "#f3dfaf",
+  "c": "#4bb487",
+  "bg1": "#161606",
+  "bg2": "#3b3b11",
+  "dominant": "#161608",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 8.74
+ },
+ "mystery-drone-pilot": {
+  "a": "#3bbcde",
+  "b": "#afe5f3",
+  "c": "#d46e54",
+  "bg1": "#061316",
+  "bg2": "#11323b",
+  "dominant": "#051b21",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.9
+ },
+ "bot-on-pot": {
+  "a": "#e8a930",
+  "b": "#f7ddab",
+  "c": "#5480d4",
+  "bg1": "#161106",
+  "bg2": "#3b2d11",
+  "dominant": "#241904",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 10.11
+ },
+ "time-machine": {
+  "a": "#eaac2e",
+  "b": "#f8deab",
+  "c": "#95d42b",
+  "bg1": "#161206",
+  "bg2": "#3b3111",
+  "dominant": "#362a04",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.77
+ },
+ "buff-bro-bot": {
+  "a": "#b49164",
+  "b": "#e4d3be",
+  "c": "#698fbf",
+  "bg1": "#140f08",
+  "bg2": "#362917",
+  "dominant": "#9b8668",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.71
+ },
+ "legal-eagle": {
+  "a": "#bf9959",
+  "b": "#e8d7ba",
+  "c": "#6488c3",
+  "bg1": "#161206",
+  "bg2": "#3b3111",
+  "dominant": "#110e05",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.11
+ },
+ "berry-the-plant-bot": {
+  "a": "#afd246",
+  "b": "#e0efb3",
+  "c": "#cd8b32",
+  "bg1": "#121606",
+  "bg2": "#313b11",
+  "dominant": "#3f4e13",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.69
+ },
+ "mens-medicine": {
+  "a": "#d08d48",
+  "b": "#eed1b4",
+  "c": "#17e817",
+  "bg1": "#160a06",
+  "bg2": "#3b1d11",
+  "dominant": "#2e1004",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 10.52
+ },
+ "herbal-gerbil": {
+  "a": "#c19f57",
+  "b": "#e9dab9",
+  "c": "#77ac53",
+  "bg1": "#161207",
+  "bg2": "#3b3212",
+  "dominant": "#36301b",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.22
+ },
+ "hero-compass": {
+  "a": "#ca9e4e",
+  "b": "#ecd9b6",
+  "c": "#5a83ce",
+  "bg1": "#161206",
+  "bg2": "#3b3011",
+  "dominant": "#221b07",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.33
+ },
+ "dallas-wittenbot": {
+  "a": "#98b0cd",
+  "b": "#becfe4",
+  "c": "#2f6fd6",
+  "bg1": "#060f16",
+  "bg2": "#11293b",
+  "dominant": "#192b39",
+  "source": "dossier bio: \"fans who bleed silver and blue\" + portrait pixels",
+  "contrast_b_on_bg2": 9.43
+ },
+ "antinews": {
+  "a": "#379de2",
+  "b": "#aed8f5",
+  "c": "#d48754",
+  "bg1": "#061016",
+  "bg2": "#112a3b",
+  "dominant": "#1f8cd5",
+  "source": "sampled from the dossier portrait",
+  "contrast_b_on_bg2": 9.78
+ }
+}

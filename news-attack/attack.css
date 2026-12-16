@@ -1,0 +1,88 @@
+/* Shark attack: Attack button, fin + chomp animation, analysis panel. Deep-sea era palette via --era */
+.nact{display:flex;align-items:center;justify-content:flex-end;margin-top:9px}
+.abtn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 15px 6px 12px;border-radius:999px;cursor:pointer;font:700 .9rem/1 system-ui,sans-serif;letter-spacing:.01em;color:var(--ink);background:rgba(var(--era-rgb,56,217,255),.1);border:1.5px solid rgba(var(--era-rgb,56,217,255),.6);transition:background .2s,box-shadow .2s,transform .1s;-webkit-tap-highlight-color:transparent}
+.abtn svg{width:18px;height:18px;fill:var(--era,#38d9ff);flex:0 0 auto}
+.abtn:hover,.abtn:focus-visible{background:rgba(var(--era-rgb,56,217,255),.24);box-shadow:0 0 14px rgba(var(--era-rgb,56,217,255),.45);outline:none}
+.abtn:focus-visible{outline:2px solid var(--era);outline-offset:2px}
+.abtn:active{transform:scale(.97)}
+.abtn[aria-busy=true]{cursor:progress;opacity:.85}
+.abtn[aria-expanded=true]{background:rgba(var(--era-rgb,56,217,255),.2)}
+
+/* the fin cuts in along the top edge, then the jaws close */
+.nitem .afin{position:absolute;top:-17px;left:6px;width:26px;height:18px;pointer-events:none;z-index:3;opacity:0}
+.nitem .afin svg{width:100%;height:100%;fill:var(--era);filter:drop-shadow(0 0 5px rgba(var(--era-rgb),.9))}
+.nitem .awake{position:absolute;top:-2px;left:0;height:2px;width:0;pointer-events:none;z-index:2;background:linear-gradient(90deg,transparent,rgba(var(--era-rgb),.9));border-radius:2px;opacity:0}
+.nitem.a-fin .afin{animation:afin .75s cubic-bezier(.5,.05,.3,1) forwards}
+.nitem.a-fin .awake{animation:awake .75s cubic-bezier(.5,.05,.3,1) forwards}
+@keyframes afin{0%{opacity:0;transform:translate(0,12px)}15%{opacity:1;transform:translate(0,0)}100%{opacity:1;transform:translate(calc(var(--aw,300px) - 44px),0)}}
+@keyframes awake{0%{opacity:0;width:0}15%{opacity:1}100%{opacity:.9;width:calc(var(--aw,300px) - 26px)}}
+.nitem.a-circle .afin{opacity:1;left:auto;right:12px;animation:acirc 1.6s ease-in-out infinite}
+@keyframes acirc{0%,100%{transform:translate(0,0)}50%{transform:translate(-26px,3px) scaleX(-1)}}
+.nitem.a-sink .afin{animation:asink .5s ease-in forwards;left:auto;right:12px}
+@keyframes asink{to{opacity:0;transform:translateY(14px)}}
+
+.ajaw{position:absolute;left:0;right:0;height:16px;pointer-events:none;z-index:4;opacity:0;
+  background:linear-gradient(135deg,transparent 50%,var(--era) 50%) 0 0/16px 16px repeat-x,linear-gradient(225deg,transparent 50%,var(--era) 50%) 0 0/16px 16px repeat-x;filter:drop-shadow(0 0 4px rgba(var(--era-rgb),.8))}
+.ajaw.t{top:0;transform:scaleY(-1)}.ajaw.b{bottom:0}
+.nitem.a-chomp .ajaw{animation:ajaw .42s cubic-bezier(.6,0,.4,1)}
+.nitem.a-chomp .ajaw.t{animation-name:ajawt}
+@keyframes ajaw{0%{opacity:0;transform:translateY(16px)}35%{opacity:1;transform:translateY(0)}60%{opacity:1;transform:translateY(-4px)}100%{opacity:0;transform:translateY(8px)}}
+@keyframes ajawt{0%{opacity:0;transform:scaleY(-1) translateY(16px)}35%{opacity:1;transform:scaleY(-1) translateY(0)}60%{opacity:1;transform:scaleY(-1) translateY(-4px)}100%{opacity:0;transform:scaleY(-1) translateY(8px)}}
+.nitem.a-chomp{animation:ashake .42s ease-out}
+@keyframes ashake{20%{transform:translateX(-3px) rotate(-.4deg)}45%{transform:translateX(3px) rotate(.3deg)}70%{transform:translateX(-1px)}100%{transform:none}}
+/* the bite mark stays on the corner */
+.nitem .amark{position:absolute;top:-2px;right:-2px;width:40px;height:34px;overflow:hidden;border-top-right-radius:12px;pointer-events:none;z-index:2;opacity:0;transform:scale(.3);transform-origin:100% 0;transition:opacity .15s,transform .25s cubic-bezier(.3,1.6,.5,1)}
+.nitem.bitten .amark{opacity:1;transform:none}
+.amark i{position:absolute;width:20px;height:20px;border-radius:50%;background:#060606;box-shadow:inset 0 0 0 1.5px rgba(var(--era-rgb),.8),0 0 7px rgba(var(--era-rgb),.4)}
+.amark i:nth-child(1){top:-12px;right:-12px;width:31px;height:31px}.amark i:nth-child(2){top:-11px;right:12px}.amark i:nth-child(3){top:9px;right:-11px}
+/* panel expands below the story */
+.atk{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.atk.open{grid-template-rows:1fr}
+.atk>div{overflow:hidden;min-height:0}
+.atk-in{margin-top:12px;padding:14px 14px 12px;border-radius:12px;border:1px solid rgba(var(--era-rgb),.4);background:linear-gradient(180deg,rgba(var(--era-rgb),.1),rgba(4,14,28,.85) 120px),rgba(4,14,28,.8);box-shadow:inset 0 1px 0 rgba(var(--era-rgb),.3)}
+.atk h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:1.08rem;line-height:1.25;color:var(--ink)}
+.atk h4 svg{width:22px;height:22px;fill:var(--era);flex:0 0 auto}
+.atk h4 .abite{margin-left:auto}
+.abite{display:inline-flex;align-items:baseline;gap:5px;padding:3px 10px;border-radius:999px;background:rgba(var(--era-rgb),.16);border:1px solid rgba(var(--era-rgb),.55);color:var(--era);font:800 .88rem/1.3 system-ui,sans-serif;white-space:nowrap}
+.abite small{font-weight:600;color:var(--ink);font-size:.8rem}
+.ahook{margin:0 0 12px;padding:2px 0 2px 11px;border-left:3px solid var(--era);font-style:italic;color:#e9e3d8;font-size:.98rem;line-height:1.45;text-wrap:balance}
+.atk h5{margin:13px 0 4px;font-size:.92rem;line-height:1.3;color:var(--era);display:flex;align-items:center;gap:6px}
+.atk p,.atk li{font-size:.9rem;line-height:1.5;color:#d9d2c6;text-wrap:pretty}
+.atk p{margin:0}
+.atk ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.awords{display:flex!important;flex-wrap:wrap;gap:6px!important}
+.awords li{padding:5px 10px;border-radius:10px;background:rgba(255,255,255,.04);border:1px dashed rgba(var(--era-rgb),.45);flex:1 1 150px}
+.awords b{color:var(--ink);font-weight:700}
+.aclaim{padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.035);border-left:3px solid var(--st,#fcae4c)}
+.aclaim b{display:block;color:var(--ink);font-weight:650;margin-bottom:2px}
+.ast{display:inline-block;margin-right:6px;padding:0 8px;border-radius:999px;font-size:.78rem;font-weight:700;color:var(--st);border:1px solid var(--st);background:rgba(0,0,0,.25)}
+.st-verified{--st:#6ef0a0}.st-unverified{--st:#fcae4c}.st-disputed{--st:#c4a8ff}.st-contradicted{--st:#ff7b8a}
+.atk a{color:#7ff5ea}
+.apsy{display:flex;align-items:center;gap:8px;margin-bottom:4px;font-size:.85rem;color:var(--ink);font-weight:650}
+.ameter{display:inline-flex;gap:3px}.ameter i{width:16px;height:6px;border-radius:3px;background:rgba(255,255,255,.14)}.ameter i.on{background:var(--era);box-shadow:0 0 6px rgba(var(--era-rgb),.7)}
+.aauth li{display:grid;grid-template-columns:4.3em 1fr;gap:2px 10px;align-items:baseline}
+.aauth time{font:600 .8rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--era);white-space:nowrap}
+.apat{margin-top:7px!important;padding:7px 10px;border-radius:10px;background:rgba(var(--era-rgb),.07)}
+.averdict{margin-top:14px;padding:11px 12px;border-radius:12px;border:1.5px solid rgba(var(--era-rgb),.6);background:rgba(var(--era-rgb),.09)}
+.averdict h5{margin-top:0}
+.ateeth{display:flex;gap:3px;margin:2px 0 7px}
+.ateeth i{flex:1;height:12px;max-width:26px;clip-path:polygon(0 0,100% 0,50% 100%);background:rgba(255,255,255,.14)}
+.ateeth i.on{background:var(--era);filter:drop-shadow(0 0 3px rgba(var(--era-rgb),.8))}
+.atk-f{margin-top:11px!important;font-size:.78rem!important;color:var(--dim)!important}
+.amock{display:block;margin-bottom:9px;padding:6px 10px;border-radius:9px;border:1px dashed #fcae4c;color:#fcae4c;font-size:.82rem;font-weight:650}
+.astate{display:flex;gap:12px;align-items:center}
+.astate svg{width:34px;height:34px;fill:var(--era);flex:0 0 auto;opacity:.9}
+.astate b{display:block;color:var(--ink);font-size:1rem}
+.ln{display:block}.nw{white-space:nowrap}
+.aload{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:.9rem}
+.aload i{width:8px;height:8px;border-radius:50%;background:var(--era);animation:apulse 1.2s ease-in-out infinite}
+.aload i:nth-child(2){animation-delay:.2s}.aload i:nth-child(3){animation-delay:.4s}
+@keyframes apulse{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+@media(min-width:700px){.agrid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}}
+@media (prefers-reduced-motion:reduce){
+  .nitem.a-fin .afin,.nitem.a-fin .awake,.nitem.a-circle .afin,.nitem.a-sink .afin,.nitem.a-chomp,.nitem.a-chomp .ajaw,.aload i{animation:none!important}
+  .nitem .afin,.nitem .awake,.ajaw{display:none}
+  .atk{transition:none}
+}
+/* an attacked card takes the full row in the multi-column feed grid */
+.nlist>.nitem.attacked{grid-column:1/-1}

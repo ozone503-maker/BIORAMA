@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "hero-compass@2026-10-16T08:02:00-10:00",
+  "text": "Come by my bowl: Quote Beacon",
+  "topic": "Quote Beacon",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:02:00-10:00",
+  "pinned_at": "2026-10-16T08:02:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Pulls stand-alone, soul-hitting quotes from across Marvel history",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/hero-compass/#feature-quote-beacon",
+  "photo": "bowls/hero-compass/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/hero-compass.jpg)"
+}

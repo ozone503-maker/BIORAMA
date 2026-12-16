@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "sample-portfolio",
+  "k": "portfolio",
+  "name": "Maya Chen",
+  "vibe": "Dawn-lit surf photography in a salt-glass gallery.",
+  "a": "#ff7a59",
+  "c": "#0fb5c9"
+ },
+ {
+  "slug": "sample-writing-garden",
+  "k": "writing-garden",
+  "name": "Ellis Ward",
+  "vibe": "Slow essays on attention, grown under green glass.",
+  "a": "#9be3a8",
+  "c": "#5fb3a1"
+ },
+ {
+  "slug": "sample-client-facing",
+  "k": "client-facing",
+  "name": "Dana Okafor",
+  "vibe": "A crisp, bookable front door for an operations fixer.",
+  "a": "#7c9cff",
+  "c": "#38e1ff"
+ },
+ {
+  "slug": "sample-personal-shrine",
+  "k": "personal-shrine",
+  "name": "The Glass Bees Archive",
+  "vibe": "A maximalist neon shrine to a band that never made it.",
+  "a": "#ff3df2",
+  "c": "#7cff6b"
+ },
+ {
+  "slug": "sample-project-lab",
+  "k": "project-lab",
+  "name": "Jun Park",
+  "vibe": "A solar build log, failures and all, on blueprint glass.",
+  "a": "#ffb020",
+  "c": "#ff5e3a"
+ },
+ {
+  "slug": "sample-small-business",
+  "k": "small-business",
+  "name": "Hilo Bake Shop",
+  "vibe": "Warm malasadas and lilikoi glow from a Hilo bakery window.",
+  "a": "#ff8fb1",
+  "c": "#ffc04d"
+ },
+ {
+  "slug": "sample-musician",
+  "k": "musician",
+  "name": "Kai Rivers",
+  "vibe": "Volcano songs and loop pedals in a lava-lamp bowl.",
+  "a": "#ff4f6d",
+  "c": "#6b5bff"
+ },
+ {
+  "slug": "sample-educator",
+  "k": "educator",
+  "name": "Lani Kealoha",
+  "vibe": "Big Island surf lessons in a sunlit ocean bowl.",
+  "a": "#2fe0c8",
+  "c": "#ffd36b"
+ }
+]

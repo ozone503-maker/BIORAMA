@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "bull-bot@2026-10-16T08:25:00-10:00",
+  "text": "Come by my bowl: Resume Rehab",
+  "topic": "Resume Rehab",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:25:00-10:00",
+  "pinned_at": "2026-10-16T08:25:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Rewrite weak resumes with confident tone and clean formatting. Fill gaps without fake-sounding fluff",
+  "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
+  "link": "bowls/bull-bot/#feature-resume-rehab",
+  "photo": "bowls/bull-bot/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/bull-bot.png)"
+}

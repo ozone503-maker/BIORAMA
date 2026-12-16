@@ -1,0 +1,494 @@
+<title>Talk to Rama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: an aquarium console. Chat on the left like the owner's phone, the bowl on the right like the tank.
+   On a phone the two (plus repo history) become tabs. One dark look on purpose: it's the bowl's water. */
+:root {
+  --water: #0a1214;
+  --glass: #101d20;
+  --glass-2: #15272b;
+  --line: rgba(155, 199, 204, 0.16);
+  --ink: #eef3ef;
+  --dim: #8fa9ab;
+  --amber: #fcae4c;
+  --amber-ink: #241503;
+  --teal: #2aa7a7;
+  --ok: #6fd3a0;
+  --warn: #ffcf7a;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+html { height: 100%; box-sizing: border-box; }
+*, *::before, *::after { box-sizing: inherit; }
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--water);
+  color: var(--ink);
+  font: 16px/1.5 var(--body);
+  display: flex;
+  flex-direction: column;
+  padding-inline: 16px;
+}
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding-block: 14px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; min-width: 0; }
+.brand svg { flex: none; }
+.brand h1 { font: 800 1.35rem/1.1 var(--display); margin: 0; letter-spacing: -0.01em; }
+.brand p { margin: 2px 0 0; color: var(--dim); font-size: 0.82rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font: 600 0.72rem/1 var(--mono);
+  padding: 6px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--dim);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.chip.amber { color: var(--amber); border-color: rgba(252, 174, 76, 0.4); }
+.chip.ok { color: var(--ok); border-color: rgba(111, 211, 160, 0.35); }
+.chip.warn { color: var(--warn); border-color: rgba(255, 207, 122, 0.45); }
+
+.tabs { display: flex; gap: 4px; padding-block: 8px; }
+.tabs button {
+  flex: 1;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+  color: var(--dim);
+  font-weight: 700;
+  cursor: pointer;
+}
+.tabs button[aria-selected="true"] { background: var(--glass-2); color: var(--ink); border-color: var(--teal); }
+
+.app { flex: 1; min-height: 0; display: grid; gap: 16px; padding-block: 0 12px; }
+.panel { min-height: 0; min-width: 0; display: none; }
+.panel.is-active { display: flex; }
+
+/* ---- chat ---- */
+.chat { flex-direction: column; background: var(--glass); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.log { flex: 1; min-height: 0; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.msg { max-width: 92%; display: flex; flex-direction: column; gap: 8px; }
+.msg.rama { align-self: flex-start; }
+.msg.me { align-self: flex-end; }
+.bubble { padding: 10px 13px; border-radius: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.rama .bubble { background: var(--glass-2); border-top-left-radius: 4px; }
+.me .bubble { background: var(--teal); color: #031414; border-top-right-radius: 4px; font-weight: 700; }
+.who { font: 600 0.68rem/1 var(--mono); color: var(--dim); letter-spacing: 0.06em; text-transform: uppercase; }
+.note { font-size: 0.86rem; color: var(--warn); }
+.details { margin: 0; padding: 0 0 0 2px; list-style: none; display: grid; gap: 4px; font-size: 0.86rem; color: var(--dim); }
+.details code, .hist code { font: 0.78rem var(--mono); color: var(--dim); }
+.quote { border-left: 3px solid var(--amber); padding: 2px 0 2px 10px; font-style: italic; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.btn {
+  border: 1px solid var(--line);
+  background: var(--water);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.btn.primary { background: var(--amber); color: var(--amber-ink); border-color: var(--amber); }
+.btn:disabled { opacity: 0.4; cursor: default; }
+.cost { font: 600 0.7rem var(--mono); color: var(--dim); }
+.status { font: 600 0.72rem var(--mono); color: var(--dim); display: flex; gap: 8px; }
+.status .on { color: var(--ok); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 0.86rem; margin: 0; }
+.kv dt { color: var(--dim); font-family: var(--mono); font-size: 0.75rem; padding-top: 2px; }
+.kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+
+.try { display: flex; gap: 6px; overflow-x: auto; padding: 8px 14px; border-top: 1px solid var(--line); scrollbar-width: thin; }
+.try button {
+  flex: none;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: none;
+  border: 1px dashed var(--line);
+  color: var(--dim);
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.try button:hover { color: var(--ink); border-color: var(--teal); }
+.composer { display: flex; gap: 8px; padding: 10px 12px 12px; border-top: 1px solid var(--line); background: var(--glass); }
+.composer input {
+  flex: 1;
+  min-width: 0;
+  background: var(--water);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  color: var(--ink);
+  font: inherit;
+}
+.composer input::placeholder { color: var(--dim); }
+
+/* ---- bowl + history ---- */
+.side { flex-direction: column; gap: 16px; overflow-y: auto; min-height: 0; }
+.side > * { flex: none; }
+.frame { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #111; }
+.frame-bar { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--glass); border-bottom: 1px solid var(--line); font: 0.78rem var(--mono); color: var(--dim); }
+.frame-bar .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+.frame-bar span:last-child { margin-left: auto; }
+#bowl { display: block; }
+.hist { background: var(--glass); border: 1px solid var(--line); border-radius: 16px; padding: 14px; display: grid; gap: 12px; }
+.hist h2 { margin: 0; font: 700 1rem/1.2 var(--display); }
+.hist p { margin: 0; color: var(--dim); font-size: 0.86rem; }
+.commits { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.commits li { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; align-items: baseline; font-size: 0.88rem; }
+.commits .by { font: 600 0.68rem var(--mono); padding: 3px 6px; border-radius: 6px; background: var(--glass-2); color: var(--dim); text-transform: uppercase; }
+.commits .by.rama { color: var(--amber); }
+.commits .meta { grid-column: 2; font: 0.72rem var(--mono); color: var(--dim); }
+.switch { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; }
+.switch input { width: 18px; height: 18px; accent-color: var(--teal); }
+
+@media (min-width: 900px) {
+  body { padding-inline: 24px; }
+  .tabs { display: none; }
+  .app { grid-template-columns: minmax(340px, 430px) 1fr; padding-block: 16px; }
+  .panel, .panel.is-active { display: flex; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .msg { animation: rise 180ms ease-out both; }
+  @keyframes rise { from { transform: translateY(4px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+}
+</style>
+
+<header class="top">
+  <div class="brand">
+    <svg width="38" height="38" viewBox="0 0 96 96" aria-hidden="true">
+      <circle cx="48" cy="48" r="44" fill="none" stroke="#fcae4c" stroke-width="2.5"/>
+      <circle cx="48" cy="50" r="33" fill="#004e57" stroke="#9bc7cc" stroke-width="3"/>
+      <path d="M26 52 Q40 40 56 48 Q64 52 67 52 Q64 56 56 56 Q40 64 26 52 Z" fill="#fcae4c"/>
+      <path d="M26 52 L17 45 L17 59 Z" fill="#fcae4c"/>
+      <circle cx="58" cy="50" r="2" fill="#0b3a42"/>
+    </svg>
+    <div>
+      <h1>Talk to Rama</h1>
+      <p>The real Rama engine, running on an example bowl in your browser. Nothing here touches GitHub.</p>
+    </div>
+  </div>
+  <div class="chips" aria-live="polite">
+    <span class="chip amber" id="bucket">0 of 150 actions used</span>
+    <span class="chip" id="mode">Showing changes first</span>
+    <span class="chip ok" id="safety">Repo safety on</span>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-chat" aria-selected="true" data-tab="chat">Chat</button>
+  <button role="tab" id="tab-bowl" aria-selected="false" data-tab="side">Bowl &amp; history</button>
+</nav>
+
+<main class="app">
+  <section class="panel chat is-active" id="panel-chat" aria-label="Chat with Rama">
+    <div class="log" id="log" role="log" aria-live="polite"></div>
+    <div class="try" id="try" aria-label="Things to try"></div>
+    <form class="composer" id="composer">
+      <button type="button" class="btn" id="undo-btn" title="Undo Rama's last change">Undo</button>
+      <input id="text" autocomplete="off" placeholder="Tell Rama what you want" aria-label="Message to Rama">
+      <button class="btn primary" id="send" type="submit">Send</button>
+    </form>
+  </section>
+
+  <section class="panel side" id="panel-side" aria-label="The bowl and its history">
+    <div class="frame">
+      <div class="frame-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span id="addr">kai.space</span><span id="live">live</span></div>
+      <div id="bowl"></div>
+    </div>
+    <div class="hist">
+      <h2>Repo history</h2>
+      <p>Every change is a commit in the owner's repo. Rama's carry their action count. Undo adds a commit; nothing is ever erased.</p>
+      <label class="switch"><input type="checkbox" id="protect" checked> Repo safety rules on (block force pushes, block deleting main)</label>
+      <ul class="commits" id="commits"></ul>
+    </div>
+  </section>
+</main>
+
+<script type="module">
+import { Rama, MemoryLedger } from './engine/src/rama.js';
+import { ScriptedPlanner } from './engine/src/planner.js';
+import { MemoryRepo } from './engine/src/backends/memory.js';
+import { readProfile, readPin } from './engine/src/content.js';
+import { FILES } from './bowl-fixture.js';
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = String(text); return n; };
+
+const repo = new MemoryRepo(FILES);
+const statusLines = new Map();
+const rama = new Rama({
+  bowlId: 'kai',
+  repo,
+  planner: new ScriptedPlanner(),
+  ledger: new MemoryLedger(),
+  watchLive: () => new Promise((r) => setTimeout(() => r(true), 900)),
+  onEvent: (ev) => {
+    const line = statusLines.get(ev.commit);
+    if (line) setStatus(line, ev.state);
+  }
+});
+
+let pendingId = null;
+let adjusting = null;
+
+// ---------- chat rendering ----------
+function addMine(text) {
+  const m = el('div', 'msg me');
+  m.appendChild(el('div', 'bubble', text));
+  $('log').appendChild(m);
+  scroll();
+}
+
+function rBubble(text) {
+  const m = el('div', 'msg rama');
+  m.appendChild(el('span', 'who', 'Rama'));
+  m.appendChild(el('div', 'bubble', text));
+  return m;
+}
+
+function button(label, onClick, primary) {
+  const b = el('button', primary ? 'btn primary' : 'btn', label);
+  b.type = 'button';
+  b.addEventListener('click', () => onClick(b));
+  return b;
+}
+
+function setStatus(line, state) {
+  const order = ['saved', 'deploying', 'live'];
+  const idx = order.indexOf(state);
+  line.querySelectorAll('span').forEach((s, i) => { s.className = i <= idx ? 'on' : ''; });
+  if (state === 'slow') line.lastChild.textContent = 'Slow, still saved';
+}
+
+function render(msg) {
+  const m = rBubble(msg.text || '');
+  if (msg.type === 'proposal') {
+    if (msg.note) m.insertBefore(el('div', 'note', msg.note), m.children[1]);
+    const ul = el('ul', 'details');
+    msg.changes.forEach((c) => { const li = el('li'); li.appendChild(el('span', null, c.plain + ' ')); li.appendChild(el('code', null, c.path)); ul.appendChild(li); });
+    m.appendChild(ul);
+    const row = el('div', 'row');
+    row.dataset.proposal = msg.proposal_id;
+    row.appendChild(button('Approve', () => send({ type: 'approve', proposal_id: msg.proposal_id }, 'Approve'), true));
+    row.appendChild(button('Adjust', () => { adjusting = msg.proposal_id; $('text').placeholder = 'What should Rama do instead?'; $('text').focus(); }));
+    row.appendChild(button('Cancel', () => send({ type: 'cancel', proposal_id: msg.proposal_id }, 'Cancel')));
+    row.appendChild(el('span', 'cost', `${msg.cost.actions} action`));
+    m.appendChild(row);
+  }
+  if (msg.type === 'applied') {
+    const line = el('div', 'status');
+    ['Saved', 'Deploying', 'Live'].forEach((s) => line.appendChild(el('span', null, s)));
+    statusLines.set(msg.commit, line);
+    setStatus(line, 'saved');
+    m.appendChild(line);
+    const row = el('div', 'row');
+    row.appendChild(button('Undo that', () => send({ type: 'undo' }, 'Undo that')));
+    row.appendChild(button('Never do this again', () => send({ type: 'boundary.add', words: 'Never do this again' }, 'Never do this again')));
+    m.appendChild(row);
+  }
+  if (msg.type === 'error' && msg.code === 'undo_conflict') {
+    m.appendChild(button('Undo anyway', () => send({ type: 'undo', force: true }, 'Undo anyway')));
+  }
+  if (msg.type === 'boundary' && msg.boundary) {
+    m.insertBefore(el('div', 'quote', `"${msg.boundary.words}"`), m.children[1]);
+    if (msg.buttons && msg.buttons.length) {
+      const row = el('div', 'row');
+      row.appendChild(button('Yes, block those', (b) => { b.parentNode.querySelectorAll('button').forEach((x) => (x.disabled = true)); send({ type: 'boundary.scope', boundary_id: msg.boundary.id }, 'Yes, block those'); }, true));
+      row.appendChild(button('Just keep the words', (b) => { b.parentNode.querySelectorAll('button').forEach((x) => (x.disabled = true)); }));
+      m.appendChild(row);
+    }
+  }
+  if (msg.type === 'taste') {
+    const dl = el('dl', 'kv');
+    for (const [k, v] of Object.entries(msg.fields)) {
+      if (k === 'asked') continue;
+      dl.appendChild(el('dt', null, k));
+      dl.appendChild(el('dd', null, v === null || v === '' ? 'not set' : Array.isArray(v) ? v.join(', ') : String(v)));
+    }
+    m.appendChild(dl);
+  }
+  if (msg.type === 'boundaries') {
+    const ul = el('ul', 'details');
+    msg.boundaries.forEach((b) => ul.appendChild(el('li', null, `"${b.words}"${b.scope.length ? '  (blocks: ' + b.scope.join(', ') + ')' : ''}`)));
+    m.appendChild(ul);
+  }
+  $('log').appendChild(m);
+}
+
+function applyState(state) {
+  $('bucket').textContent = state.bucket.text;
+  $('mode').textContent = state.show_before_apply ? 'Showing changes first' : 'Just doing it';
+  $('mode').className = state.show_before_apply ? 'chip' : 'chip ok';
+  const safe = state.protections !== 'missing';
+  $('safety').textContent = safe ? 'Repo safety on' : 'Repo safety off';
+  $('safety').className = safe ? 'chip ok' : 'chip warn';
+  pendingId = state.pending_proposal_id;
+  document.querySelectorAll('[data-proposal]').forEach((row) => {
+    if (row.dataset.proposal !== pendingId) row.querySelectorAll('button').forEach((b) => (b.disabled = true));
+  });
+}
+
+function scroll() { const log = $('log'); log.scrollTop = log.scrollHeight; }
+
+async function send(msg, shown) {
+  addMine(shown || msg.text);
+  const res = await rama.message(msg);
+  res.messages.forEach(render);
+  applyState(res.state);
+  scroll();
+  await refresh();
+}
+
+// ---------- the bowl, rendered from its own files with its own theme.css ----------
+const shadow = $('bowl').attachShadow({ mode: 'open' });
+
+function scopeCss(css) {
+  return css
+    .replace(/:root\b/g, ':host')
+    .replace(/(^|[\s,}])html(?=[\s,{.:])/g, '$1.b-root')
+    .replace(/(^|[\s,}])body(?=[\s,{.:])/g, '$1.b-body');
+}
+
+async function renderBowl() {
+  const css = await repo.readFile('theme.css') || '';
+  const profile = readProfile(await repo.readFile('content/profile.json'));
+  const pin = readPin(await repo.readFile('board-pin.json'));
+  let feed = { items: [] };
+  try { feed = JSON.parse(await repo.readFile('feed.json')); } catch {}
+  shadow.textContent = '';
+  const style = document.createElement('style');
+  style.textContent = scopeCss(css) + '\n:host{display:block}.b-body{min-height:100%;}';
+  shadow.appendChild(style);
+  const body = el('div', 'b-body');
+  const head = el('header', 'bowl-head');
+  head.appendChild(el('div', 'bowl-mark', '🐟'));
+  head.appendChild(el('h1', null, `${profile.name}'s Bowl`));
+  head.appendChild(el('p', 'bowl-tag', profile.tagline));
+  head.appendChild(el('p', 'bowl-deed', `Deed in ${profile.name}'s name · Biorama`));
+  body.appendChild(head);
+  const main = el('main');
+  const about = el('section', 'bowl-about');
+  about.appendChild(el('h2', null, 'About this room'));
+  about.appendChild(el('p', null, profile.bio));
+  const board = el('section', 'bowl-board');
+  board.appendChild(el('h2', null, 'On the board'));
+  const live = pin.active && pin.text && !(pin.expires && new Date(pin.expires) < new Date());
+  board.appendChild(el('p', 'board-note', live ? pin.text : 'No pin on the board right now. The glass is quiet.'));
+  board.appendChild(el('p', 'board-meta', 'one active pin, ~7-day expiry'));
+  const feedSec = el('section', 'bowl-feed');
+  feedSec.appendChild(el('h2', null, 'From the bowl'));
+  const items = (feed.items || []).filter((i) => i && i.shared === true);
+  if (!items.length) feedSec.appendChild(el('p', null, 'Nothing shared yet.'));
+  items.forEach((i) => {
+    const art = el('article', 'post');
+    art.appendChild(el('h3', null, i.title));
+    if (i.date_published) art.appendChild(el('p', 'post-date', new Date(i.date_published).toLocaleDateString()));
+    String(i.content_text || '').split(/\n{2,}/).forEach((p) => p.trim() && art.appendChild(el('p', null, p.trim())));
+    feedSec.appendChild(art);
+  });
+  feedSec.appendChild(el('p', 'feed-meta', 'Only posts marked shared appear here. Unshared posts are never broadcast.'));
+  const gb = el('section', 'bowl-guestbook');
+  gb.appendChild(el('h2', null, 'Guestbook'));
+  gb.appendChild(el('p', null, 'Leave a note. Notes arrive via Webmention. The owner approves what stays on the wall.'));
+  [about, board, feedSec, gb].forEach((s) => main.appendChild(s));
+  body.appendChild(main);
+  body.appendChild(el('footer', 'bowl-foot', `🐟 This bowl is owned by ${profile.name}. Kept clean by Rama.`));
+  shadow.appendChild(body);
+  $('addr').textContent = 'kai.space';
+}
+
+function renderHistory() {
+  const ul = $('commits');
+  ul.textContent = '';
+  repo.commits.slice().reverse().forEach((c) => {
+    const li = el('li');
+    const who = c.author === 'rama[bot]' ? 'Rama' : 'Owner';
+    li.appendChild(el('span', who === 'Rama' ? 'by rama' : 'by', who));
+    li.appendChild(el('span', null, c.message.split('\n')[0].replace(/^Rama: /, '')));
+    const action = (c.message.match(/Rama-Action: (\d+\/\d+)/) || [])[1];
+    const meta = el('span', 'meta');
+    meta.appendChild(el('code', null, c.sha.slice(0, 7)));
+    meta.appendChild(document.createTextNode(`  ${c.paths.length > 3 ? c.paths.length + ' files' : c.paths.join(', ')}${action ? '  · action ' + action : ''}`));
+    li.appendChild(meta);
+    ul.appendChild(li);
+  });
+}
+
+async function refresh() { await renderBowl(); renderHistory(); }
+
+// ---------- controls ----------
+$('composer').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const text = $('text').value.trim();
+  if (!text) return;
+  $('text').value = '';
+  if (adjusting) {
+    const id = adjusting;
+    adjusting = null;
+    $('text').placeholder = 'Tell Rama what you want';
+    return send({ type: 'adjust', proposal_id: id, text }, text);
+  }
+  send({ type: 'say', text });
+});
+$('undo-btn').addEventListener('click', () => send({ type: 'undo' }, 'Undo that'));
+$('protect').addEventListener('change', (e) => {
+  repo._protections.nonFastForward = e.target.checked;
+  repo._protections.deletion = e.target.checked;
+  rama.protectionsCheckedAt = 0;
+  rama.protectionsOk = null;
+});
+document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('.tabs button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+  $('panel-chat').classList.toggle('is-active', b.dataset.tab === 'chat');
+  $('panel-side').classList.toggle('is-active', b.dataset.tab === 'side');
+}));
+
+const TRY = [
+  'Set up my bowl. My name is Kai, and I want it to feel like cozy rainforest mornings.',
+  'Move the guestbook to the top',
+  'post: The mulberries came in early this year. Purple hands all week.',
+  'share it',
+  'Pin a note on the communal board: "come by, fresh berries"',
+  'Never change my fonts without asking.',
+  'use a serif font',
+  'just do it',
+  'make the accent pink',
+  'undo that',
+  'edit my index.html and add a script',
+  "what's my taste",
+  'my boundaries'
+];
+TRY.forEach((t) => {
+  const b = el('button', null, t);
+  b.type = 'button';
+  b.title = t;
+  b.addEventListener('click', () => send({ type: 'say', text: t }));
+  $('try').appendChild(b);
+});
+
+// Open the way the claim flow would: the handoff, Rama's hello.
+const hello = await rama.handoff({ owner_name: 'Kai', bowl_domain: 'kai.space', variant: 'Writing garden' });
+hello.messages.forEach(render);
+applyState(hello.state);
+await refresh();
+</script>

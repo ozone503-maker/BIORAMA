@@ -1,0 +1,205 @@
+/* Factory paste-up — ink and paper */
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Courier+Prime:wght@400;700&display=swap');
+:root{--paper:#D3DAE0;--paper-2:#0b0d10;--ink:#14140F;--red:#14140F;--hot:#14140F}
+*{box-sizing:border-box}
+body.factory{margin:0;background:#060606;color:var(--paper);font-family:Archivo,sans-serif;line-height:1.5}
+body.factory::before{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.08;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.blk{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;line-height:.88;letter-spacing:-.02em}
+.mono,.stamp{font-family:'Courier Prime',monospace}
+.stamp{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.16em}
+.btn{display:inline-block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;padding:15px 28px;background:#22B894;color:#0b0d10;border:2px solid transparent;text-decoration:none;transition:background .15s linear}
+.btn:hover,.btn:focus-visible{background:#4FE3AE}
+.btn-plain{background:var(--paper);color:var(--ink)}
+.nameplate{border-bottom:4px solid var(--paper);padding:18px 0 14px}
+.nameplate h1{font-size:clamp(2.8rem,13vw,7rem);margin:0;line-height:.78}
+.hero-volume-panel{display:flex;justify-content:flex-end;margin:10px 0 0;padding-top:10px;border-top:2px solid var(--paper)}
+.hero-volume-toggle{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:8px 16px 8px 12px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);font-family:'Archivo Black',sans-serif;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.hero-volume-toggle .speaker-icon{font-size:1.8rem;line-height:1}
+.hero-volume-toggle .volume-state{font-family:'Courier Prime',monospace;font-size:.65rem;border:2px solid currentColor;padding:4px 6px}
+.hero-volume-toggle.is-on{background:var(--ink);color:var(--paper)}
+.hero-video-full{background:#171713;border-bottom:4px solid var(--ink)}
+.hero-video-full video{display:block;width:100%;height:auto;max-height:72vh;object-fit:cover;background:#171713}
+.hero-txt{padding:28px 22px 36px}
+.hero-txt h2{font-size:clamp(2.4rem,10vw,4.8rem);margin:8px 0 14px}
+.knock{background:var(--ink);color:var(--paper);padding:0 .12em}
+.lede{max-width:46ch;font-size:1.06rem}
+.team-line{border-top:2px solid var(--paper);border-bottom:2px solid var(--paper);padding:12px 0;margin:16px 0;text-transform:uppercase;font-family:'Archivo Black',sans-serif;line-height:1.1}
+.team-line strong{display:block;margin-top:4px}
+.offer-menu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--ink);border-top:0;max-width:48rem;background:var(--paper);color:var(--ink)}
+.offer-menu li{border-right:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.offer-menu li:nth-child(2){border-right:0}
+.offer-menu li:last-child{grid-column:1 / -1;border-right:0;border-bottom:0;background:var(--paper-2)}
+.offer-menu a{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:10px;text-decoration:none;color:var(--ink)}
+.offer-menu .offer-name{font-family:'Courier Prime',monospace;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;align-self:end}
+.offer-menu .offer-price{font-family:'Archivo Black',Impact,sans-serif;font-size:clamp(1.6rem,6vw,2.4rem);line-height:.8;letter-spacing:-.03em;align-self:end;text-align:right}
+.offer-menu a:hover{background:var(--ink);color:var(--paper)}
+@media(min-width:640px){
+  .offer-menu{grid-template-columns:1fr 1fr 1fr}
+  .offer-menu li:last-child{grid-column:auto;border-right:0;border-bottom:3px solid var(--ink)}
+  .offer-menu li:nth-child(2){border-right:3px solid var(--ink)}
+}
+.art-plate{margin:0;background:#171713;border-bottom:4px solid var(--ink)}
+.art-plate video,.art-plate img{display:block;width:100%;height:auto}
+.ink-plate{margin:0;background:var(--paper);border-bottom:4px solid var(--ink);padding:0}
+.ink-plate img{display:block;width:100%;height:auto;filter:contrast(1.05)}
+.ink-plate a{display:block}
+.ink-pair{margin:0;display:grid;grid-template-columns:1fr;border-bottom:4px solid var(--ink);background:var(--paper)}
+.ink-pair img{display:block;width:100%;height:auto;border-bottom:4px solid var(--ink)}
+.ink-pair img:last-child{border-bottom:0}
+@media(min-width:720px){
+  .ink-pair{grid-template-columns:1fr 1fr}
+  .ink-pair img{border-bottom:0;border-right:4px solid var(--ink)}
+  .ink-pair img:last-child{border-right:0}
+}
+.band{background:var(--ink);color:var(--paper);padding:8px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sec{padding:42px 0;border-bottom:4px solid var(--paper)}
+.pass{display:grid;grid-template-columns:64px 1fr;border-bottom:2px solid var(--paper)}
+.pass-n{background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:1.4rem}
+.pass-b{padding:14px 16px}
+.shop-box{border:4px solid var(--ink);background:var(--paper-2);color:var(--ink);padding:22px}
+.callout{background:var(--ink);color:var(--paper);padding:48px 22px;border-bottom:4px solid var(--ink)}
+.brief{max-width:520px;display:grid;gap:12px;margin-top:8px}
+.brief label{display:grid;gap:6px;font-family:'Courier Prime',monospace;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.brief input,.brief textarea,.brief select{font:1rem Archivo,sans-serif;padding:12px;border:2px solid var(--ink);width:100%;background:var(--paper);color:var(--ink)}
+.brief button{justify-self:start;cursor:pointer;background:var(--paper);color:var(--ink);border-color:var(--paper)}
+footer.factory-foot{background:var(--ink);color:var(--paper);padding:36px 22px}
+@media(max-width:700px){.hero-volume-toggle{width:100%;justify-content:center}}
+
+/* ===== Hurricane gradient on the black homepage (flat ink, faint edge on heads only) =====
+   Uses --hurricane / --hurricane-glow from campus.css. Display type on the
+   black canvas and ink panels only. Cream cards (offer menu, circular,
+   shop box, form fields) keep ink-on-paper. */
+.nameplate h1,
+.hero-txt h2,
+.sec > .wrap > h3.blk,
+.callout h3.blk,
+.factory-foot > .blk,
+.pass-n,
+.offer-menu a:hover .offer-price{color:#4FE3AE}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .nameplate h1,
+  .hero-txt h2,
+  .sec > .wrap > h3.blk,
+  .callout h3.blk,
+  .factory-foot > .blk,
+  .pass-n,
+  .offer-menu a:hover .offer-price{
+    background:var(--hurricane);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+    filter:var(--hurricane-glow);
+  }
+  /* no edge on wordmark, step numbers, prices */
+  .nameplate h1,
+  .factory-foot > .blk,
+  .pass-n,
+  .offer-menu a:hover .offer-price{filter:none}
+  /* shrink-wrap block headings so the whole mint->cyan->blue sweep shows */
+  .nameplate h1,
+  .hero-txt h2,
+  .sec > .wrap > h3.blk,
+  .callout h3.blk,
+  .factory-foot > .blk{width:fit-content;max-width:100%}
+  /* "Space Factory" sub-plate under the BROBOTS wordmark: chrome */
+  .nameplate h1 span{background:var(--chrome) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent;color:transparent !important;border:2px solid var(--silver-edge);padding:.1em .26em !important}
+  /* "whole" knock: lit gradient plate with ink letters */
+  .hero-txt h2 .knock{background:var(--hurricane);color:#0b0d10;-webkit-text-fill-color:#0b0d10}
+}
+/* small captions/eyebrows: plain muted paper, no cyan. Step titles and the
+   team line inherit body paper. Color lives only on the big type. */
+.nameplate .stamp,
+.hero-txt > .stamp,
+.sec > .wrap > .stamp,
+.callout > .stamp,
+.band,.band.stamp{color:var(--caption)}
+.offer-menu a:hover{background:#060606}
+.btn-plain:hover,.btn-plain:focus-visible{background:#4FE3AE;color:#0b0d10}
+
+/* ===== Chrome neutrals on the homepage (cool silver, not cream) ===== */
+/* rules + borders that were cream */
+.nameplate,.sec{border-bottom-color:var(--silver-edge)}
+.hero-volume-panel{border-top-color:var(--silver-edge)}
+.pass{border-bottom-color:rgba(154,165,176,.35)}
+.team-line{border-color:var(--silver-edge)}
+/* medium sub-headlines: chrome ("We don't use a robot." / "We use a team of robots.") */
+.team-line span,.team-line strong{color:#cfd6dc}
+/* step titles: chrome */
+.pass-b h4{color:#cfd6dc}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .team-line span,.team-line strong,.pass-b h4{background:var(--chrome-soft);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;width:fit-content;max-width:100%}
+  .team-line span{display:block}
+}
+/* volume toggle: dark chip with silver edge */
+.hero-volume-toggle{background:var(--card);color:var(--silver-body);border:2px solid var(--silver-edge)}
+.hero-volume-toggle.is-on{background:var(--silver-body);color:var(--ink);border-color:var(--silver-body)}
+/* offer strip: near-black cards, flat silver edges, silver labels, hurricane prices */
+.offer-menu{background:var(--card);color:var(--silver-body);border:2px solid var(--silver-edge)}
+.offer-menu li{border-right:2px solid var(--silver-edge);border-bottom:2px solid var(--silver-edge)}
+.offer-menu li:nth-child(2){border-right:0}
+.offer-menu li:last-child{background:var(--card);border-right:0;border-bottom:0}
+@media(min-width:640px){
+  .offer-menu li:nth-child(2){border-right:2px solid var(--silver-edge)}
+  .offer-menu li:last-child{border-bottom:0}
+}
+.offer-menu a{color:var(--silver-body)}
+.offer-menu .offer-name{color:var(--silver)}
+.offer-menu a:hover{background:#11161b;color:var(--silver-body)}
+.offer-menu .offer-price{color:#4FE3AE}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .offer-menu .offer-price{background:var(--hurricane);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:none}
+}
+/* shop box: near-black card (its heading now matches the other section heads) */
+.shop-box{background:var(--card);color:var(--silver-body);border:2px solid var(--silver-edge)}
+/* brief form on the ink callout: dark fields, silver edges */
+.brief label{color:var(--silver)}
+.brief input,.brief textarea,.brief select{background:var(--card);color:#e6ebef;border:2px solid var(--silver-edge)}
+.brief input:focus,.brief textarea:focus,.brief select:focus{outline:2px solid #4FE3AE;outline-offset:1px}
+.brief button,.btn-plain{background:var(--card);color:#e6ebef;border:2px solid var(--silver-edge)}
+.btn-plain:hover,.btn-plain:focus-visible,.brief button:hover{background:#4FE3AE;color:#0b0d10;border-color:#4FE3AE}
+/* ink bands / footer: silver */
+.band,.band.stamp,.factory-foot .stamp{color:var(--silver)}
+.factory-foot{color:var(--silver-body)}
+
+/* no cream: flyer + ink plates sit on black; flyer image itself untouched */
+.ink-plate,.ink-pair{background:#060606;border-bottom:2px solid var(--silver-edge)}
+.ink-pair img{border-color:var(--silver-edge)}
+.hero-video-full,.art-plate{border-bottom-color:var(--silver-edge)}
+
+.factory-circular{padding:clamp(8px,3vw,48px) 8px}
+.factory-circular picture{display:block;max-width:1120px;margin:0 auto}
+.factory-circular img{width:100%;height:auto;filter:none}
+/* nameplate keeps the column gutter (its shorthand padding was zeroing .wrap's side padding on phones) */
+.nameplate.wrap{padding-left:22px;padding-right:22px}
+@media(max-width:480px){.nameplate.wrap{padding-left:16px;padding-right:16px}}
+/* big screens: story videos stay poster-sized on black instead of a blurry wall */
+.art-plate,.hero-video-full{background:#060606}
+.art-plate video,.art-plate img{max-width:1600px;margin:0 auto}
+.hero-video-full video{max-width:1920px;margin:0 auto;background:#060606}
+@media (min-width:2400px){.factory-circular picture{max-width:1200px !important}}
+
+/* big monitors + TVs: scale type a notch and widen the column, never full-bleed text */
+@media (min-width:1900px){html{font-size:106.25%} body .wrap{max-width:1360px} .campus-mast-in{max-width:1360px}}
+@media (min-width:2400px){html{font-size:118.75%} body .wrap{max-width:1520px} .campus-mast-in{max-width:1520px}}
+
+/* ===== Green ink, fewer places: homepage =====
+   Green stays on the BROBOTS nameplate, the hero headline ("We build the whole thing")
+   and the price strip. Section heads, callout head and step numbers go chrome. */
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .sec > .wrap > h3.blk,
+  .callout h3.blk{background:var(--chrome) !important;-webkit-background-clip:text !important;background-clip:text !important;color:transparent !important;-webkit-text-fill-color:transparent !important;filter:none !important}
+  .nameplate h1,.hero-txt h2{filter:none !important}
+}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){
+  .sec > .wrap > h3.blk,.callout h3.blk{color:#cfd6dc !important}
+}
+.factory-circular a{color:inherit;display:block}
+
+/* step numbers: solid sea green ink */
+.pass-n{background:none !important;color:#22B894 !important;-webkit-text-fill-color:#22B894 !important;filter:none !important}
+/* thin accent: sea-green rule under each ink band (kicker strip) */
+.band{box-shadow:inset 0 -2px 0 #22B894}
+/* ownership line under the price strip: small, silver, quiet */
+.own-line{font-family:'Courier Prime',monospace;font-size:.82rem;letter-spacing:.02em;color:var(--silver);max-width:48rem;margin:10px 0 0;line-height:1.5}

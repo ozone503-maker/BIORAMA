@@ -1,0 +1,33 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lani Kealoha's Bowl",
+  "home_page_url": "https://biorama.space/bowls/sample-educator/",
+  "feed_url": "https://biorama.space/bowls/sample-educator/feed.json",
+  "description": "Lani Kealoha's bowl on Biorama. Only shared posts appear here.",
+  "items": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my bowl",
+      "content_text": "This is my room. I own it. Rama keeps it clean.\n\nI'm Lani. I've taught 2,000+ people to stand up on a surfboard, and I guarantee your first wave.\n\nLessons, clinics, and etiquette — it's all here.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-educator/"
+    },
+    {
+      "id": "surf-etiquette",
+      "title": "The only surf etiquette guide",
+      "content_text": "Rule 1: the person closest to the peak has the wave. Rule 2: don't be the person who needs rule 1 explained twice.\n\nFull guide in the archives. Read it before your first lesson and I'll know.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-educator/"
+    },
+    {
+      "id": "saturday-clinic",
+      "title": "Group clinic Saturdays",
+      "content_text": "Every Saturday 8am, 6 spots, all levels. Boards provided, stoke guaranteed.\n\nTell Rama: \"Book me into Saturday's clinic\" and I'll see you at the beach.",
+      "date_published": "2026-10-16T08:00:00-10:00",
+      "shared": true,
+      "url": "https://biorama.space/bowls/sample-educator/"
+    }
+  ]
+}

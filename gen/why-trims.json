@@ -1,0 +1,23 @@
+{
+  "_note": "Light voice trims for the 'why' line on BroBot seed notes. Everything else is the dossier/cartridge description of the same feature, first 1-2 sentences, final period dropped. Each entry keeps the original so the trim can be checked. No new claims",
+  "heart-rock-bot": {
+    "why": "Upload a photo and location. I'll identify the specimen with common and scientific names, hardness, crystal structure, origin story, and any folklore",
+    "original": "Users upload a photo and location. Heart Rock Bot identifies the specimen with common and scientific names, hardness, crystal structure, origin story, and any folklore or metaphysical properties.",
+    "trim": "third person to first person; dropped 'or metaphysical properties' for length"
+  },
+  "rosemary-tarot": {
+    "why": "Whether it's one card or a full random layout, I'll guide you through with steady insight",
+    "original": "Whether it's one card or a full random layout, she guides you through with steady insight.",
+    "trim": "third person to first person"
+  },
+  "bot-on-pot": {
+    "why": "Toss me a tantrum or paragraph block—I'll Seuss it to ribbons and reset your clock",
+    "original": "Toss him a tantrum or paragraph block—he'll Seuss it to ribbons and reset your clock.",
+    "trim": "third person to first person"
+  },
+  "biz-wiz-bot": {
+    "why": "No jargon, no runaround—just straight talk on the stuff you need to know",
+    "original": "No jargon. No runaround. Just straight talk on the stuff you need to know.",
+    "trim": "three short sentences joined into one"
+  }
+}

@@ -1,0 +1,100 @@
+<title>Rama on a Bowl</title>
+<link rel="stylesheet" href="theme.css">
+
+<header class="bowl-head">
+  <div class="bowl-mark" aria-hidden="true">🐟</div>
+  <h1 id="owner-name">Kai's Bowl</h1>
+  <p class="bowl-tag" id="owner-tagline">Example bowl</p>
+  <p class="bowl-deed">Deed in <span class="deed-name">Kai</span>'s name · Biorama · <a href="https://brobots.space/biorama.html">What is this?</a></p>
+</header>
+
+<main>
+  <section class="bowl-about">
+    <h2>About this room</h2>
+    <p id="owner-bio">This is an example bowl so you can meet Rama. Tap the goldfish in the corner and ask him anything about Biorama.</p>
+  </section>
+
+  <section class="bowl-board">
+    <h2>On the board</h2>
+    <p class="board-note" id="board-pin">No pin on the board right now. The glass is quiet.</p>
+    <p class="board-meta"><a href="board-pin.json">board-pin.json</a> · one active pin, ~7-day expiry</p>
+  </section>
+
+  <section class="bowl-feed">
+    <h2>From the bowl</h2>
+    <div id="feed">Loading the feed…</div>
+    <p class="feed-meta">Only posts marked shared appear here. Unshared posts are never broadcast.</p>
+  </section>
+
+  <section class="bowl-guestbook">
+    <h2>Guestbook</h2>
+    <p>Leave a note. Notes arrive via Webmention — the owner approves what stays on the wall.</p>
+    <p><a href="guestbook">Sign the guestbook →</a></p>
+  </section>
+</main>
+
+<footer class="bowl-foot">
+  <p>🐟 This bowl is owned by <span class="deed-name">Kai</span>. Kept clean by Rama. Built on Biorama.</p>
+  <p><a href="https://brobots.space/biorama.html">Claim your own bowl — $99 once</a></p>
+</footer>
+
+<script>
+// Everything below puts text on the page as text, never as HTML.
+// So nothing written into feed.json, board-pin.json or profile.json can run code here.
+(function () {
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = String(text);
+    return n;
+  }
+  function getJson(path) {
+    return fetch(path, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(path); return r.json(); });
+  }
+  // Older items may still carry content_html. Show its words, never its markup.
+  function textOf(item) {
+    if (typeof item.content_text === 'string') return item.content_text;
+    if (typeof item.content_html === 'string') {
+      return new DOMParser().parseFromString(item.content_html, 'text/html').body.textContent || '';
+    }
+    return '';
+  }
+
+  // Profile: Rama edits content/profile.json. Until it exists, the claim-time values stay.
+  getJson('content/profile.json').then(function (p) {
+    if (p.name) {
+      document.getElementById('owner-name').textContent = p.name + "'s Bowl";
+      document.title = p.name + "'s Bowl — Biorama";
+      Array.prototype.forEach.call(document.querySelectorAll('.deed-name'), function (n) { n.textContent = p.name; });
+    }
+    if (p.tagline) document.getElementById('owner-tagline').textContent = p.tagline;
+    if (p.bio) document.getElementById('owner-bio').textContent = p.bio;
+  }).catch(function () {});
+
+  // The public feed. feed.json holds ONLY items marked shared: true; the filter is a second lock.
+  getJson('feed.json').then(function (feed) {
+    var box = document.getElementById('feed');
+    var items = (feed.items || []).filter(function (i) { return i && i.shared === true; });
+    box.textContent = '';
+    if (!items.length) { box.appendChild(el('p', null, 'Nothing shared yet. The bowl is still being decorated.')); return; }
+    items.forEach(function (i) {
+      var art = el('article', 'post');
+      art.appendChild(el('h3', null, i.title || ''));
+      if (i.date_published) art.appendChild(el('p', 'post-date', new Date(i.date_published).toLocaleDateString()));
+      textOf(i).split(/\n{2,}/).forEach(function (para) {
+        if (para.trim()) art.appendChild(el('p', null, para.trim()));
+      });
+      box.appendChild(art);
+    });
+  }).catch(function () { document.getElementById('feed').textContent = 'Feed unavailable right now.'; });
+
+  // The board pin, if one is active and unexpired.
+  getJson('board-pin.json').then(function (pin) {
+    if (!pin.active || !pin.text) return;
+    if (pin.expires && new Date(pin.expires) < new Date()) return;
+    document.getElementById('board-pin').textContent = pin.text;
+  }).catch(function () {});
+})();
+</script>
+<!-- Rama, the caretaker. Visitors can ask him about Biorama. Delete this line to remove him. -->
+<script src="rama.js" defer data-open="true"></script>

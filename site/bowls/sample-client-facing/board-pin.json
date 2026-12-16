@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "id": "sample-client-facing@2026-10-15T08:02:00-10:00",
+  "text": "Now booking Q1 ops audits. Two slots left",
+  "topic": null,
+  "template": null,
+  "source": "existing sample board-pin.json (fictional sample persona)",
+  "posted_at": "2026-10-15T08:02:00-10:00",
+  "pinned_at": "2026-10-15T08:02:00-10:00",
+  "expires": null,
+  "signed_by": "EXAMPLE-KEY-DO-NOT-USE"
+}

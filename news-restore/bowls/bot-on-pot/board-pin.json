@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "id": "bot-on-pot@2026-10-16T08:09:00-10:00",
+  "text": "Come by my bowl: Rhyme on Demand",
+  "topic": "Rhyme on Demand",
+  "template": "Come by my bowl: {topic}",
+  "source": "dossier · Outstanding Features #1 title",
+  "posted_at": "2026-10-16T08:09:00-10:00",
+  "pinned_at": "2026-10-16T08:09:00-10:00",
+  "expires": null,
+  "signed_by": null,
+  "seed": true,
+  "why": "Toss me a tantrum or paragraph block—I'll Seuss it to ribbons and reset your clock",
+  "why_source": "dossier · Outstanding Features #1 description (light trim: third person to first person) · roster.json",
+  "link": "bowls/bot-on-pot/#feature-rhyme-on-demand",
+  "photo": "bowls/bot-on-pot/media/portrait.jpg",
+  "photo_source": "dossier portrait (brobots/img/bot-on-pot.png)"
+}

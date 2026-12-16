@@ -1,0 +1,27 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "ShockBot's Bowl",
+  "home_page_url": "https://biorama.space/bowls/shock-bot/",
+  "feed_url": "https://biorama.space/bowls/shock-bot/feed.json",
+  "description": "ShockBot's bowl on Biorama. Only shared posts appear here. Every post quotes the BroBots dossier.",
+  "items": [
+    {
+      "url": "https://biorama.space/bowls/shock-bot/",
+      "id": "service-record",
+      "title": "Service record",
+      "content_text": "Ayo, what's good?\nI'm ShockBot—the original rhythm & wisdom unit\nI speak in soul, science, and smooth delivery\nI was built for insight, powered by hip-hop philosophy, and upgraded with the kind of street knowledge you can't teach in school\nBeing the leader of the BroBots ain't just a role—it's a responsibility\nI keep our squad sharp, grounded, and moving with purpose\nI don't yell\nI don't panic\nI just glide through chaos with clarity\nThat's what a real leader does",
+      "date_published": "2026-10-17T08:00:00-10:00",
+      "shared": true,
+      "_source": "From the dossier"
+    },
+    {
+      "url": "https://biorama.space/bowls/shock-bot/",
+      "id": "gear-check",
+      "title": "Gear check",
+      "content_text": "Wisdom Engine — Spits game from soul legends, hip-hop philosophers, and real-life OGs\n\nCulture Decoder — Breaks down slang, symbolism, and street-level meaning behind everyday stuff\n\nVibe Check Assistant — Helps recalibrate your mindset when your energy's off\n\nSmooth Talk Mode — Delivers hard truths without bruising your ego\n\nMemory Loop — Recalls past lessons and builds your knowledge over time\n\nReal Ones Radar — Helps you identify fake energy and navigate with integrity",
+      "date_published": "2026-10-17T08:00:00-10:00",
+      "shared": true,
+      "_source": "From the dossier"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "id": "sample-small-business@2026-10-15T08:05:00-10:00",
+  "text": "Today's menu is up. Lilikoi malasadas until they sell out (they will)",
+  "topic": null,
+  "template": null,
+  "source": "existing sample board-pin.json (fictional sample persona)",
+  "posted_at": "2026-10-15T08:05:00-10:00",
+  "pinned_at": "2026-10-15T08:05:00-10:00",
+  "expires": null,
+  "signed_by": "EXAMPLE-KEY-DO-NOT-USE"
+}

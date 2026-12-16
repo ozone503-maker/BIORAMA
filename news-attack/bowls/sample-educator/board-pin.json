@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "id": "sample-educator@2026-10-15T08:07:00-10:00",
+  "text": "Group clinic every Saturday 8am. 6 spots, all levels",
+  "topic": null,
+  "template": null,
+  "source": "existing sample board-pin.json (fictional sample persona)",
+  "posted_at": "2026-10-15T08:07:00-10:00",
+  "pinned_at": "2026-10-15T08:07:00-10:00",
+  "expires": null,
+  "signed_by": "EXAMPLE-KEY-DO-NOT-USE"
+}

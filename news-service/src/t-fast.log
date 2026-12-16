@@ -1,0 +1,79 @@
+{
+ "key": "hawaii",
+ "ok": true,
+ "items": [
+  {
+   "headline": "HMSA Disenrolls 16000 from Medicare Advantage Plans",
+   "summary": "HMSA is removing 16000 members from its Akamai Advantage Complete Plus Medicare Advantage plan citing restricted federal funding and rising costs. Thousands of Hawaii kupuna and families are now seeking new coverage options",
+   "handle": "HawaiiNewsNow",
+   "urls": [
+    "https://x.com/HawaiiNewsNow/status/2111327402840240410"
+   ]
+  },
+  {
+   "headline": "New Affordable Housing Projects Open for Hawaii Families",
+   "summary": "Governor's office announced Kaleima‘o Village with 126 income-restricted homes for working families and Ho‘ohiki with 249 senior rental units. Projects aim to provide stable housing and community amenities for residents",
+   "handle": "GovHawaii",
+   "urls": [
+    "https://x.com/GovHawaii/status/2111260354756161574",
+    "https://x.com/GovHawaii/status/2111260349362327777"
+   ]
+  },
+  {
+   "headline": "Kilauea Summit Vents Opened in Mid-September Eruption",
+   "summary": "USGS reported six new eruptive vents opened along the western wall of Halemaʻumaʻu at Kilauea summit between Sept 14-16. Vents were fed by the same shallow magma chamber with minimal preceding seismicity",
+   "handle": "USGSVolcanoes",
+   "urls": [
+    "https://x.com/USGSVolcanoes/status/2110806271582671342"
+   ]
+  },
+  {
+   "headline": "White Cane Walk Supports Hawaii Blind Community",
+   "summary": "Annual White Cane Walk event highlights and supports Hawaii’s blind and low-vision residents. The gathering promotes awareness and community resources for those with vision impairments",
+   "handle": "HawaiiNewsNow",
+   "urls": [
+    "https://x.com/HawaiiNewsNow/status/2111336451136733363"
+   ]
+  },
+  {
+   "headline": "Honolulu Police Swear In New Deputy Chiefs",
+   "summary": "A swearing-in ceremony was held for newly appointed Honolulu Police Department deputy chiefs. The event marks leadership changes within HPD to strengthen department operations",
+   "handle": "HawaiiNewsNow",
+   "urls": [
+    "https://x.com/HawaiiNewsNow/status/2111245856116539543"
+   ]
+  }
+ ],
+ "dropped": 0,
+ "cited": 32,
+ "secs": 8,
+ "usage": {
+  "input_tokens": 19682,
+  "input_tokens_details": {
+   "cached_tokens": 8448
+  },
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 20493,
+  "num_sources_used": 0,
+  "num_server_side_tools_used": 5,
+  "cost_in_usd_ticks": 1777596000,
+  "server_side_tool_usage_details": {
+   "web_search_calls": 0,
+   "x_search_calls": 5,
+   "x_posts_fetched": 32,
+   "x_users_fetched": 0,
+   "code_interpreter_calls": 0,
+   "file_search_calls": 0,
+   "mcp_calls": 0,
+   "document_search_calls": 0,
+   "image_generation_calls": 0
+  },
+  "context_details": {
+   "input_tokens": 10590,
+   "output_tokens": 430
+  }
+ }
+}

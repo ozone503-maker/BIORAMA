@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>The Glass Bees Archive's Bowl — Biorama</title>
+<meta name="description" content="The Glass Bees Archive's bowl on Biorama. A room of their own, not a rented profile.">
+<link rel="stylesheet" href="theme.css">
+<link rel="alternate" type="application/json" href="feed.json" title="The Glass Bees Archive's bowl feed">
+
+
+
+
+
+
+<!--OLDNOTES-CSS:START--><style>
+.bowl-oldnotes .old-notes{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.bowl-oldnotes .old-notes li{padding:.8rem 1rem;border-radius:12px;background:rgba(0,0,0,.22);border-left:4px solid color-mix(in srgb,var(--b) 55%,transparent)}
+.bowl-oldnotes .on-text{margin:0;font-size:1rem;line-height:1.45;overflow-wrap:anywhere}
+.bowl-oldnotes .on-date{margin:.35rem 0 0;color:var(--dim);font-size:.8rem}
+.bowl-oldnotes .on-empty{margin:0;color:var(--dim)}
+</style><!--OLDNOTES-CSS:END-->
+</head>
+<body>
+<p class="sample-note" role="note">Sample bowl: an inspiration example, not a real resident. The Glass Bees Archive is a made-up persona. <a href="/directory.html#samples">See all sample bowls</a></p>
+
+<!-- 1. HERO PHOTO -->
+<section class="hero" aria-label="Hero photo">
+  <div class="hero-photo">
+    <img src="../../media/samples/personal-shrine/hero.jpg" alt="Generated art: THE GLASS BEES in flickering neon over a honeycomb" width="1200" height="640">
+    <p class="hero-cap">The sign from the merch table, recreated in pixels</p>
+  </div>
+</section>
+
+<header class="bowl-head">
+  <p class="sample-tag">Sample bowl</p>
+  <!-- 2. HEADLINE -->
+  <h1 id="owner-name">The Glass Bees Archive's Bowl</h1>
+  <!-- 3. SUBHEADLINE -->
+  <p class="bowl-tag" id="owner-tagline">A shrine to the best band that never made it.</p>
+  <p class="bowl-deed">Deed in <span class="deed-name">The Glass Bees Archive</span>'s name · Biorama · <a href="https://brobots.space/biorama.html">What is this?</a></p>
+</header>
+
+<main>
+  <section class="bowl-about">
+    <h2>About this room</h2>
+    <p id="owner-bio">The Glass Bees played 200 shows and broke up in 2019. This bowl keeps the setlists, the flyers, and the arguments about the best show.</p>
+  </section>
+
+  <!-- 4. MAIN POST BOX — yours. Share to bowl first, then to socials. -->
+  <section class="post-box" aria-label="Post box">
+    <h2>Post</h2>
+    <label for="post-text" class="sr-only">Write a post</label>
+    <textarea id="post-text" rows="3" placeholder="Write something in your own room…"></textarea>
+    <div class="post-actions">
+      <button type="button" id="post-to-bowl">Post to my bowl</button>
+      <button type="button" id="share-to-socials">Share to my socials</button>
+    </div>
+    <p class="post-hint">Tell Rama: "Post this to my bowl" — then "Share it to my socials." Bowl first, socials second.</p>
+  </section>
+
+  <!-- 5. JUKEBOX — play/mute. Nothing plays until the visitor presses play. -->
+  <section class="jukebox" aria-label="Music player">
+    <h2>🎵 Jukebox</h2>
+    <audio id="jukebox-audio" preload="none"></audio>
+    <div class="jukebox-controls">
+      <button type="button" id="jukebox-play">▶ Play</button>
+      <button type="button" id="jukebox-mute">🔇 Mute</button>
+    </div>
+    <ul class="jukebox-tracks">
+      <li><button type="button" class="track" data-src="">1. Honeycomb Static</button></li>
+      <li><button type="button" class="track" data-src="">2. Night Bus to Kona</button></li>
+      <li><button type="button" class="track" data-src="">3. Wax Wings (live at the warehouse)</button></li>
+    </ul>
+    <p class="feed-meta">The Glass Bees, greatest almost-hits. Sample bowl: fictional titles, no audio files. Nothing auto-plays.</p>
+  </section>
+
+  <!-- 6. SHARE BOX — same shape as post box, but other people's content. -->
+  <section class="share-box" aria-label="Share box">
+    <h2>Shared from others</h2>
+    <p class="feed-meta">Same box as your posts — but this holds other people's content you reshared.</p>
+    <article class="post">
+      <h3>House show Nov 2</h3>
+      <p>20 seats, a carport and a potluck. Kai covered &quot;Wax Wings&quot; at the last one and the shrine approves.</p>
+      <p class="post-date">Reshared from <a href="/bowls/sample-musician/">Kai Rivers's bowl</a> (also a sample bowl)</p>
+    </article>
+  </section>
+
+  <!-- 7. PHOTO CAROUSEL -->
+  <section class="carousel" aria-label="Photo carousel">
+    <h2>Photos</h2>
+    <div class="carousel-track">
+      <figure class="carousel-item"><img src="../../media/samples/personal-shrine/c1.jpg" alt="A yellow and pink gig flyer for a warehouse show" width="800" height="600" loading="lazy"><figcaption>Flyer: the warehouse show, 2017</figcaption></figure>
+      <figure class="carousel-item"><img src="../../media/samples/personal-shrine/c2.jpg" alt="A handwritten setlist from the last show" width="800" height="600" loading="lazy"><figcaption>Setlist from the last show, 2019</figcaption></figure>
+      <figure class="carousel-item"><img src="../../media/samples/personal-shrine/c3.jpg" alt="A cassette labeled Glass Bees demos 2012" width="800" height="600" loading="lazy"><figcaption>The demo tape that started it</figcaption></figure>
+    </div>
+    <p class="feed-meta">Sample images, generated art. No real people.</p>
+  </section>
+
+  <!-- 8. MAIN TOP VIDEO -->
+  <section class="top-video" aria-label="Main video">
+    <h2>🎬 Featured video</h2>
+    <div class="video-slot">
+      <video controls preload="none" playsinline poster="../../media/samples/personal-shrine/video-poster.jpg" aria-label="Neon sign loop" width="640" height="360"><source src="../../media/samples/personal-shrine/video.mp4" type="video/mp4"></video>
+    </div>
+    <p class="feed-meta">Neon sign loop. The sign, flickering like it did at every show. Press play.</p>
+  </section>
+
+  <!-- 10. HOME FOR THE OWNER'S CUSTOM AI -->
+  <section class="ai-home" aria-label="Your AI's home">
+    <h2>🤖 Your AI lives here</h2>
+    <p>This is home for your own custom AI — your ChatGPT, Muse, or Grok. It lives in your bowl, not scattered across apps.</p>
+    <!-- 11. CHATBOT UPLOAD / CONNECT — one screen, no switching. -->
+    <div class="ai-connect">
+      <h3>Connect your chatbot</h3>
+      <label for="chatbot-link">Paste your chatbot's share link or embed code:</label>
+      <input id="chatbot-link" type="text" placeholder="https://… or embed code">
+      <button type="button" id="chatbot-connect">Connect my chatbot</button>
+      <p class="feed-meta">Your keys and credentials are never stored in the bowl files. Your AI talks to Rama through the Bowl Protocol — one screen, no switching. Tell Rama: "Connect my [ChatGPT / Muse / Grok] to my bowl."</p>
+    </div>
+  </section>
+
+  <section class="bowl-board">
+    <h2>On the Apartment board</h2>
+    <p class="board-note" id="board-pin">No note on the board right now<br>The glass is quiet</p>
+    <p class="board-meta">One note at a time · Posting a new one moves this one to Old notes<br><a href="../../board.html">See the Apartment board</a> · <a href="board-pin.json">board-pin.json</a></p>
+  </section>
+
+  <!--OLDNOTES:START--><section class="bowl-oldnotes" id="old-notes" aria-label="Old notes">
+    <h2>Old notes</h2>
+    <p class="on-empty">No old notes yet<br>When a new note goes up, the previous one lands here</p>
+    <p class="board-meta">Only in this bowl, never on the Apartment board · <a href="content/old-notes.json">old-notes.json</a></p>
+  </section><!--OLDNOTES:END-->
+
+  <section class="bowl-feed">
+    <h2>From the bowl</h2>
+    <div id="feed">Loading the feed…</div>
+    <p class="feed-meta">Only posts marked shared appear here. Unshared posts are never broadcast.</p>
+  </section>
+
+  <section class="bowl-guestbook">
+    <h2>Guestbook</h2>
+    <p>Leave a note. Notes arrive via Webmention — the owner approves what stays on the wall.</p>
+    <p><a href="guestbook.html">Sign the guestbook →</a></p>
+  </section>
+
+  <section class="bowl-pages">
+    <h2>More rooms</h2>
+    <p><a href="archives.html">Archives (the attic)</a> · <a href="favorites.html">Favorites</a></p>
+  </section>
+
+  <!-- 9. ARCHIVE — every page gets the option to be archived. -->
+  <section class="bowl-archive">
+    <h2>Archive</h2>
+    <p>Every page in this bowl can be archived. Nothing is ever deleted — it moves to the attic.</p>
+    <p><button type="button" id="archive-page">Archive this page</button></p>
+    <p class="feed-meta">Tell Rama: "Archive this page" or "Dust off [page]."</p>
+  </section>
+</main>
+
+<footer class="bowl-foot">
+  <p>🐟 This bowl is owned by <span class="deed-name">The Glass Bees Archive</span>. Kept clean by Rama. Built on Biorama.</p>
+  <p><a href="https://brobots.space/biorama.html">Claim your own bowl — $99 once</a></p>
+</footer>
+
+<script>
+// Everything below puts text on the page as text, never as HTML.
+// So nothing written into feed.json, board-pin.json or profile.json can run code here.
+(function () {
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = String(text);
+    return n;
+  }
+  function getJson(path) {
+    return fetch(path, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(path); return r.json(); });
+  }
+  // Older items may still carry content_html. Show its words, never its markup.
+  function textOf(item) {
+    if (typeof item.content_text === 'string') return item.content_text;
+    if (typeof item.content_html === 'string') {
+      return new DOMParser().parseFromString(item.content_html, 'text/html').body.textContent || '';
+    }
+    return '';
+  }
+
+  // Profile: Rama edits content/profile.json. Until it exists, the claim-time values stay.
+  getJson('content/profile.json').then(function (p) {
+    if (p.name) {
+      document.getElementById('owner-name').textContent = p.name + "'s Bowl";
+      document.title = p.name + "'s Bowl — Biorama";
+      Array.prototype.forEach.call(document.querySelectorAll('.deed-name'), function (n) { n.textContent = p.name; });
+    }
+    if (p.tagline) document.getElementById('owner-tagline').textContent = p.tagline;
+    if (p.bio) document.getElementById('owner-bio').textContent = p.bio;
+  }).catch(function () {});
+
+  // The public feed. feed.json holds ONLY items marked shared: true; the filter is a second lock.
+  getJson('feed.json').then(function (feed) {
+    var box = document.getElementById('feed');
+    var items = (feed.items || []).filter(function (i) { return i && i.shared === true; });
+    box.textContent = '';
+    if (!items.length) { box.appendChild(el('p', null, 'Nothing shared yet. The bowl is still being decorated.')); return; }
+    items.forEach(function (i) {
+      var art = el('article', 'post');
+      art.appendChild(el('h3', null, i.title || ''));
+      if (i.date_published) art.appendChild(el('p', 'post-date', new Date(i.date_published).toLocaleDateString()));
+      textOf(i).split(/\n{2,}/).forEach(function (para) {
+        if (para.trim()) art.appendChild(el('p', null, para.trim()));
+      });
+      box.appendChild(art);
+    });
+  }).catch(function () { document.getElementById('feed').textContent = 'Feed unavailable right now.'; });
+
+  // The board pin, if one is active and unexpired.
+  getJson('board-pin.json').then(function (pin) {
+    if (!pin.active || !pin.text) return;
+    if (pin.expires && new Date(pin.expires) < new Date()) return;
+    document.getElementById('board-pin').textContent = String(pin.text).replace(/\.$/, '');
+  }).catch(function () {});
+
+  // Jukebox: play/mute only. No autoplay. Tracks are set by the owner via Rama.
+  var audio = document.getElementById('jukebox-audio');
+  var playBtn = document.getElementById('jukebox-play');
+  var muteBtn = document.getElementById('jukebox-mute');
+  playBtn.addEventListener('click', function () {
+    if (!audio.src) { playBtn.textContent = '▶ Sample bowl: titles only, no audio'; return; }
+    if (audio.paused) { audio.play(); playBtn.textContent = '⏸ Pause'; }
+    else { audio.pause(); playBtn.textContent = '▶ Play'; }
+  });
+  muteBtn.addEventListener('click', function () {
+    audio.muted = !audio.muted;
+    muteBtn.textContent = audio.muted ? '🔊 Unmute' : '🔇 Mute';
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.track'), function (btn) {
+    btn.addEventListener('click', function () {
+      var src = btn.getAttribute('data-src');
+      if (!src) { playBtn.textContent = '▶ Sample bowl: titles only, no audio'; return; }
+      audio.src = src; audio.play(); playBtn.textContent = '⏸ Pause';
+    });
+  });
+
+  // Post / share / archive / chatbot-connect are Rama prompts, not fake backends.
+  // They tell the owner exactly what to say to Rama.
+  function ramaPrompt(msg) { alert(msg); }
+  document.getElementById('post-to-bowl').addEventListener('click', function () {
+    ramaPrompt('Tell Rama: "Post this to my bowl: ' + document.getElementById('post-text').value + '"');
+  });
+  document.getElementById('share-to-socials').addEventListener('click', function () {
+    ramaPrompt('Tell Rama: "Share my latest post to my socials."');
+  });
+  document.getElementById('archive-page').addEventListener('click', function () {
+    ramaPrompt('Tell Rama: "Archive this page."');
+  });
+  document.getElementById('chatbot-connect').addEventListener('click', function () {
+    ramaPrompt('Tell Rama: "Connect my chatbot to my bowl: ' + document.getElementById('chatbot-link').value + '" — your keys are never stored in the bowl files.');
+  });
+})();
+</script>
+<!-- Rama, the caretaker. Visitors can ask him about Biorama. Delete this line to remove him. -->
+<script src="rama.js" defer></script>
+</body>
+</html>

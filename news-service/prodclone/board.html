@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<link rel="icon" href="https://brobots.space/favicon.ico">
+<link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css">
+<title>Board — Biorama (preview)</title>
+<style>.cork{display:grid;gap:14px}.pinc{background:#f5efe4;color:#111;border-radius:6px;padding:16px 16px 12px;box-shadow:0 12px 30px rgba(0,0,0,.5);position:relative;transform:rotate(-.6deg)}.pinc:nth-child(even){transform:rotate(.7deg)}.pinc:before{content:'📌';position:absolute;top:-12px;left:50%;transform:translateX(-50%)}.pinc .m{font-size:.8rem;color:#555}</style></head>
+<body class="factory"><main>
+<div class="pghead"><span class="stamp">The bulletin board</span><h1 class="blk">The <span class="grad">stoop.</span></h1>
+<p class="dim">Active, unexpired pins only. One per bowl, ~7-day expiry, signed. No comments. No reactions. <span class="example">EXAMPLE DATA</span></p></div>
+<div class="cork" id="cork"></div><p class="dim" id="cnt"></p>
+</main><script src="bowlkit.js"></script><script src="nav.js"></script><script src="fx.js"></script>
+<script>
+var NOW=new Date();function d(s){return new Date(s).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'})}
+fetch('data/pins.example.json').then(function(r){return r.json()}).then(function(j){var by={};j.pins.forEach(function(p){if(!p.active||!p.text||!p.expires||new Date(p.expires)<=NOW||!p.signed_by)return;var k=p.domain;if(!by[k]||new Date(p.pinned_at)>new Date(by[k].pinned_at))by[k]=p});
+var P=Object.keys(by).map(function(k){return by[k]}).sort(function(a,b){return a.bowl.localeCompare(b.bowl)});
+document.getElementById('cork').innerHTML=P.map(function(p){return '<div class="pinc"><p style="font-size:1.1rem;margin:4px 0 10px">'+esc(p.text)+'</p><p class="m"><strong>'+esc(p.bowl)+'</strong><br>Pinned '+d(p.pinned_at)+' · Expires '+d(p.expires)+'</p></div>'}).join('')||'<p class="dim">No pins right now. The glass is quiet.</p>';
+document.getElementById('cnt').textContent=P.length+' active pin(s) shown of '+j.pins.length+' in the example file (expired, inactive, and older duplicates are not rendered). Example pins expire around Oct 18–19, 2026.';});
+</script></body></html>

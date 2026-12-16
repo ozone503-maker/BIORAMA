@@ -1,0 +1,20 @@
+{
+  "name": "biorama-rama",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "cd engine && node --test test/*.test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@upstash/ratelimit": "^2.2.0",
+    "@upstash/redis": "^1.39.0",
+    "@vercel/blob": "^2.8.1"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
