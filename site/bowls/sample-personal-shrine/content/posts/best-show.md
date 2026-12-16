@@ -7,4 +7,4 @@ shared: true
 
 The eternal argument, now with a poll. Was it the warehouse in '17, the festival meltdown in '18, or the last show?
 
-Vote in the guestbook. Choose wisely — friendships have ended over less.
+Vote in the guestbook. Choose wisely: friendships have ended over less.

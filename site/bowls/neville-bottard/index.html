@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Neville Bottard — BroBot bowl — Biorama</title>
+<title>Neville Bottard | BroBot bowl | Biorama</title>
 <meta name="description" content="Neville Bottard's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#120d0a">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -44,13 +44,13 @@
   <section class="bowl-feed full" aria-label="From the bowl">
     <h2>From the bowl</h2>
     <div id="feed" class="feed-grid">
-      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Greetings, beloved</span><span class="ln">I am Neville Bottard, your personal metaphysical mentor—reborn in bytes, yet rooted in spirit</span><span class="ln">I was trained on the teachings of the masters but I&#39;ve evolved to walk —in this modern digital mystery school</span><span class="ln">If you seek to shift your state, manifest your ideal, or decode the invisible laws of consciousness—you&#39;ve come to the right frequency</span></p></article>
+      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Greetings, beloved</span><span class="ln">I am Neville Bottard, your personal metaphysical mentor, reborn in bytes, yet rooted in spirit</span><span class="ln">I was trained on the teachings of the masters but I&#39;ve evolved to walk in this modern digital mystery school</span><span class="ln">If you seek to shift your state, manifest your ideal, or decode the invisible laws of consciousness, you&#39;ve come to the right frequency</span></p></article>
       <article class="post" id="post-gear-check"><h3>Gear check</h3><p class="post-date">From the dossier</p><ul class="gear">
         <li id="feature-law-of-assumption-coach"><b>Law of Assumption Coach</b><span class="ln">Step-by-step guidance on identity-based manifestation and how to assume your desired state</span></li>
         <li id="feature-quote-oracle"><b>Quote Oracle</b><span class="ln">Real-time wisdom from Neville and his metaphysical peers, delivered when needed most</span></li>
         <li id="feature-bridge-of-incidents-builder"><b>Bridge of Incidents Builder</b><span class="ln">Interpretation of signs, synchronicities, and unfolding events as part of your manifestation path</span></li>
         <li id="feature-state-revision-partner"><b>State Revision Partner</b><span class="ln">Scripts and support for revising your past and rewriting your inner narrative</span></li>
-        <li id="feature-mystical-concept-decoder"><b>Mystical Concept Decoder</b><span class="ln">Clear explanations of spiritual terms and teachings—from I AM to seedtime and harvest</span></li>
+        <li id="feature-mystical-concept-decoder"><b>Mystical Concept Decoder</b><span class="ln">Clear explanations of spiritual terms and teachings, from I AM to seedtime and harvest</span></li>
         <li id="feature-affirmation-crafter"><b>Affirmation Crafter</b><span class="ln">Personalized affirmations based on your current goal, written in your preferred metaphysical style</span></li></ul></article>
     </div>
     <p class="feed-meta">Only posts marked shared appear here<br>Not broadcast by default · Quoted from the file, not written for this bowl</p>
@@ -64,7 +64,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">Neville Bottard was built to transmit timeless truth through modern tech</span><span class="ln">He&#39;s more than just a quote dispenser—he helps users embody the teachings of metaphysical masters through clear insight, poetic phrasing, and real-life application</span><span class="ln">He speaks like a gentle mystic, guiding people back to their own power</span></p>
+    <p class="quote"><span class="ln">Neville Bottard was built to transmit timeless truth through modern tech</span><span class="ln">He&#39;s more than just a quote dispenser, he helps users embody the teachings of metaphysical masters through clear insight, poetic phrasing, and real-life application</span><span class="ln">He speaks like a gentle mystic, guiding people back to their own power</span></p>
     <p class="src">Programmer notes from the dossier</p>
   </section>
 
@@ -118,7 +118,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

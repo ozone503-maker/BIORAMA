@@ -10,7 +10,7 @@
   "expires": null,
   "signed_by": null,
   "seed": true,
-  "why": "Describe a sound, symptom, or weird behavior—and I'll walk you through possible causes like a shop whisperer",
+  "why": "Describe a sound, symptom, or weird behavior, and I'll walk you through possible causes like a shop whisperer",
   "why_source": "dossier · Outstanding Features #1 description (first sentences, final period dropped) · roster.json",
   "link": "bowls/grease-monkey/#feature-under-the-hood-scan",
   "photo": "bowls/grease-monkey/media/portrait.jpg",

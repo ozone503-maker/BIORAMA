@@ -7,6 +7,6 @@ shared: true
 
 This is my room. I own it. Rama keeps it clean.
 
-I'm Maya — I shoot surfers at dawn. The portfolio lives here, the prints ship from here, and nothing here answers to an algorithm.
+I'm Maya, I shoot surfers at dawn. The portfolio lives here, the prints ship from here, and nothing here answers to an algorithm.
 
 Say hi in the guestbook.

@@ -51,10 +51,10 @@
 }
 .campus-brand .stamp{
   font-family:'Courier Prime',monospace;
-  font-size:.62rem;
+  font-size:1rem;
   font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.16em;
+  text-transform:none;
+  letter-spacing:normal;
   opacity:.85;
   color:var(--paper) !important;
 }
@@ -65,10 +65,10 @@
   background:transparent;
   color:var(--paper);
   font-family:'Courier Prime',monospace;
-  font-size:.68rem;
+  font-size:1rem;
   font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.14em;
+  text-transform:none;
+  letter-spacing:normal;
   padding:10px 12px;
   cursor:pointer;
   min-height:44px;
@@ -86,10 +86,10 @@
 }
 .campus-nav a{
   font-family:'Courier Prime',monospace;
-  font-size:.68rem;
+  font-size:1rem;
   font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.14em;
+  text-transform:none;
+  letter-spacing:normal;
   text-decoration:none;
   border-bottom:2px solid transparent;
   padding:4px 0;
@@ -151,10 +151,10 @@
 }
 .bb-campus .band .stamp{
   font-family:'Courier Prime',monospace;
-  font-size:.68rem;
+  font-size:1rem;
   font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.18em;
+  text-transform:none;
+  letter-spacing:normal;
   color:var(--paper);
 }
 .bb-root .campus-mast-in{padding:10px 22px !important}

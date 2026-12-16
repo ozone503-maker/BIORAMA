@@ -7,4 +7,4 @@ shared: true
 
 A garden beats a feed because a garden has seasons. Things grow, things get archived, nothing screams for your attention.
 
-Old essays live in the archives. Nothing is deleted — even the embarrassing early ones.
+Old essays live in the archives. Nothing is deleted, even the embarrassing early ones.

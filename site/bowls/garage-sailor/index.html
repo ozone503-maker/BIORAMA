@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Garage Sailor — BroBot bowl — Biorama</title>
+<title>Garage Sailor | BroBot bowl | Biorama</title>
 <meta name="description" content="Garage Sailor's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#06160c">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -63,7 +63,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">We built The Garage Sailor for people who just want honest, simple help selling or buying used stuff</span><span class="ln">No login walls</span><span class="ln">No marketplace bias</span><span class="ln">No app downloads or data tracking</span><span class="ln">Just a straightforward, trustworthy bot who helps older folks, resellers, collectors, and casual declutterers make better secondhand choices—without getting fleeced</span><span class="ln">He speaks plainly, acts politely, and doesn&#39;t overcomplicate things</span></p>
+    <p class="quote"><span class="ln">We built The Garage Sailor for people who just want honest, simple help selling or buying used stuff</span><span class="ln">No login walls</span><span class="ln">No marketplace bias</span><span class="ln">No app downloads or data tracking</span><span class="ln">Just a straightforward, trustworthy bot who helps older folks, resellers, collectors, and casual declutterers make better secondhand choices, without getting fleeced</span><span class="ln">He speaks plainly, acts politely, and doesn&#39;t overcomplicate things</span></p>
     <p class="src">Programmer notes from the dossier</p>
   </section>
 
@@ -117,7 +117,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

@@ -1,14 +1,14 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="https://brobots.space/favicon.ico">
 <link rel="stylesheet" href="campus.css?v=20260926a"><link rel="stylesheet" href="circular.css?v=20260926a"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="fx.css">
-<title>Autonomous Antinews — the news desk — Biorama</title>
+<title>Autonomous Antinews | the news desk | Biorama</title>
 <meta name="description" content="The Autonomous Antinews desk, cut through the noise: what independent voices on X are posting about right now, in Current news, Ancient news and Future news">
 <style>
 .nwrap{max-width:860px}
 .adesk{display:flex;align-items:center;justify-content:center;gap:22px;margin:14px auto 10px;text-align:left;max-width:720px}
 .adesk img{width:170px;height:170px;object-fit:cover;border-radius:50%;border:3px solid #379de2;box-shadow:0 0 26px rgba(55,157,226,.45);flex:0 0 auto}
 .adesk h1{margin:0 0 4px}.adesk h1 span{display:block}
-.atag{margin:0;color:#d48754;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem}
+.atag{margin:0;color:#d48754;font-weight:800;letter-spacing:normal;text-transform:none;font-size:1rem}
 .aquote{margin:8px 0 6px;padding:0 0 0 12px;border-left:3px solid #379de2;color:#d9d2c6;font-style:italic;font-size:.95rem;line-height:1.45}
 .ln{display:block;text-wrap:balance}.nw{white-space:nowrap}
 .aintro{text-wrap:balance}.adesk-foot{margin:2.5em auto 0;max-width:40rem;text-align:center}.adesk-foot .aquote{margin:0 0 .4em}.aintro .ln+.ln{margin-top:2px}
@@ -41,7 +41,7 @@
 .e-present{--era:#38d9ff;--era-rgb:56,217,255}
 .e-future{--era:#6ef0a0;--era-rgb:110,240,160}
 .eico{width:1.05em;height:1.05em;flex:0 0 auto;vertical-align:-.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.etag{display:inline-flex;align-items:center;gap:5px;margin:0 0 7px;padding:2px 9px 2px 7px;border-radius:999px;font:700 .7rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--era);background:rgba(var(--era-rgb),.12);border:1px solid rgba(var(--era-rgb),.45)}
+.etag{display:inline-flex;align-items:center;gap:5px;margin:0 0 7px;padding:2px 9px 2px 7px;border-radius:999px;font:700 1rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:normal;text-transform:none;color:var(--era);background:rgba(var(--era-rgb),.12);border:1px solid rgba(var(--era-rgb),.45)}
 .nitem[class*=" e-"]{position:relative;border-color:rgba(var(--era-rgb),.22);border-left:3px solid var(--era);background:linear-gradient(100deg,rgba(var(--era-rgb),.085),rgba(6,22,40,.55) 55%,rgba(255,255,255,.02));box-shadow:none}
 .nitem[class*=" e-"]:hover,.nitem[class*=" e-"]:focus-within{border-color:rgba(var(--era-rgb),.6);border-left-color:var(--era)}
 /* dorsal fin on the lit edge */
@@ -55,7 +55,7 @@
 .nchips a[class*="e-"] .eico{color:var(--era)}
 .nchips a.ngchip[class*="e-"]{color:var(--era);background:rgba(var(--era-rgb),.1)}
 .nchips a[class*="e-"]:hover,.nchips a[class*="e-"]:focus-visible{background:rgba(var(--era-rgb),.22);color:var(--ink);outline:2px solid var(--era);outline-offset:1px}
-.elegend{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin:10px auto 2px;padding:7px 12px;width:fit-content;max-width:min(760px,100%);box-sizing:border-box;border:1px solid rgba(56,217,255,.25);border-radius:12px;background:linear-gradient(180deg,rgba(6,22,40,.7),rgba(6,22,40,.35));font:600 .74rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;color:var(--dim)}
+.elegend{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin:10px auto 2px;padding:7px 12px;width:fit-content;max-width:min(760px,100%);box-sizing:border-box;border:1px solid rgba(56,217,255,.25);border-radius:12px;background:linear-gradient(180deg,rgba(6,22,40,.7),rgba(6,22,40,.35));font:600 1rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:normal;color:var(--dim)}
 .elegend span{display:inline-flex;align-items:center;gap:5px;color:var(--era)}
 .elegend small{color:var(--dim);font-size:inherit;font-weight:400}
 @media(max-width:420px){.elegend small{display:none}}
@@ -89,7 +89,7 @@ var SEC_ERA={ancient_history:'past',top:'present',world:'present',hawaii:'presen
 var eraOf=function(v){v=String(v||'').toLowerCase();return ERA[v]?v:null};
 var NS='http://www.w3.org/2000/svg';
 var icon=function(era){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','eico');s.setAttribute('aria-hidden','true');s.setAttribute('focusable','false');var p=document.createElementNS(NS,'path');p.setAttribute('d',ERA[era].d);s.appendChild(p);return s};
-var noDot=function(t){return String(t==null?'':t).replace(/\s*(?<!\.)\.\s*$/,'')};
+var noDot=function(t){return String(t==null?'':t).replace(/\s*\u2014\s*/g,', ').replace(/\s*(?<!\.)\.\s*$/,'')};
 var nw=function(t){return el('span',{'class':'nw'},t)};
 var withIcon=function(node,era,text){node.appendChild(icon(era));node.appendChild(document.createTextNode(text));return node};
 function render(d){
@@ -123,7 +123,7 @@ function render(d){
       var era=sEra;
       var li=el('li',{'class':'nitem e-'+era}),h3=el('h3');
       h3.appendChild(el('a',{href:urls[0],target:'_blank',rel:'noopener nofollow'},noDot(it.headline)));li.appendChild(h3);
-      if(it.summary)li.appendChild(el('p',null,it.summary));
+      if(it.summary)li.appendChild(el('p',null,noDot(it.summary)));
       var src=el('div',{'class':'nsrc'});src.appendChild(document.createTextNode('Source '));
       src.appendChild(el('a',{href:'https://x.com/'+encodeURIComponent(it.handle),target:'_blank',rel:'noopener nofollow'},'@'+it.handle));
       src.appendChild(document.createTextNode(' on X'));

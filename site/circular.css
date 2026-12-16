@@ -7,14 +7,14 @@ body.factory::before{content:'';position:fixed;inset:0;z-index:9999;pointer-even
 .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
 .blk{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;line-height:.88;letter-spacing:-.02em}
 .mono,.stamp{font-family:'Courier Prime',monospace}
-.stamp{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.16em}
+.stamp{font-size:1rem;font-weight:700;text-transform:none;letter-spacing:normal}
 .btn{display:inline-block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;padding:15px 28px;background:#22B894;color:#0b0d10;border:2px solid transparent;text-decoration:none;transition:background .15s linear}
 .btn:hover,.btn:focus-visible{background:#4FE3AE}
 .btn-plain{background:var(--paper);color:var(--ink)}
 .nameplate{border-bottom:4px solid var(--paper);padding:18px 0 14px}
 .nameplate h1{font-size:clamp(2.8rem,13vw,7rem);margin:0;line-height:.78}
 .hero-volume-panel{display:flex;justify-content:flex-end;margin:10px 0 0;padding-top:10px;border-top:2px solid var(--paper)}
-.hero-volume-toggle{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:8px 16px 8px 12px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);font-family:'Archivo Black',sans-serif;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.hero-volume-toggle{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:8px 16px 8px 12px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);font-family:'Archivo Black',sans-serif;font-size:1rem;letter-spacing:normal;text-transform:none;cursor:pointer}
 .hero-volume-toggle .speaker-icon{font-size:1.8rem;line-height:1}
 .hero-volume-toggle .volume-state{font-family:'Courier Prime',monospace;font-size:.65rem;border:2px solid currentColor;padding:4px 6px}
 .hero-volume-toggle.is-on{background:var(--ink);color:var(--paper)}
@@ -31,7 +31,7 @@ body.factory::before{content:'';position:fixed;inset:0;z-index:9999;pointer-even
 .offer-menu li:nth-child(2){border-right:0}
 .offer-menu li:last-child{grid-column:1 / -1;border-right:0;border-bottom:0;background:var(--paper-2)}
 .offer-menu a{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:10px;text-decoration:none;color:var(--ink)}
-.offer-menu .offer-name{font-family:'Courier Prime',monospace;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;align-self:end}
+.offer-menu .offer-name{font-family:'Courier Prime',monospace;font-size:1rem;font-weight:700;letter-spacing:normal;text-transform:none;align-self:end}
 .offer-menu .offer-price{font-family:'Archivo Black',Impact,sans-serif;font-size:clamp(1.6rem,6vw,2.4rem);line-height:.8;letter-spacing:-.03em;align-self:end;text-align:right}
 .offer-menu a:hover{background:var(--ink);color:var(--paper)}
 @media(min-width:640px){
@@ -60,7 +60,7 @@ body.factory::before{content:'';position:fixed;inset:0;z-index:9999;pointer-even
 .shop-box{border:4px solid var(--ink);background:var(--paper-2);color:var(--ink);padding:22px}
 .callout{background:var(--ink);color:var(--paper);padding:48px 22px;border-bottom:4px solid var(--ink)}
 .brief{max-width:520px;display:grid;gap:12px;margin-top:8px}
-.brief label{display:grid;gap:6px;font-family:'Courier Prime',monospace;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.brief label{display:grid;gap:6px;font-family:'Courier Prime',monospace;font-size:1rem;font-weight:700;text-transform:none;letter-spacing:normal}
 .brief input,.brief textarea,.brief select{font:1rem Archivo,sans-serif;padding:12px;border:2px solid var(--ink);width:100%;background:var(--paper);color:var(--ink)}
 .brief button{justify-self:start;cursor:pointer;background:var(--paper);color:var(--ink);border-color:var(--paper)}
 footer.factory-foot{background:var(--ink);color:var(--paper);padding:36px 22px}

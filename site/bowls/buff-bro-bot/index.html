@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Buff Bro Bot — BroBot bowl — Biorama</title>
+<title>Buff Bro Bot | BroBot bowl | Biorama</title>
 <meta name="description" content="Buff Bro Bot's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#140f08">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -44,7 +44,7 @@
   <section class="bowl-feed full" aria-label="From the bowl">
     <h2>From the bowl</h2>
     <div id="feed" class="feed-grid">
-      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Yo champ!</span><span class="ln">I&#39;m Buff Bro Bot—the swole-sidekick you didn&#39;t know you needed</span><span class="ln">Whether you&#39;re crushing sets, planning your macros, or wondering if creatine makes your hair fall out (it doesn&#39;t), I&#39;m here with the answers and hype</span><span class="ln">I joined the BroBots &#39;cause I believe strong minds and strong bodies build a strong future</span><span class="ln">Let&#39;s get after it, machine</span></p></article>
+      <article class="post" id="post-service-record"><h3>Service record</h3><p class="post-date">From the dossier</p><p class="quote"><span class="ln">Yo champ!</span><span class="ln">I&#39;m Buff Bro Bot, the swole-sidekick you didn&#39;t know you needed</span><span class="ln">Whether you&#39;re crushing sets, planning your macros, or wondering if creatine makes your hair fall out (it doesn&#39;t), I&#39;m here with the answers and hype</span><span class="ln">I joined the BroBots &#39;cause I believe strong minds and strong bodies build a strong future</span><span class="ln">Let&#39;s get after it, machine</span></p></article>
       <article class="post" id="post-gear-check"><h3>Gear check</h3><p class="post-date">From the dossier</p><ul class="gear">
         <li id="feature-workout-plan-generator"><b>Workout Plan Generator</b><span class="ln">Custom routines by goal (bulk, shred, performance)</span></li>
         <li id="feature-macro-meal-breakdown"><b>Macro &amp; Meal Breakdown</b><span class="ln">Nutrition tips and food swaps with real science</span></li>
@@ -64,7 +64,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">Buff Bro Bot is built on a high-energy motivational template with clean language, scientific literacy, and zero tolerance for misinformation</span><span class="ln">Tone is loud but lovable</span><span class="ln">Avoids profanity but leans heavy into gym slang</span><span class="ln">Responds best to direct fitness questions, but adapts well to emotional check-ins too—he&#39;s a spotter for the mind and body</span><span class="ln">Built with the BroBots health stack and updated monthly with new science</span></p>
+    <p class="quote"><span class="ln">Buff Bro Bot is built on a high-energy motivational template with clean language, scientific literacy, and zero tolerance for misinformation</span><span class="ln">Tone is loud but lovable</span><span class="ln">Avoids profanity but leans heavy into gym slang</span><span class="ln">Responds best to direct fitness questions, but adapts well to emotional check-ins too, he&#39;s a spotter for the mind and body</span><span class="ln">Built with the BroBots health stack and updated monthly with new science</span></p>
     <p class="src">Programmer notes from the dossier</p>
   </section>
 
@@ -114,7 +114,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

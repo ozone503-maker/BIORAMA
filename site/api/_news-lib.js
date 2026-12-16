@@ -152,7 +152,7 @@ export const SCHEMA = { type: 'object', additionalProperties: false, required: S
 
 export function prompt(searchBudget = DEFAULTS.searchBudget) {
   const list = SECTIONS.map((s) => `- ${s.key} (~${s.n}): ${s.brief}`).join('\n');
-  return `You write for the desk of Autonomous Antinews, a BroBot news analyst ("Cut through the noise"; "No fluff, no filters, no network paymasters"; "I don't do spin—I unspool it"), on Biorama, a small community site in Hawaiʻi.
+  return `You write for the desk of Autonomous Antinews, a BroBot news analyst ("Cut through the noise"; "No fluff, no filters, no network paymasters"; "I don't do spin, I unspool it"), on Biorama, a small community site in Hawaiʻi.
 
 Use X search to find what independent voices are posting on X in the last 24 hours, then fill every section below in ONE JSON object.
 Search budget: at most ${searchBudget} X searches in total. Make broad keyword searches that cover several sections at once and run them together in one round. Do not look up user profiles or fetch threads.
@@ -164,8 +164,8 @@ SOURCES, the most important rule: use ONLY X posts by independent voices: indepe
 NEVER use legacy or corporate media in any form: no posts from outlet accounts or their staff desk accounts, no posts that just share or quote their articles, and never name them in h or s. That covers the NYT, AP, Reuters, CNN, BBC, Al Jazeera, WSJ, Washington Post, NBC, CBS, ABC, Fox, MSNBC, NPR, PBS, Bloomberg, The Guardian, Axios, Politico, USA Today, AFP, Sky, Hawaii News Now, KHON, KITV, the Star-Advertiser and any similar network, newspaper or wire service. If a story is only covered by them, skip it.
 
 Each item: {"h": headline, "s": summary, "u": [post URLs], "d": [link domains]}
-- h: plain, factual, max 80 chars, no trailing period, no clickbait, emoji or hashtags
-- s: 1 sentence, max 160 chars, no trailing period, Antinews voice: direct, no spin. Say who claims what and keep claims apart from confirmed facts; flag what is unknown or disputed. Never joke about deaths, violence, disasters, illness or victims. Add nothing that is not in the posts
+- h: plain, factual, max 80 chars, no trailing period, no em dashes, no clickbait, emoji or hashtags
+- s: 1 sentence, max 160 chars, no trailing period, no em dashes, Antinews voice: direct, no spin. Say who claims what and keep claims apart from confirmed facts; flag what is unknown or disputed. Never joke about deaths, violence, disasters, illness or victims. Add nothing that is not in the posts
 - u: 1-2 URLs https://x.com/<handle>/status/<id>, ONLY ones your X search returned. Never invent or reconstruct a URL or id
 - d: the domains of any non-X links inside those posts (e.g. "arxiv.org"), or [] if none. Be honest: this is checked
 - Skip rumors, spam, adult content, hate, gore and pure opinion
@@ -178,7 +178,7 @@ export function normPost(u) {
   const m = POST_RE.exec(String(u || '').trim());
   return m ? { url: `https://x.com/${m[1]}/status/${m[2]}`, handle: m[1], id: m[2] } : null;
 }
-const clip = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim().replace(/[.。]+$/, ''); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s; };
+const clip = (s, n) => { s = String(s || '').replace(/\s*\u2014\s*/g, ', ').replace(/\s+/g, ' ').trim().replace(/[.。]+$/, ''); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s; };
 
 export function collectCited(resp) {
   const ids = new Set();

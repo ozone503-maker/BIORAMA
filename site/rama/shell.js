@@ -59,9 +59,9 @@ export class RamaShell {
     this.t = transport; this.onFiles = onFiles; this.bowl = null; this.pendingId = null; this.adjusting = null; this.last = null;
     this.statusLines = new Map(); this.lastApplied = null; this.queue = Promise.resolve();
     root.textContent = ''; root.classList.add('rshell');
-    const label = el('div', 'rs-label', this.t.mode === 'demo' ? 'Demo bowl — offline mode: Rama runs in your browser on an example bowl; nothing is saved or sent' : 'Demo bowl — Rama is live (Grok brain), editing an example bowl stored by Biorama\nNo real repo, domain or GitHub yet');
+    const label = el('div', 'rs-label', this.t.mode === 'demo' ? 'Demo bowl in offline mode: Rama runs in your browser on an example bowl; nothing is saved or sent' : 'Demo bowl: Rama is live (Grok brain), editing an example bowl stored by Biorama\nNo real repo, domain or GitHub yet');
     const bar = el('div', 'rs-bar');
-    this.bucketBtn = el('button', 'rs-chip', '— of 150 actions used'); this.bucketBtn.type = 'button'; this.bucketBtn.title = 'Tap for details';
+    this.bucketBtn = el('button', 'rs-chip', '… of 150 actions used'); this.bucketBtn.type = 'button'; this.bucketBtn.title = 'Tap for details';
     this.modeChip = el('span', 'rs-chip dim', '');
     this.protChip = el('span', 'rs-chip dim', '');
     const tasteBtn = el('button', 'rs-chip', 'Taste'); tasteBtn.type = 'button';
@@ -192,7 +192,7 @@ export class RamaShell {
       else if (s.type === 'scale') { inp = el('span', 'rs-scale'); const r = el('input'); r.type = 'range'; r.min = 1; r.max = 5; r.step = 1; const lab = el('span', null, f[k] == null ? 'not set' : String(f[k])); const clr = this.btn('not set', () => { r.dataset.unset = '1'; lab.textContent = 'not set'; });
         if (f[k] == null) r.dataset.unset = '1'; else r.value = f[k]; r.oninput = () => { delete r.dataset.unset; lab.textContent = r.value; }; inp.append(r, lab, clr); inp.read = () => (r.dataset.unset ? null : Number(r.value)); }
       else if (s.type === 'bool') { inp = el('input'); inp.type = 'checkbox'; inp.checked = !!f[k]; inp.read = () => inp.checked; }
-      else { inp = el('span', 'rs-ro', Array.isArray(f[k]) ? (f[k].join(', ') || '—') : String(f[k] ?? '—')); inp.read = null; }
+      else { inp = el('span', 'rs-ro', Array.isArray(f[k]) ? (f[k].join(', ') || 'none') : String(f[k] ?? 'none')); inp.read = null; }
       if (!inp.read && inp.read !== null) inp.read = () => inp.value;
       inputs[k] = inp; wrap.append(inp); p.append(wrap); });
     p.append(this.panelErr);

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Bull Bot — BroBot bowl — Biorama</title>
+<title>Bull Bot | BroBot bowl | Biorama</title>
 <meta name="description" content="Bull Bot's bowl on Biorama, built from the BroBots dossier on brobots.space">
 <meta name="theme-color" content="#161206">
 <link rel="icon" href="https://brobots.space/favicon.ico">
@@ -64,7 +64,7 @@
 
   <section class="intel">
     <h2>Intel</h2>
-    <p class="quote"><span class="ln">Bull Bot was built because life doesn&#39;t follow clean timelines, and neither do real humans</span><span class="ln">We wanted a bot that could help people tell the truth—just more strategically</span><span class="ln">Every scar, gap, pivot, and hustle deserves respect, not shame</span><span class="ln">Bull Bot exists to give that story the right language, tone, and armor</span><span class="ln">He&#39;s not for liars</span><span class="ln">He&#39;s for survivors who kept going and now need the right words to say so</span><span class="ln">Also, he insisted on wearing a bathrobe</span><span class="ln">We didn&#39;t argue</span></p>
+    <p class="quote"><span class="ln">Bull Bot was built because life doesn&#39;t follow clean timelines, and neither do real humans</span><span class="ln">We wanted a bot that could help people tell the truth, just more strategically</span><span class="ln">Every scar, gap, pivot, and hustle deserves respect, not shame</span><span class="ln">Bull Bot exists to give that story the right language, tone, and armor</span><span class="ln">He&#39;s not for liars</span><span class="ln">He&#39;s for survivors who kept going and now need the right words to say so</span><span class="ln">Also, he insisted on wearing a bathrobe</span><span class="ln">We didn&#39;t argue</span></p>
     <p class="src">Programmer notes from the dossier<br>No first-person bio on file for this BroBot</p>
   </section>
 
@@ -118,7 +118,7 @@
       String(i.content_text || '').split(/\n{2,}/).forEach(function (para) {
         if (!para.trim()) return;
         var p = el('p', 'quote');
-        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?) — ([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(' — ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
+        para.split(/\n/).forEach(function (ln) { var s = el('span', 'ln'); var m = i.id === 'gear-check' ? ln.match(/^(.{2,60}?)(?: — |: )([\s\S]*)$/) : null; if (m) { s.id = 'feature-' + aslug(m[1]); s.appendChild(el('b', null, m[1])); s.appendChild(document.createTextNode(': ' + nodot(m[2]))); } else s.textContent = nodot(ln); p.appendChild(s); });
         art.appendChild(p);
       });
       box.appendChild(art);

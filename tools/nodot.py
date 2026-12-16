@@ -10,7 +10,7 @@ def keep(text, i):
     # word before the period
     m = re.search(r'([A-Za-z0-9.\-_/$]*)$', text[:i]); w = m.group(1)
     if w == '': return False  # e.g. "." after </a>
-    if re.fullmatch(r'\d+', w): return True              # list number "1."
+    if re.fullmatch(r'\d+', w) and re.search(r'(^|\n)\s*\d+$', text[:i]): return True   # list number "1."
     if w.lower() in ABBR or w.lower().rstrip('.') in ABBR: return True
     return False
 def process(html):

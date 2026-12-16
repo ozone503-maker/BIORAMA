@@ -5,7 +5,7 @@
 .rs-chip.dim{opacity:.85;border-style:dashed}
 .rs-log{height:52vh;min-height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:4px 2px;scroll-behavior:smooth}
 .rs-msg{max-width:90%;animation:rise .35s ease both}.rs-msg.me{align-self:flex-end}
-.rs-who{font:700 .7rem system-ui;color:#fcae4c;letter-spacing:.05em}
+.rs-who{font:700 1rem system-ui;color:#fcae4c;letter-spacing:normal}
 .rs-bubble{white-space:pre-wrap;background:rgba(0,128,128,.2);border:1px solid rgba(0,160,170,.45);border-radius:14px 14px 14px 4px;padding:9px 12px;font-size:.95rem}
 .rs-msg.me .rs-bubble{background:rgba(252,174,76,.14);border-color:rgba(252,174,76,.5);border-radius:14px 14px 4px 14px}
 .rs-msg.typing .rs-bubble{opacity:.6}
