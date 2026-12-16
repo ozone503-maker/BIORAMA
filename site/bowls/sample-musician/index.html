@@ -217,7 +217,7 @@
     if (!items.length) { box.appendChild(lines(el('p'), 'Nothing shared yet. The bowl is still being decorated.')); return; }
     items.forEach(function (i) {
       var art = el('article', 'post');
-      art.appendChild(el('h3', null, i.title || ''));
+      art.appendChild(el('h3', null, String(i.title || '').replace(/^(.*?: )(\S+(?: \S+){0,3})$/, function (m, h, t) { return h + t.replace(/ /g, '\u00a0'); }).replace(/ (\S+)$/, '\u00a0$1')));
       if (i.date_published) art.appendChild(el('p', 'post-date', new Date(i.date_published).toLocaleDateString()));
       textOf(i).split(/\n{2,}/).forEach(function (para) {
         if (para.trim()) art.appendChild(lines(el('p'), para));
